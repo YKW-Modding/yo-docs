@@ -151,7 +151,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x22BEF6EF | 156 | - | - |
 | 0x55130DBD | 157 | - | - |
 | 0xE434FFFF | 158 | - | - |
-| 0x5EDE5FB0 | 159 | - | - |
+| 0x5EDE5FB0 | 159 | - | `vs_release` |
 | 0x794B1F0D | 160 | - | - |
 | 0xD05D1E41 | 161 | - | `apps_trade_release` |
 | 0xDA23D924 | 162 | - | `apps_watch_release` |
