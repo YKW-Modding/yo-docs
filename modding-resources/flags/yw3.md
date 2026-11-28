@@ -4430,8 +4430,8 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xBEB7B9EA | 118 | - | - |
 | 0x20D32C49 | 119 | - | - |
 | 0x57D41CDF | 120 | - | - |
-| 0xD798B2CF | 126 | - | - |
-| 0x4E91E375 | 127 | - | - |
+| 0xD798B2CF | 126 | - | `check_soft1` |
+| 0x4E91E375 | 127 | - | `check_soft2` |
 | 0x3E85509B | 129 | - | - |
 | 0xBFEC4853 | 130 | - | - |
 | 0xE12AAF42 | 131 | - | - |
