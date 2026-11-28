@@ -597,33 +597,33 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x60850F27 | 582 | - | - |
 | 0xCD64AD12 | 583 | Checks if you have unlocked the Trophy Room. | `t106i23_open` |
 | 0xBAE3EE5F | 584 | - | - |
-| 0xB17D48A1 | 585 | - | - |
+| 0xB17D48A1 | 585 | - | `t104i37_01` |
 | 0x76C15718 | 586 | Checks if 4F at the Springdale Business Tower has been unlocked. | `office building_floor_4` |
 | 0x03BF23DF (0x3BF23DF) | 587 | Checks if 13F at the Springdale Business Tower has been unlocked. | `office building_floor_13` |
 | 0x3B5A580B | 588 | - | - |
 | 0x66B60907 | 589 | - | - |
 | 0x9380A713 | 590 | - | `day_flg_x191000` |
-| 0x5E3694FC | 591 | - | - |
-| 0xC73FC546 | 592 | - | - |
-| 0x69E864CE | 593 | - | - |
-| 0xF0E13574 | 594 | - | - |
-| 0xD15403AB | 595 | - | - |
-| 0x485D5211 | 596 | - | - |
-| 0x893713FD | 597 | - | - |
-| 0x103E4247 | 598 | - | - |
-| 0x318B7498 | 599 | - | - |
-| 0xA8822522 | 600 | - | - |
+| 0x5E3694FC | 591 | - | `t105d13_01` |
+| 0xC73FC546 | 592 | - | `t105d13_02` |
+| 0x69E864CE | 593 | - | `t105d16_01` |
+| 0xF0E13574 | 594 | - | `t105d16_02` |
+| 0xD15403AB | 595 | - | `t105d17_01` |
+| 0x485D5211 | 596 | - | `t105d17_02` |
+| 0x893713FD | 597 | - | `t105d18_01` |
+| 0x103E4247 | 598 | - | `t105d18_02` |
+| 0x318B7498 | 599 | - | `t105d19_01` |
+| 0xA8822522 | 600 | - | `t105d19_02` |
 | 0xF5D3FA1F | 601 | - | - |
-| 0xBF17158A | 602 | - | - |
-| 0x261E4430 | 603 | - | - |
-| 0x511974A6 | 604 | - | - |
-| 0xCF7DE105 | 605 | - | - |
-| 0xB87AD193 | 606 | - | - |
-| 0xADA2BA64 | 607 | - | - |
-| 0x34ABEBDE | 608 | - | - |
-| 0x43ACDB48 | 609 | - | - |
-| 0xDDC84EEB | 610 | - | - |
-| 0xAACF7E7D | 611 | - | - |
+| 0xBF17158A | 602 | - | `t106d31_01` |
+| 0x261E4430 | 603 | - | `t106d31_02` |
+| 0x511974A6 | 604 | - | `t106d31_03` |
+| 0xCF7DE105 | 605 | - | `t106d31_04` |
+| 0xB87AD193 | 606 | - | `t106d31_05` |
+| 0xADA2BA64 | 607 | - | `t106d32_01` |
+| 0x34ABEBDE | 608 | - | `t106d32_02` |
+| 0x43ACDB48 | 609 | - | `t106d32_03` |
+| 0xDDC84EEB | 610 | - | `t106d32_04` |
+| 0xAACF7E7D | 611 | - | `t106d32_05` |
 | 0xA5EC8142 | 612 | - | - |
 | 0x27BE65F7 | 613 | - | - |
 | 0x4FC10192 | 614 | - | - |
@@ -668,58 +668,58 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x09A940C3 (0x9A940C3) | 653 | - | - |
 | 0x34C96973 | 654 | - | - |
 | 0x33474B42 | 655 | Checks if the tutorial "Psychic Blasters" has been read; this hides the NEW! icon. | `new_hlp_700` |
-| 0xC779185C | 656 | - | - |
-| 0xF54F7ADE | 657 | - | - |
-| 0xBA0EEC19 | 658 | - | - |
-| 0x89FAE4AC | 659 | - | - |
-| 0xA315DD58 | 660 | - | - |
-| 0x88388E9B | 661 | - | - |
-| 0x9123BFDA | 662 | - | - |
-| 0x16BBA315 | 663 | - | - |
-| 0x0FA09254 (0xFA09254) | 664 | - | - |
-| 0xDFA0432A | 665 | - | - |
-| 0x153F777B | 666 | - | - |
-| 0xBBCC862E | 667 | - | - |
-| 0xED9621A8 | 668 | - | - |
-| 0xF48D10E9 | 669 | - | - |
-| 0xA2D7B76F | 670 | - | - |
-| 0x90E1D5ED | 671 | - | - |
-| 0xEC544B9F | 672 | - | - |
-| 0x1779C922 | 673 | - | - |
-| 0x0E62F863 (0xE62F863) | 674 | - | - |
-| 0xDDE6FD73 | 675 | - | - |
-| 0x08A93A88 (0x8A93A88) | 676 | - | - |
-| 0xC4FDCC32 | 677 | - | - |
-| 0xEFD09FF1 | 678 | - | - |
-| 0xF6CBAEB0 | 679 | - | - |
-| 0xD8A9EBF6 | 680 | - | - |
-| 0xB98A3877 | 681 | - | - |
-| 0xA0910936 | 682 | - | - |
-| 0x8BBC5AF5 | 683 | - | - |
-| 0x92A76BB4 | 684 | - | - |
-| 0x11B20BC9 | 685 | - | - |
-| 0xC1B2DAB7 | 686 | - | - |
-| 0x0C24463A (0xC24463A) | 687 | - | - |
-| 0xDC249744 | 688 | - | - |
-| 0xC53FA605 | 689 | - | - |
-| 0xEE12F5C6 | 690 | - | - |
-| 0xC6BB726B | 691 | - | - |
-| 0xF709C487 | 692 | - | - |
-| 0xB8485240 | 693 | - | - |
-| 0xA1536301 | 694 | - | - |
-| 0x8A7E30C2 | 695 | - | - |
-| 0x93650183 | 696 | - | - |
-| 0x14FD1D4C | 697 | - | - |
-| 0x0DE62C0D (0xDE62C0D) | 698 | - | - |
-| 0xD96B81C1 | 699 | - | - |
-| 0xC070B080 | 700 | - | - |
-| 0xEB5DE343 | 701 | - | - |
-| 0xF246D202 | 702 | - | - |
-| 0xBD0744C5 | 703 | - | - |
-| 0xA41C7584 | 704 | - | - |
-| 0xEA9F8974 | 705 | - | - |
-| 0xF384B835 | 706 | - | - |
-| 0xBCC52EF2 | 707 | - | - |
+| 0xC779185C | 656 | - | `ysp_010` |
+| 0xF54F7ADE | 657 | - | `ysp_030` |
+| 0xBA0EEC19 | 658 | - | `ysp_040` |
+| 0x89FAE4AC | 659 | - | `ysp_160` |
+| 0xA315DD58 | 660 | - | `ysp_050` |
+| 0x88388E9B | 661 | - | `ysp_060` |
+| 0x9123BFDA | 662 | - | `ysp_070` |
+| 0x16BBA315 | 663 | - | `ysp_080` |
+| 0x0FA09254 (0xFA09254) | 664 | - | `ysp_090` |
+| 0xDFA0432A | 665 | - | `ysp_100` |
+| 0x153F777B | 666 | - | `ysp_280` |
+| 0xBBCC862E | 667 | - | `ysp_140` |
+| 0xED9621A8 | 668 | - | `ysp_120` |
+| 0xF48D10E9 | 669 | - | `ysp_130` |
+| 0xA2D7B76F | 670 | - | `ysp_150` |
+| 0x90E1D5ED | 671 | - | `ysp_170` |
+| 0xEC544B9F | 672 | - | `ysp_020` |
+| 0x1779C922 | 673 | - | `ysp_180` |
+| 0x0E62F863 (0xE62F863) | 674 | - | `ysp_190` |
+| 0xDDE6FD73 | 675 | - | `ysp_200` |
+| 0x08A93A88 (0x8A93A88) | 676 | - | `ysp_490` |
+| 0xC4FDCC32 | 677 | - | `ysp_210` |
+| 0xEFD09FF1 | 678 | - | `ysp_220` |
+| 0xF6CBAEB0 | 679 | - | `ysp_230` |
+| 0xD8A9EBF6 | 680 | - | `ysp_500` |
+| 0xB98A3877 | 681 | - | `ysp_240` |
+| 0xA0910936 | 682 | - | `ysp_250` |
+| 0x8BBC5AF5 | 683 | - | `ysp_260` |
+| 0x92A76BB4 | 684 | - | `ysp_270` |
+| 0x11B20BC9 | 685 | - | `ysp_480` |
+| 0xC1B2DAB7 | 686 | - | `ysp_510` |
+| 0x0C24463A (0xC24463A) | 687 | - | `ysp_290` |
+| 0xDC249744 | 688 | - | `ysp_300` |
+| 0xC53FA605 | 689 | - | `ysp_310` |
+| 0xEE12F5C6 | 690 | - | `ysp_320` |
+| 0xC6BB726B | 691 | - | `ysp_110` |
+| 0xF709C487 | 692 | - | `ysp_330` |
+| 0xB8485240 | 693 | - | `ysp_340` |
+| 0xA1536301 | 694 | - | `ysp_350` |
+| 0x8A7E30C2 | 695 | - | `ysp_360` |
+| 0x93650183 | 696 | - | `ysp_370` |
+| 0x14FD1D4C | 697 | - | `ysp_380` |
+| 0x0DE62C0D (0xDE62C0D) | 698 | - | `ysp_390` |
+| 0xD96B81C1 | 699 | - | `ysp_400` |
+| 0xC070B080 | 700 | - | `ysp_410` |
+| 0xEB5DE343 | 701 | - | `ysp_420` |
+| 0xF246D202 | 702 | - | `ysp_430` |
+| 0xBD0744C5 | 703 | - | `ysp_440` |
+| 0xA41C7584 | 704 | - | `ysp_450` |
+| 0xEA9F8974 | 705 | - | `ysp_520` |
+| 0xF384B835 | 706 | - | `ysp_530` |
+| 0xBCC52EF2 | 707 | - | `ysp_540` |
 | 0x2A4F4CDE | 708 | - | - |
 | 0xE6E54C40 | 709 | - | - |
 | 0x9A08A489 | 710 | Checks if you have claimed your reward from Nokotopia's chief (Pandanoko) today. | `day_flg_y211010` |
@@ -1222,12 +1222,12 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xEDEE46DE | 1207 | Checks if the story scene ev70_1220 has been seen. | `ev70_1220` |
 | 0x925152B3 | 1208 | - | `ev05_btl0020` |
 | 0x9E72F21A | 1209 | - | - |
-| 0x8DDEE2A3 | 1210 | - | - |
-| 0x14D7B319 | 1211 | - | - |
-| 0x63D0838F | 1212 | - | - |
-| 0xFDB4162C | 1213 | - | - |
-| 0x8AB326BA | 1214 | - | - |
-| 0x13BA7700 | 1215 | - | - |
+| 0x8DDEE2A3 | 1210 | - | `flg_diary_01` |
+| 0x14D7B319 | 1211 | - | `flg_diary_02` |
+| 0x63D0838F | 1212 | - | `flg_diary_03` |
+| 0xFDB4162C | 1213 | - | `flg_diary_04` |
+| 0x8AB326BA | 1214 | - | `flg_diary_05` |
+| 0x13BA7700 | 1215 | - | `flg_diary_06` |
 | 0xAD0A76B3 | 1216 | - | - |
 | 0x68AD483D | 1217 | - | - |
 | 0xCEDA4389 | 1218 | - | - |
@@ -1531,9 +1531,9 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x3187334A | 1516 | - | - |
 | 0x8F67980F | 1517 | - | - |
 | 0xFEF7467B | 1518 | - | - |
-| 0x587C8C95 | 1519 | - | - |
-| 0xC175DD2F | 1520 | - | - |
-| 0xB672EDB9 | 1521 | - | - |
+| 0x587C8C95 | 1519 | - | `gate_goal_01` |
+| 0xC175DD2F | 1520 | - | `gate_goal_02` |
+| 0xB672EDB9 | 1521 | - | `gate_goal_03` |
 | 0x0FFDA5E9 (0xFFDA5E9) | 1522 | Checks if the story scene ev51_5000 has been seen. | `ev51_5000` |
 | 0x728A51AC | 1523 | Checks if the story scene ev51_5050 has been seen. | `ev51_5050` |
 | 0x0C797187 (0xC797187) | 1524 | Checks if the story scene ev51_5200 has been seen. | `ev51_5200` |
@@ -1794,7 +1794,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x6485D410 | 1779 | Checks if the Mirapo at Yo-kai World World's Edge is unlocked. | `warp_t001d41` |
 | 0xFD8C85AA | 1780 | Checks if the Mirapo at Yo-kai World Entry Hall is unlocked. | `warp_t001d42` |
 | 0x40093CE5 | 1781 | Checks if the Mirapo at Mount Wildwood Summit is unlocked. (Warp #08) | `warp_t102d02` |
-| 0x7566A379 | 1782 | - | - |
+| 0x7566A379 | 1782 | - | `warp_t121g00_02` |
 | 0x621BD94D | 1783 | Checks if the Mirapo at Fullface Rock is unlocked. | `warp_t131d03` |
 | 0xACF880B6 | 1784 | - | `t103d41` |
 | 0x3A69876F | 1785 | - | `t106d33` |
@@ -2300,7 +2300,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xE7AA5C54 | 2285 | Bugs: Swarming! Active (Weather Event) | - |
 | 0x90AD6CC2 | 2286 | Fish: Good fishing! Active (Weather Event) | - |
 | 0xE8A2453B | 2287 | - | - |
-| 0x8B10A06F | 2288 | - | - |
+| 0x8B10A06F | 2288 | - | `day_flg_makie` |
 | 0xED6921E4 | 2289 | - | - |
 | 0x7460705E | 2290 | - | - |
 | 0x036740C8 (0x36740C8) | 2291 | - | - |
@@ -2338,16 +2338,16 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x23DD6425 | 2323 | - | `tournament08` |
 | 0x54DA54B3 | 2324 | - | `tournament09` |
 | 0x341DDD56 | 2325 | - | `tournament10` |
-| 0x8C13CEDD | 2326 | - | - |
-| 0x151A9F67 | 2327 | - | - |
-| 0x621DAFF1 | 2328 | - | - |
-| 0xFC793A52 | 2329 | - | - |
-| 0x8B7E0AC4 | 2330 | - | - |
-| 0x12775B7E | 2331 | - | - |
-| 0x65706BE8 | 2332 | - | - |
-| 0xF5CF7679 | 2333 | - | - |
-| 0x82C846EF | 2334 | - | - |
-| 0xE20FCF0A | 2335 | - | - |
+| 0x8C13CEDD | 2326 | - | `bossrush01` |
+| 0x151A9F67 | 2327 | - | `bossrush02` |
+| 0x621DAFF1 | 2328 | - | `bossrush03` |
+| 0xFC793A52 | 2329 | - | `bossrush04` |
+| 0x8B7E0AC4 | 2330 | - | `bossrush05` |
+| 0x12775B7E | 2331 | - | `bossrush06` |
+| 0x65706BE8 | 2332 | - | `bossrush07` |
+| 0xF5CF7679 | 2333 | - | `bossrush08` |
+| 0x82C846EF | 2334 | - | `bossrush09` |
+| 0xE20FCF0A | 2335 | - | `bossrush10` |
 | 0xEF015E9E | 2336 | - | `mission01` |
 | 0x76080F24 | 2337 | - | `mission02` |
 | 0x010F3FB2 (0x10F3FB2) | 2338 | - | `mission03` |
@@ -2636,7 +2636,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xD646CCDB | 61 | Checks how much stock is left for Bantery Bakery's Curry Bread. | `shpN006_03` |
 | 0xC985A65D | 62 | - | `shpN039_03` |
 | 0xE18C4284 | 63 | - | `shpN036_06` |
-| 0xBC694B53 | 64 | - | - |
+| 0xBC694B53 | 64 | - | `nazo_t102g00_02_cnt` |
 | 0xAFD49481 | 65 | - | - |
 | 0xD7C5200E | 66 | - | - |
 | 0x677CF8CA | 67 | - | - |
@@ -2919,7 +2919,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x7DC7CDC8 | 374 | - | - |
 | 0xE3A3586B | 375 | - | - |
 | 0x46EDD0CF | 376 | - | - |
-| 0x944F30B6 | 377 | - | - |
+| 0x944F30B6 | 377 | - | `cnt_gomamiso` |
 | 0xDEA3FEA5 | 378 | - | - |
 | 0xA9A4CE33 | 379 | - | - |
 | 0x30AD9F89 | 380 | - | - |
@@ -3909,7 +3909,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x5D130AE2 | 19 | - | `orgeTimeDoorAppear_second` |
 | 0x974BB3D3 | 21 | - | `tmp_byte_quest_rank` |
 | 0x386B243E | 23 | - | `tmp_npc_talk_sel` |
-| 0xE5D4C20D | 24 | - | - |
+| 0xE5D4C20D | 24 | - | `tmp_rbkpnum` |
 | 0x1331193D | 27 | - | - |
 | 0x8A0BE7F0 | 30 | - | `tmp_gate_rest_enemy` |
 | 0x578FE84E | 31 | - | - |
