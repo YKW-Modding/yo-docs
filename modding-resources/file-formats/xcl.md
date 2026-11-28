@@ -14,6 +14,7 @@ has_children: true
 **Endianness:** Little-endian<br/>
 **Used in:** Yo-kai Watch Blasters, Yo-kai Watch 3, Yo-kai Watch Busters 2<br/>
 **Alignment:** 4 Byte Alignment<br/>
+**Reference tool**: [yw-xcl](https://github.com/n123git/yw-xcl)<br/>
 
 `.xcl` (X CoLlision) is a proprietary collision format developed by Level-5.
 Later games use a different engine (and therefore no longer `.xcl`) and earlier games used `.prm` (mesh) collisions.
