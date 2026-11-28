@@ -3668,8 +3668,8 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x8920FFE7 | 75 | - | - |
 | 0x32815EF3 | 76 | - | - |
 | 0xAF3532A1 | 77 | - | `shpN021_04` |
-| 0x0CE98A12 (0xCE98A12) | 78 | - | - |
-| 0xA5CA6888 | 79 | - | - |
+| 0x0CE98A12 (0xCE98A12) | 78 | - | `talk_y152000` |
+| 0xA5CA6888 | 79 | - | `posi_y152000` |
 | 0x720227E9 | 80 | - | `shpN125_07` |
 | 0xC2CAB58D | 81 | - | - |
 | 0x472B3CE5 | 82 | - | `good_boy_a_usa` |
