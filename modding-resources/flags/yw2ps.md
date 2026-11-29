@@ -1167,11 +1167,11 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x254DBAA2 | 1152 | Checks if the password LCK2WH15PR has been entered. | - |
 | 0x524A8A34 | 1153 | Checks if the password J1B@NY@N! has been entered. | - |
 | 0xCB43DB8E | 1154 | Checks if the password 3V3RYWH3R3 has been entered. | - |
-| 0xD7AE6568 | 1155 | - | - |
-| 0x4EA734D2 | 1156 | - | - |
-| 0x39A00444 | 1157 | - | - |
-| 0xA7C491E7 | 1158 | - | - |
-| 0xD0C3A171 | 1159 | - | - |
+| 0xD7AE6568 | 1155 | - | `ec_data_get_01` |
+| 0x4EA734D2 | 1156 | - | `ec_data_get_02` |
+| 0x39A00444 | 1157 | - | `ec_data_get_03` |
+| 0xA7C491E7 | 1158 | - | `ec_data_get_04` |
+| 0xD0C3A171 | 1159 | - | `ec_data_get_05` |
 | 0x49CAF0CB | 1160 | - | - |
 | 0x3ECDC05D | 1161 | - | - |
 | 0xAE72DDCC | 1162 | - | - |
@@ -2587,7 +2587,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xB3E9494F | 7 | Checks what version you are playing. (Transferred saves appear to inherit the version it was previously from) 1 = Bony Spirits, 2 = Fleshy Souls | - |
 | 0x78002D2E | 8 | - | `count_offertory box` |
 | 0x74CAA867 | 9 | - | `count_gold_egg` |
-| 0xDF0B0383 | 11 | Checks what doughnut you have selected. 1 = Spirit Doughnuts, 2 = Soul Doughnuts  | - |
+| 0xDF0B0383 | 11 | Checks what doughnut you have selected. 1 = Spirit Doughnuts, 2 = Soul Doughnuts  | `ev_branch_01` |
 | 0xA6D7BB27 | 12 | Checks which Yo-kai side you have selected. 0 = Undecided, 1 = Bony, 2 = Fleshy. | - |
 | 0xEE5E8CA9 | 13 | Counts the amount of death. After reaching 255 it caps out instead of overflowing. | `count_died` |
 | 0x5CAB924C | 14 | - | `passcomm_num` |
@@ -3820,9 +3820,9 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x469F91A9 | 97 | - | `tmp_quest_tlk_cnt_03` |
 | 0x0CEF6188 (0xCEF6188) | 98 | - | `tmp_quest_battle` |
 | 0x8A47C32D | 99 | - | `tmp_watchmap_battle` |
-| 0xB0BA8BF8 | 100 | - | - |
-| 0x29B3DA42 | 101 | - | - |
-| 0x5EB4EAD4 | 102 | - | - |
+| 0xB0BA8BF8 | 100 | - | `tmp_music_01` |
+| 0x29B3DA42 | 101 | - | `tmp_music_02` |
+| 0x5EB4EAD4 | 102 | - | `tmp_music_03` |
 | 0xEC636EB8 | 103 | - | - |
 | 0xF58E123F | 104 | - | - |
 | 0x8324D669 | 105 | - | - |
