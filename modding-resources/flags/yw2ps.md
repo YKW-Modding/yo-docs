@@ -1567,7 +1567,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x068CFA1A (0x68CFA1A) | 1552 | - | `yspot_find_196` |
 | 0x718BCA8C | 1553 | - | `yspot_find_197` |
 | 0xE134D71D | 1554 | - | `yspot_find_198` |
-| 0xDA6CD404 | 1555 | - | `flg_x001000_first` |
+| 0xDA6CD404 | 1555 | Checks if you have met Gargaros. | `flg_x001000_first` |
 | 0xE902ED20 | 1556 | - | `yspot_end_181` |
 | 0x700BBC9A | 1557 | - | `yspot_end_182` |
 | 0x070C8C0C (0x70C8C0C) | 1558 | - | `yspot_end_183` |
@@ -1586,7 +1586,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x6E7D49C2 | 1571 | - | `yspot_end_196` |
 | 0x197A7954 | 1572 | - | `yspot_end_197` |
 | 0x89C564C5 | 1573 | - | `yspot_end_198` |
-| 0x55CC16C7 | 1574 | - | `day_flg_x001000` |
+| 0x55CC16C7 | 1574 | Checks if you have fought Gargaros today. | `day_flg_x001000` |
 | 0x743EC219 | 1575 | Checks if the password I4T9G9S9 has been used. | `flg_password_1101` |
 | 0xED3793A3 | 1576 | Checks if the password T5L5I4L3 has been used. | `flg_password_1102` |
 | 0x9A30A335 | 1577 | Checks if the password V7U6I9B5 has been used. | `flg_password_1103` |
@@ -2106,7 +2106,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xA3551F7A | 2091 | - | - |
 | 0x3A5C4EC0 | 2092 | - | - |
 | 0x4D5B7E56 | 2093 | - | - |
-| 0x315B6F07 | 2094 | - | `flg_x002000_first` |
+| 0x315B6F07 | 2094 | Checks if you have met Ogralus. | `flg_x002000_first` |
 | 0x4CCCF7E0 | 2095 | - | `territory_t102g00_01` |
 | 0xD5C5A65A | 2096 | - | `territory_t102g00_02` |
 | 0xA2C296CC | 2097 | - | `territory_t102g00_03` |
@@ -2120,8 +2120,8 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x527C1B03 | 2105 | Checks if you have met Komasan S. | `flg_y159900_first` |
 | 0x9ED61B9D | 2106 | Checks if you have met Komajiro S. | `flg_y159910_first` |
 | 0x34CA0E53 | 2107 | - | - |
-| 0xA1B1EBD6 | 2108 | - | `flg_y134020_first` |
-| 0xF1882DA2 | 2109 | - | `flg_y221020_first` |
+| 0xA1B1EBD6 | 2108 | Checks if you have met Darkyubi. | `flg_y134020_first` |
+| 0xF1882DA2 | 2109 | Checks if you have met Illuminoct. | `flg_y221020_first` |
 | 0xE71AB877 | 2110 | Checks if you have met Moximous N/Moximous K. | `flg_y354000_first` |
 | 0x2F1CC2DA | 2111 | - | `territory_t104g00_01` |
 | 0xB6159360 | 2112 | - | `territory_t104g00_02` |
@@ -2130,7 +2130,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xF16D30DD | 2115 | - | - |
 | 0x68646167 | 2116 | - | - |
 | 0x1F6351F1 | 2117 | - | - |
-| 0x4779B929 | 2118 | - | `day_flg_x002000` |
+| 0x4779B929 | 2118 | Checks if you have fought Ogralus today. | `day_flg_x002000` |
 | 0x896BC96E | 2119 | - | `territory_t105g00_01` |
 | 0xED63D5C7 | 2120 | Checks if you have fought Jibanyan S today. | `day_flg_y152900` |
 | 0x3A6252C6 | 2121 | Checks if you have fought Komasan S today. | `day_flg_y159900` |
