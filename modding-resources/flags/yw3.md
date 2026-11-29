@@ -658,22 +658,22 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x5AC50CCD | 702 | - | `pass_colb_22` |
 | 0x2DC23C5B | 703 | - | `pass_colb_23` |
 | 0xB3A6A9F8 | 704 | - | `pass_colb_24` |
-| 0x03313C8F (0x3313C8F) | 705 | - | - |
+| 0x03313C8F (0x3313C8F) | 705 | - | `pass_tekki_01` |
 | 0x9CFBEEFE | 706 | - | - |
-| 0x9A386D35 | 707 | - | - |
-| 0xED3F5DA3 | 708 | - | - |
-| 0x735BC800 | 709 | - | - |
-| 0x045CF896 (0x45CF896) | 710 | - | - |
-| 0x9D55A92C | 711 | - | - |
-| 0xEA5299BA | 712 | - | - |
-| 0x7AED842B | 713 | - | - |
-| 0x0DEAB4BD (0xDEAB4BD) | 714 | - | - |
-| 0x6D2D3D58 | 715 | - | - |
-| 0x1A2A0DCE | 716 | - | - |
-| 0x83235C74 | 717 | - | - |
-| 0xF4246CE2 | 718 | - | - |
-| 0x6A40F941 | 719 | - | - |
-| 0x1D47C9D7 | 720 | - | - |
+| 0x9A386D35 | 707 | - | `pass_tekki_02` |
+| 0xED3F5DA3 | 708 | - | `pass_tekki_03` |
+| 0x735BC800 | 709 | - | `pass_tekki_04` |
+| 0x045CF896 (0x45CF896) | 710 | - | `pass_tekki_05` |
+| 0x9D55A92C | 711 | - | `pass_tekki_06` |
+| 0xEA5299BA | 712 | - | `pass_tekki_07` |
+| 0x7AED842B | 713 | - | `pass_tekki_08` |
+| 0x0DEAB4BD (0xDEAB4BD) | 714 | - | `pass_tekki_09` |
+| 0x6D2D3D58 | 715 | - | `pass_tekki_10` |
+| 0x1A2A0DCE | 716 | - | `pass_tekki_11` |
+| 0x83235C74 | 717 | - | `pass_tekki_12` |
+| 0xF4246CE2 | 718 | - | `pass_tekki_13` |
+| 0x6A40F941 | 719 | - | `pass_tekki_14` |
+| 0x1D47C9D7 | 720 | - | `pass_tekki_15` |
 | 0x9F7A40AC | 721 | - | `t001b21` |
 | 0xD03BD66B | 722 | - | `t001b51` |
 | 0x3E35B747 | 723 | - | `t001b53` |
