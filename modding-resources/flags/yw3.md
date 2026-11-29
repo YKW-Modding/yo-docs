@@ -150,7 +150,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x320B9764 | 155 | - | - |
 | 0x22BEF6EF | 156 | - | `apps_y_spot_release` |
 | 0x55130DBD | 157 | - | - |
-| 0xE434FFFF | 158 | - | - |
+| 0xE434FFFF | 158 | - | `apps_friend_book_release` |
 | 0x5EDE5FB0 | 159 | - | `vs_release` |
 | 0x794B1F0D | 160 | - | `apps_vs_release` |
 | 0xD05D1E41 | 161 | - | `apps_trade_release` |
@@ -3623,7 +3623,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x25BD6200 | 28 | - | `wanted_limit_day` |
 | 0x42A66AF6 | 29 | - | - |
 | 0xE4ED480E | 30 | - | - |
-| 0xEC5A92F8 | 31 | - | - |
+| 0xEC5A92F8 | 31 | - | `wanted_continuum_clear` |
 | 0xDE3AEC45 | 32 | - | `bad_time_change` |
 | 0x2F508D80 | 33 | - | - |
 | 0x870695F5 | 35 | - | `best_record_rank` |
