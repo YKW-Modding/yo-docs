@@ -2148,8 +2148,8 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x88FC40D8 | 2133 | - | - |
 | 0x1698D57B | 2134 | - | - |
 | 0x6871A0EB | 2135 | - | `day_flg_qs0123_end` |
-| 0x411DA171 | 2136 | - | `day_flg_x461000` |
-| 0x31DF2538 | 2137 | - | `flg_x461000_first` |
+| 0x411DA171 | 2136 | Checks if you have fought Kabuking today. | `day_flg_x461000` |
+| 0x31DF2538 | 2137 | Checks if you have met Kabuking. | `flg_x461000_first` |
 | 0x1EF4D847 | 2138 | - | `territory_t107g00_01` |
 | 0xC0852A40 | 2139 | - | - |
 | 0x3F01EA00 | 2140 | - | `territory_t121g00_01` |
