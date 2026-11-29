@@ -126,9 +126,9 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xC27065E9             | 153  | - | `passcomm_ex_send` |
 | 0x3CDB0D89             | 154  | - | `passcomm_ex_recv` |
 | 0xEB87E5AB             | 155  | - | `passcomm_regist` |
-| 0x0CA98B84 (0xCA98B84) | 156  | - | `connected_yw2_g` |
-| 0x9C169615             | 157  | - | `connected_yw2_h` |
-| 0x16735FF9             | 158  | - | `connected_yw2_s` |
+| 0x0CA98B84 (0xCA98B84) | 156  | Checks if connected to a copy of Yo-kai Watch 2: Bony Spirits. | `connected_yw2_g` |
+| 0x9C169615             | 157  | Checks if connected to a copy of Yo-kai Watch 2: Fleshy Souls. | `connected_yw2_h` |
+| 0x16735FF9             | 158  | Checks if connected to a copy of Yo-kai Watch 2: Psychic Specters. | `connected_yw2_s` |
 | 0x44B7F117             | 159  | Checks if you can take on "Red Palace 21" and "21st Century Dogs". | - |
 | 0x245F00CD             | 160  | - | - |
 | 0x0AD4B5ED (0xAD4B5ED) | 161  | - | - |

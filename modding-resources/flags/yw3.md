@@ -3671,14 +3671,14 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x0CE98A12 (0xCE98A12) | 78 | - | `talk_y152000` |
 | 0xA5CA6888 | 79 | - | `posi_y152000` |
 | 0x720227E9 | 80 | - | `shpN125_07` |
-| 0xC2CAB58D | 81 | - | - |
-| 0x472B3CE5 | 82 | - | `good_boy_a_usa` |
-| 0xD07F1A63 | 83 | - | - |
-| 0x008B4635 (0x8B4635) | 84 | - | `good_boy_b_usa` |
-| 0x0932C38E (0x932C38E) | 85 | - | - |
-| 0xDEE99529 | 86 | - | `bad_boy_a_usa` |
-| 0x1B876C60 | 87 | - | - |
-| 0x9949EFF9 | 88 | - | `bad_boy_b_usa` |
+| 0xC2CAB58D | 81 | Japanese Positive Karma A. | `good_boy_a_jp` |
+| 0x472B3CE5 | 82 | BBQ Positive Karma A. | `good_boy_a_usa` |
+| 0xD07F1A63 | 83 | Japanese Positive Karma B. | `good_boy_b_jp` |
+| 0x008B4635 (0x8B4635) | 84 | BBQ Positive Karma B. | `good_boy_b_usa` |
+| 0x0932C38E (0x932C38E) | 85 | Japanese Negative Karma A. | `bad_boy_a_jp` |
+| 0xDEE99529 | 86 | BBQ Negative Karma A. | `bad_boy_a_usa` |
+| 0x1B876C60 | 87 | Japanese Negative Karma B. | `bad_boy_b_jp` |
+| 0x9949EFF9 | 88 | BBQ Negative Karma B. | `bad_boy_b_usa` |
 | 0xCFB3C384 | 89 | - | - |
 | 0x85177784 | 90 | - | `shpN125_15` |
 | 0x7659A559 | 99 | - | - |
