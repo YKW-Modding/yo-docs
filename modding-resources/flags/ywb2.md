@@ -4401,7 +4401,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x8CEC6677 | 30 | - | `tmp_gym_state` |
 | 0x1331193D | 31 | - | - |
 | 0x386B243E | 32 | - | `tmp_npc_talk_sel` |
-| 0xE5D4C20D | 33 | - | - |
+| 0xE5D4C20D | 33 | Amount of BP/KP recieved. | `tmp_rbkpnum` |
 | 0x4436A697 | 34 | - | - |
 | 0xF023B5B1 | 35 | - | `tmp_train_event_type` |
 | 0x1EEFFF35 | 36 | - | - |
