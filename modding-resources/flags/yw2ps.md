@@ -3909,7 +3909,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x5D130AE2 | 19 | - | `orgeTimeDoorAppear_second` |
 | 0x974BB3D3 | 21 | - | `tmp_byte_quest_rank` |
 | 0x386B243E | 23 | - | `tmp_npc_talk_sel` |
-| 0xE5D4C20D | 24 | - | - |
+| 0xE5D4C20D | 24 | - | `tmp_rbkpnum` |
 | 0x1331193D | 27 | - | - |
 | 0x8A0BE7F0 | 30 | - | `tmp_gate_rest_enemy` |
 | 0x578FE84E | 31 | - | - |
