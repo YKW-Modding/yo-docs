@@ -720,8 +720,8 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xEA9F8974 | 705 | - | `ysp_520` |
 | 0xF384B835 | 706 | - | `ysp_530` |
 | 0xBCC52EF2 | 707 | - | `ysp_540` |
-| 0x2A4F4CDE | 708 | - | `flg_y211000_first` |
-| 0xE6E54C40 | 709 | - | `flg_y211010_first` |
+| 0x2A4F4CDE | 708 | Checks if you have met Noko. | `flg_y211000_first` |
+| 0xE6E54C40 | 709 | Checks if you have met Nokotopia's chief (Pandanoko). | `flg_y211010_first` |
 | 0x9A08A489 | 710 | Checks if you have claimed your reward from Nokotopia's chief (Pandanoko) today. | `day_flg_y211010` |
 | 0x48E8BEC7 | 711 | - | `yspot_find_001` |
 | 0xD1E1EF7D | 712 | - | `yspot_find_002` |
