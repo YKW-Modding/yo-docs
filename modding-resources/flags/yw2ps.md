@@ -94,7 +94,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xD05D1E41 | 78 | Checks if the Medal Swap app is unlocked. | `apps_trade_release` |
 | 0x6826BCB0 | 79 | Checks if the Weather app is unlocked. | `apps_weather_release` |
 | 0x7B97F16C | 80 | Checks if the Trophies app is unlocked. | `apps_trophy_release` |
-| 0xE434FFFF | 81 | Checks if the Contacts/Friends app is unlocked. | - |
+| 0xE434FFFF | 81 | Checks if the Contacts/Friends app is unlocked. | `apps_friend_book_release` |
 | 0xB42589B1 | 82 | - | - |
 | 0x187D3371 | 83 | - | - |
 | 0x7D2EC7B5 | 84 | - | - |
@@ -597,33 +597,33 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x60850F27 | 582 | - | - |
 | 0xCD64AD12 | 583 | Checks if you have unlocked the Trophy Room. | `t106i23_open` |
 | 0xBAE3EE5F | 584 | - | - |
-| 0xB17D48A1 | 585 | - | - |
+| 0xB17D48A1 | 585 | - | `t104i37_01` |
 | 0x76C15718 | 586 | Checks if 4F at the Springdale Business Tower has been unlocked. | `office building_floor_4` |
 | 0x03BF23DF (0x3BF23DF) | 587 | Checks if 13F at the Springdale Business Tower has been unlocked. | `office building_floor_13` |
 | 0x3B5A580B | 588 | - | - |
 | 0x66B60907 | 589 | - | - |
 | 0x9380A713 | 590 | - | `day_flg_x191000` |
-| 0x5E3694FC | 591 | - | - |
-| 0xC73FC546 | 592 | - | - |
-| 0x69E864CE | 593 | - | - |
-| 0xF0E13574 | 594 | - | - |
-| 0xD15403AB | 595 | - | - |
-| 0x485D5211 | 596 | - | - |
-| 0x893713FD | 597 | - | - |
-| 0x103E4247 | 598 | - | - |
-| 0x318B7498 | 599 | - | - |
-| 0xA8822522 | 600 | - | - |
+| 0x5E3694FC | 591 | - | `t105d13_01` |
+| 0xC73FC546 | 592 | - | `t105d13_02` |
+| 0x69E864CE | 593 | - | `t105d16_01` |
+| 0xF0E13574 | 594 | - | `t105d16_02` |
+| 0xD15403AB | 595 | - | `t105d17_01` |
+| 0x485D5211 | 596 | - | `t105d17_02` |
+| 0x893713FD | 597 | - | `t105d18_01` |
+| 0x103E4247 | 598 | - | `t105d18_02` |
+| 0x318B7498 | 599 | - | `t105d19_01` |
+| 0xA8822522 | 600 | - | `t105d19_02` |
 | 0xF5D3FA1F | 601 | - | - |
-| 0xBF17158A | 602 | - | - |
-| 0x261E4430 | 603 | - | - |
-| 0x511974A6 | 604 | - | - |
-| 0xCF7DE105 | 605 | - | - |
-| 0xB87AD193 | 606 | - | - |
-| 0xADA2BA64 | 607 | - | - |
-| 0x34ABEBDE | 608 | - | - |
-| 0x43ACDB48 | 609 | - | - |
-| 0xDDC84EEB | 610 | - | - |
-| 0xAACF7E7D | 611 | - | - |
+| 0xBF17158A | 602 | - | `t106d31_01` |
+| 0x261E4430 | 603 | - | `t106d31_02` |
+| 0x511974A6 | 604 | - | `t106d31_03` |
+| 0xCF7DE105 | 605 | - | `t106d31_04` |
+| 0xB87AD193 | 606 | - | `t106d31_05` |
+| 0xADA2BA64 | 607 | - | `t106d32_01` |
+| 0x34ABEBDE | 608 | - | `t106d32_02` |
+| 0x43ACDB48 | 609 | - | `t106d32_03` |
+| 0xDDC84EEB | 610 | - | `t106d32_04` |
+| 0xAACF7E7D | 611 | - | `t106d32_05` |
 | 0xA5EC8142 | 612 | - | - |
 | 0x27BE65F7 | 613 | - | - |
 | 0x4FC10192 | 614 | - | - |
@@ -668,60 +668,60 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x09A940C3 (0x9A940C3) | 653 | - | - |
 | 0x34C96973 | 654 | - | - |
 | 0x33474B42 | 655 | Checks if the tutorial "Psychic Blasters" has been read; this hides the NEW! icon. | `new_hlp_700` |
-| 0xC779185C | 656 | - | - |
-| 0xF54F7ADE | 657 | - | - |
-| 0xBA0EEC19 | 658 | - | - |
-| 0x89FAE4AC | 659 | - | - |
-| 0xA315DD58 | 660 | - | - |
-| 0x88388E9B | 661 | - | - |
-| 0x9123BFDA | 662 | - | - |
-| 0x16BBA315 | 663 | - | - |
-| 0x0FA09254 (0xFA09254) | 664 | - | - |
-| 0xDFA0432A | 665 | - | - |
-| 0x153F777B | 666 | - | - |
-| 0xBBCC862E | 667 | - | - |
-| 0xED9621A8 | 668 | - | - |
-| 0xF48D10E9 | 669 | - | - |
-| 0xA2D7B76F | 670 | - | - |
-| 0x90E1D5ED | 671 | - | - |
-| 0xEC544B9F | 672 | - | - |
-| 0x1779C922 | 673 | - | - |
-| 0x0E62F863 (0xE62F863) | 674 | - | - |
-| 0xDDE6FD73 | 675 | - | - |
-| 0x08A93A88 (0x8A93A88) | 676 | - | - |
-| 0xC4FDCC32 | 677 | - | - |
-| 0xEFD09FF1 | 678 | - | - |
-| 0xF6CBAEB0 | 679 | - | - |
-| 0xD8A9EBF6 | 680 | - | - |
-| 0xB98A3877 | 681 | - | - |
-| 0xA0910936 | 682 | - | - |
-| 0x8BBC5AF5 | 683 | - | - |
-| 0x92A76BB4 | 684 | - | - |
-| 0x11B20BC9 | 685 | - | - |
-| 0xC1B2DAB7 | 686 | - | - |
-| 0x0C24463A (0xC24463A) | 687 | - | - |
-| 0xDC249744 | 688 | - | - |
-| 0xC53FA605 | 689 | - | - |
-| 0xEE12F5C6 | 690 | - | - |
-| 0xC6BB726B | 691 | - | - |
-| 0xF709C487 | 692 | - | - |
-| 0xB8485240 | 693 | - | - |
-| 0xA1536301 | 694 | - | - |
-| 0x8A7E30C2 | 695 | - | - |
-| 0x93650183 | 696 | - | - |
-| 0x14FD1D4C | 697 | - | - |
-| 0x0DE62C0D (0xDE62C0D) | 698 | - | - |
-| 0xD96B81C1 | 699 | - | - |
-| 0xC070B080 | 700 | - | - |
-| 0xEB5DE343 | 701 | - | - |
-| 0xF246D202 | 702 | - | - |
-| 0xBD0744C5 | 703 | - | - |
-| 0xA41C7584 | 704 | - | - |
-| 0xEA9F8974 | 705 | - | - |
-| 0xF384B835 | 706 | - | - |
-| 0xBCC52EF2 | 707 | - | - |
-| 0x2A4F4CDE | 708 | - | - |
-| 0xE6E54C40 | 709 | - | - |
+| 0xC779185C | 656 | - | `ysp_010` |
+| 0xF54F7ADE | 657 | - | `ysp_030` |
+| 0xBA0EEC19 | 658 | - | `ysp_040` |
+| 0x89FAE4AC | 659 | - | `ysp_160` |
+| 0xA315DD58 | 660 | - | `ysp_050` |
+| 0x88388E9B | 661 | - | `ysp_060` |
+| 0x9123BFDA | 662 | - | `ysp_070` |
+| 0x16BBA315 | 663 | - | `ysp_080` |
+| 0x0FA09254 (0xFA09254) | 664 | - | `ysp_090` |
+| 0xDFA0432A | 665 | - | `ysp_100` |
+| 0x153F777B | 666 | - | `ysp_280` |
+| 0xBBCC862E | 667 | - | `ysp_140` |
+| 0xED9621A8 | 668 | - | `ysp_120` |
+| 0xF48D10E9 | 669 | - | `ysp_130` |
+| 0xA2D7B76F | 670 | - | `ysp_150` |
+| 0x90E1D5ED | 671 | - | `ysp_170` |
+| 0xEC544B9F | 672 | - | `ysp_020` |
+| 0x1779C922 | 673 | - | `ysp_180` |
+| 0x0E62F863 (0xE62F863) | 674 | - | `ysp_190` |
+| 0xDDE6FD73 | 675 | - | `ysp_200` |
+| 0x08A93A88 (0x8A93A88) | 676 | - | `ysp_490` |
+| 0xC4FDCC32 | 677 | - | `ysp_210` |
+| 0xEFD09FF1 | 678 | - | `ysp_220` |
+| 0xF6CBAEB0 | 679 | - | `ysp_230` |
+| 0xD8A9EBF6 | 680 | - | `ysp_500` |
+| 0xB98A3877 | 681 | - | `ysp_240` |
+| 0xA0910936 | 682 | - | `ysp_250` |
+| 0x8BBC5AF5 | 683 | - | `ysp_260` |
+| 0x92A76BB4 | 684 | - | `ysp_270` |
+| 0x11B20BC9 | 685 | - | `ysp_480` |
+| 0xC1B2DAB7 | 686 | - | `ysp_510` |
+| 0x0C24463A (0xC24463A) | 687 | - | `ysp_290` |
+| 0xDC249744 | 688 | - | `ysp_300` |
+| 0xC53FA605 | 689 | - | `ysp_310` |
+| 0xEE12F5C6 | 690 | - | `ysp_320` |
+| 0xC6BB726B | 691 | - | `ysp_110` |
+| 0xF709C487 | 692 | - | `ysp_330` |
+| 0xB8485240 | 693 | - | `ysp_340` |
+| 0xA1536301 | 694 | - | `ysp_350` |
+| 0x8A7E30C2 | 695 | - | `ysp_360` |
+| 0x93650183 | 696 | - | `ysp_370` |
+| 0x14FD1D4C | 697 | - | `ysp_380` |
+| 0x0DE62C0D (0xDE62C0D) | 698 | - | `ysp_390` |
+| 0xD96B81C1 | 699 | - | `ysp_400` |
+| 0xC070B080 | 700 | - | `ysp_410` |
+| 0xEB5DE343 | 701 | - | `ysp_420` |
+| 0xF246D202 | 702 | - | `ysp_430` |
+| 0xBD0744C5 | 703 | - | `ysp_440` |
+| 0xA41C7584 | 704 | - | `ysp_450` |
+| 0xEA9F8974 | 705 | - | `ysp_520` |
+| 0xF384B835 | 706 | - | `ysp_530` |
+| 0xBCC52EF2 | 707 | - | `ysp_540` |
+| 0x2A4F4CDE | 708 | - | `flg_y211000_first` |
+| 0xE6E54C40 | 709 | - | `flg_y211010_first` |
 | 0x9A08A489 | 710 | Checks if you have claimed your reward from Nokotopia's chief (Pandanoko) today. | `day_flg_y211010` |
 | 0x48E8BEC7 | 711 | - | `yspot_find_001` |
 | 0xD1E1EF7D | 712 | - | `yspot_find_002` |
@@ -1049,106 +1049,106 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x604179DD | 1034 | - | `yspot_end_179` |
 | 0x9E05DDB6 | 1035 | - | `yspot_end_180` |
 | 0x3A6BA89D | 1036 | - | - |
-| 0x75FCA82E | 1037 | Checks if the password I4S9S2I6 has been used. | - |
-| 0xECF5F994 | 1038 | Checks if the password I3V5N9O6 has been used. | - |
-| 0x9BF2C902 | 1039 | Checks if the password U7L4N6L3 has been used. | - |
-| 0x05965CA1 (0x5965CA1) | 1040 | Checks if the password F6S7L9Z7 has been used. | - |
-| 0x72916C37 | 1041 | Checks if the password F2Z3U5T7 has been used. | - |
-| 0xEB983D8D | 1042 | Checks if the password G5N0D6V2 has been used. | - |
-| 0x9C9F0D1B | 1043 | Checks if the password N0S7O3N8 has been used. | - |
-| 0x0C20108A (0xC20108A) | 1044 | Checks if the password N0J3B8T9 has been used. | - |
-| 0x7B27201C | 1045 | Checks if the password L7P9U9T3 has been used. | - |
-| 0x1BE0A9F9 | 1046 | Checks if the password O9N7I4U0 has been used. | - |
-| 0x6CE7996F | 1047 | Checks if the password N5P2T4O6 has been used. | - |
-| 0xF5EEC8D5 | 1048 | Checks if the password Z7P4J8T4 has been used. | - |
-| 0x82E9F843 | 1049 | Checks if the password N7F8S5V9 has been used. | - |
-| 0x1C8D6DE0 | 1050 | Checks if the password O0S5I3D3 has been used. | - |
-| 0x6B8A5D76 | 1051 | Checks if the password N8L0O9N4 has been used. | - |
-| 0xF2830CCC | 1052 | Checks if the password O6N4P3O7 has been used. | - |
-| 0x85843C5A | 1053 | Checks if the password I6N3S0L5 has been used. | - |
-| 0x153B21CB | 1054 | Checks if the password T7L6I9D7 has been used. | - |
-| 0x623C115D | 1055 | Checks if the password S6O7N2B4 has been used. | - |
-| 0x30CDFA3A | 1056 | Checks if the password T5S2S8T5 has been used. | - |
-| 0x47CACAAC | 1057 | Checks if the password S7N7T7D2 has been used. | - |
-| 0xDEC39B16 | 1058 | Checks if the password J4S4T2I5 has been used. | - |
-| 0xA9C4AB80 | 1059 | Checks if the password O2S9I5Z9 has been used. | - |
-| 0x37A03E23 | 1060 | Checks if the password S9Z8I6L3 has been used. | - |
-| 0x40A70EB5 | 1061 | Checks if the password N0S3T7V9 has been used. | - |
-| 0xD9AE5F0F | 1062 | Checks if the password D0T8L7P9 has been used. | - |
-| 0xAEA96F99 | 1063 | Checks if the password L8Z5T9P7 has been used. | - |
-| 0x3E167208 | 1064 | Checks if the password T8L6U4D4 has been used. | - |
-| 0x4911429E | 1065 | Checks if the password L5Z3T9J3 has been used. | - |
-| 0x29D6CB7B | 1066 | Checks if the password S6U2U8O7 has been used. | - |
-| 0x5ED1FBED | 1067 | Checks if the password Z7L6Z0O7 has been used. | - |
-| 0xC7D8AA57 | 1068 | Checks if the password I9N8O9T9 has been used. | - |
-| 0xB0DF9AC1 | 1069 | Checks if the password O5O7I9L5 has been used. | - |
-| 0x2EBB0F62 | 1070 | Checks if the password L3S6N0I6 has been used. | - |
-| 0x59BC3FF4 | 1071 | Checks if the password L7B0I3O8 has been used. | - |
-| 0xC0B56E4E | 1072 | Checks if the password L4O6S6O8 has been used. | - |
-| 0xB7B25ED8 | 1073 | Checks if the password L6O2S0Z3 has been used. | - |
-| 0x270D4349 | 1074 | Checks if the password L0S5S6S6 has been used. | - |
-| 0x500A73DF | 1075 | Checks if the password N5N0N9Z2 has been used. | - |
-| 0x66975DBC | 1076 | Checks if the password S2D9I5N3 has been used. | - |
-| 0x11906D2A | 1077 | Checks if the password T9T7J8L3 has been used. | - |
-| 0x88993C90 | 1078 | Checks if the password P3D6N4L7 has been used. | - |
-| 0xFF9E0C06 | 1079 | Checks if the password B7L6S8N7 has been used. | - |
-| 0x61FA99A5 | 1080 | Checks if the password U5O9L5N7 has been used. | - |
-| 0x16FDA933 | 1081 | Checks if the password O7G2T9L7 has been used. | - |
-| 0x8FF4F889 | 1082 | Checks if the password O3D7N6L0 has been used. | - |
-| 0xF8F3C81F | 1083 | Checks if the password O3S8G9G7 has been used. | - |
-| 0x684CD58E | 1084 | Checks if the password I7D7O2L7 has been used. | - |
-| 0x1F4BE518 | 1085 | Checks if the password S4N3N5U6 has been used. | - |
-| 0x7F8C6CFD | 1086 | Checks if the password T6P8I8J8 has been used. | - |
-| 0x088B5C6B (0x88B5C6B) | 1087 | Checks if the password L7T7Z9O4 has been used. | - |
-| 0x91820DD1 | 1088 | Checks if the password L0I5N0J9 has been used. | - |
-| 0xE6853D47 | 1089 | Checks if the password O4T5Z9N5 has been used. | - |
-| 0x78E1A8E4 | 1090 | Checks if the password P5Z8L7T2 has been used. | - |
-| 0x0FE69872 (0xFE69872) | 1091 | Checks if the password N0I9L9T6 has been used. | - |
-| 0x96EFC9C8 | 1092 | Checks if the password N4T9N8L5 has been used. | - |
-| 0xE1E8F95E | 1093 | Checks if the password B9U3O9T8 has been used. | - |
-| 0x7157E4CF | 1094 | Checks if the password B3O2Z7U9 has been used. | - |
-| 0x0650D459 (0x650D459) | 1095 | Checks if the password O3T9N3U6 has been used. | - |
-| 0x54A13F3E | 1096 | Checks if the password S5F8V8O8 has been used. | - |
-| 0x23A60FA8 | 1097 | Checks if the password O2U3J3D2 has been used. | - |
-| 0xBAAF5E12 | 1098 | Checks if the password L5I3O8G5 has been used. | - |
-| 0xCDA86E84 | 1099 | Checks if the password N3U8Z7V8 has been used. | - |
-| 0x53CCFB27 | 1100 | Checks if the password S9T8S7N7 has been used. | - |
-| 0x24CBCBB1 | 1101 | Checks if the password S9L8V3L4 has been used. | - |
-| 0xBDC29A0B | 1102 | Checks if the password L8V6S3L4 has been used. | - |
-| 0xCAC5AA9D | 1103 | Checks if the password F6O7D6T9 has been used. | - |
-| 0x5A7AB70C | 1104 | Checks if the password O9N9V8I8 has been used. | - |
-| 0x2D7D879A | 1105 | Checks if the password O8Z6O6O5 has been used. | - |
-| 0x4DBA0E7F | 1106 | Checks if the password L4F8L6T6 has been used. | - |
-| 0x3ABD3EE9 | 1107 | Checks if the password S8J4D8I4 has been used. | - |
-| 0xA3B46F53 | 1108 | Checks if the password V7B5I7T3 has been used. | - |
-| 0xD4B35FC5 | 1109 | Checks if the password Z0O5D4N6 has been used. | - |
-| 0x4AD7CA66 | 1110 | Checks if the password T8S6U3N4 has been used. | - |
-| 0x3DD0FAF0 | 1111 | Checks if the password S0Z4O2L4 has been used. | - |
-| 0xA4D9AB4A | 1112 | Checks if the password Z0V5P9I0 has been used. | - |
-| 0xD3DE9BDC | 1113 | Checks if the password B4L2L7Z7 has been used. | - |
-| 0x4361864D | 1114 | Checks if the password O8N8N7I2 has been used. | - |
-| 0x3466B6DB | 1115 | Checks if the password I8L7O2O4 has been used. | - |
-| 0xCA2212B0 | 1116 | Checks if the password J7I7U3N6 has been used. | - |
-| 0xBD252226 | 1117 | Checks if the password S4L9Z8L7 has been used. | - |
-| 0x242C739C | 1118 | Checks if the password G4P3O4S5 has been used. | - |
-| 0x532B430A | 1119 | Checks if the password S7T3Z3Z0 has been used. | - |
-| 0xCD4FD6A9 | 1120 | Checks if the password L5P0S6I4 has been used. | - |
-| 0xBA48E63F | 1121 | Checks if the password S4J2T6T6 has been used. | - |
-| 0x2341B785 | 1122 | Checks if the password I6L0J6J7 has been used. | - |
-| 0x54468713 | 1123 | Checks if the password J6N9O6N6 has been used. | - |
-| 0xC4F99A82 | 1124 | Checks if the password F6I3J7O9 has been used. | - |
-| 0xB3FEAA14 | 1125 | Checks if the password T2S4S5D5 has been used. | - |
-| 0xD33923F1 | 1126 | Checks if the password L3Z5O4Z6 has been used. | - |
-| 0xA43E1367 | 1127 | Checks if the password I5L0O3P5 has been used. | - |
-| 0x3D3742DD | 1128 | Checks if the password O6L6O0Z3 has been used. | - |
-| 0x4A30724B | 1129 | Checks if the password P3S4N2L7 has been used. | - |
-| 0xD454E7E8 | 1130 | Checks if the password L4D6D9Z4 has been used. | - |
-| 0xA353D77E | 1131 | Checks if the password I9I3D7O3 has been used. | - |
-| 0x3A5A86C4 | 1132 | Checks if the password U9L4I5O8 has been used. | - |
-| 0x4D5DB652 | 1133 | Checks if the password L5T8T4L3 has been used. | - |
-| 0xDDE2ABC3 | 1134 | Checks if the password O9T3L3L6 has been used. | - |
-| 0xAAE59B55 | 1135 | Checks if the password N6I6U9G9 has been used. | - |
-| 0x0339F28F (0x339F28F) | 1136 | Checks if the password N4U6I6U5 has been used. | - |
+| 0x75FCA82E | 1037 | Checks if the password I4S9S2I6 has been used. | `flg_password_1001` |
+| 0xECF5F994 | 1038 | Checks if the password I3V5N9O6 has been used. | `flg_password_1002` |
+| 0x9BF2C902 | 1039 | Checks if the password U7L4N6L3 has been used. | `flg_password_1003` |
+| 0x05965CA1 (0x5965CA1) | 1040 | Checks if the password F6S7L9Z7 has been used. | `flg_password_1004` |
+| 0x72916C37 | 1041 | Checks if the password F2Z3U5T7 has been used. | `flg_password_1005` |
+| 0xEB983D8D | 1042 | Checks if the password G5N0D6V2 has been used. | `flg_password_1006` |
+| 0x9C9F0D1B | 1043 | Checks if the password N0S7O3N8 has been used. | `flg_password_1007` |
+| 0x0C20108A (0xC20108A) | 1044 | Checks if the password N0J3B8T9 has been used. | `flg_password_1008` |
+| 0x7B27201C | 1045 | Checks if the password L7P9U9T3 has been used. | `flg_password_1009` |
+| 0x1BE0A9F9 | 1046 | Checks if the password O9N7I4U0 has been used. | `flg_password_1010` |
+| 0x6CE7996F | 1047 | Checks if the password N5P2T4O6 has been used. | `flg_password_1011` |
+| 0xF5EEC8D5 | 1048 | Checks if the password Z7P4J8T4 has been used. | `flg_password_1012` |
+| 0x82E9F843 | 1049 | Checks if the password N7F8S5V9 has been used. | `flg_password_1013` |
+| 0x1C8D6DE0 | 1050 | Checks if the password O0S5I3D3 has been used. | `flg_password_1014` |
+| 0x6B8A5D76 | 1051 | Checks if the password N8L0O9N4 has been used. | `flg_password_1015` |
+| 0xF2830CCC | 1052 | Checks if the password O6N4P3O7 has been used. | `flg_password_1016` |
+| 0x85843C5A | 1053 | Checks if the password I6N3S0L5 has been used. | `flg_password_1017` |
+| 0x153B21CB | 1054 | Checks if the password T7L6I9D7 has been used. | `flg_password_1018` |
+| 0x623C115D | 1055 | Checks if the password S6O7N2B4 has been used. | `flg_password_1019` |
+| 0x30CDFA3A | 1056 | Checks if the password T5S2S8T5 has been used. | `flg_password_1020` |
+| 0x47CACAAC | 1057 | Checks if the password S7N7T7D2 has been used. | `flg_password_1021` |
+| 0xDEC39B16 | 1058 | Checks if the password J4S4T2I5 has been used. | `flg_password_1022` |
+| 0xA9C4AB80 | 1059 | Checks if the password O2S9I5Z9 has been used. | `flg_password_1023` |
+| 0x37A03E23 | 1060 | Checks if the password S9Z8I6L3 has been used. | `flg_password_1024` |
+| 0x40A70EB5 | 1061 | Checks if the password N0S3T7V9 has been used. | `flg_password_1025` |
+| 0xD9AE5F0F | 1062 | Checks if the password D0T8L7P9 has been used. | `flg_password_1026` |
+| 0xAEA96F99 | 1063 | Checks if the password L8Z5T9P7 has been used. | `flg_password_1027` |
+| 0x3E167208 | 1064 | Checks if the password T8L6U4D4 has been used. | `flg_password_1028` |
+| 0x4911429E | 1065 | Checks if the password L5Z3T9J3 has been used. | `flg_password_1029` |
+| 0x29D6CB7B | 1066 | Checks if the password S6U2U8O7 has been used. | `flg_password_1030` |
+| 0x5ED1FBED | 1067 | Checks if the password Z7L6Z0O7 has been used. | `flg_password_1031` |
+| 0xC7D8AA57 | 1068 | Checks if the password I9N8O9T9 has been used. | `flg_password_1032` |
+| 0xB0DF9AC1 | 1069 | Checks if the password O5O7I9L5 has been used. | `flg_password_1033` |
+| 0x2EBB0F62 | 1070 | Checks if the password L3S6N0I6 has been used. | `flg_password_1034` |
+| 0x59BC3FF4 | 1071 | Checks if the password L7B0I3O8 has been used. | `flg_password_1035` |
+| 0xC0B56E4E | 1072 | Checks if the password L4O6S6O8 has been used. | `flg_password_1036` |
+| 0xB7B25ED8 | 1073 | Checks if the password L6O2S0Z3 has been used. | `flg_password_1037` |
+| 0x270D4349 | 1074 | Checks if the password L0S5S6S6 has been used. | `flg_password_1038` |
+| 0x500A73DF | 1075 | Checks if the password N5N0N9Z2 has been used. | `flg_password_1039` |
+| 0x66975DBC | 1076 | Checks if the password S2D9I5N3 has been used. | `flg_password_1040` |
+| 0x11906D2A | 1077 | Checks if the password T9T7J8L3 has been used. | `flg_password_1041` |
+| 0x88993C90 | 1078 | Checks if the password P3D6N4L7 has been used. | `flg_password_1042` |
+| 0xFF9E0C06 | 1079 | Checks if the password B7L6S8N7 has been used. | `flg_password_1043` |
+| 0x61FA99A5 | 1080 | Checks if the password U5O9L5N7 has been used. | `flg_password_1044` |
+| 0x16FDA933 | 1081 | Checks if the password O7G2T9L7 has been used. | `flg_password_1045` |
+| 0x8FF4F889 | 1082 | Checks if the password O3D7N6L0 has been used. | `flg_password_1046` |
+| 0xF8F3C81F | 1083 | Checks if the password O3S8G9G7 has been used. | `flg_password_1047` |
+| 0x684CD58E | 1084 | Checks if the password I7D7O2L7 has been used. | `flg_password_1048` |
+| 0x1F4BE518 | 1085 | Checks if the password S4N3N5U6 has been used. | `flg_password_1049` |
+| 0x7F8C6CFD | 1086 | Checks if the password T6P8I8J8 has been used. | `flg_password_1050` |
+| 0x088B5C6B (0x88B5C6B) | 1087 | Checks if the password L7T7Z9O4 has been used. | `flg_password_1051` |
+| 0x91820DD1 | 1088 | Checks if the password L0I5N0J9 has been used. | `flg_password_1052` |
+| 0xE6853D47 | 1089 | Checks if the password O4T5Z9N5 has been used. | `flg_password_1053` |
+| 0x78E1A8E4 | 1090 | Checks if the password P5Z8L7T2 has been used. | `flg_password_1054` |
+| 0x0FE69872 (0xFE69872) | 1091 | Checks if the password N0I9L9T6 has been used. | `flg_password_1055` |
+| 0x96EFC9C8 | 1092 | Checks if the password N4T9N8L5 has been used. | `flg_password_1056` |
+| 0xE1E8F95E | 1093 | Checks if the password B9U3O9T8 has been used. | `flg_password_1057` |
+| 0x7157E4CF | 1094 | Checks if the password B3O2Z7U9 has been used. | `flg_password_1058` |
+| 0x0650D459 (0x650D459) | 1095 | Checks if the password O3T9N3U6 has been used. | `flg_password_1059` |
+| 0x54A13F3E | 1096 | Checks if the password S5F8V8O8 has been used. | `flg_password_1060` |
+| 0x23A60FA8 | 1097 | Checks if the password O2U3J3D2 has been used. | `flg_password_1061` |
+| 0xBAAF5E12 | 1098 | Checks if the password L5I3O8G5 has been used. | `flg_password_1062` |
+| 0xCDA86E84 | 1099 | Checks if the password N3U8Z7V8 has been used. | `flg_password_1063` |
+| 0x53CCFB27 | 1100 | Checks if the password S9T8S7N7 has been used. | `flg_password_1064` |
+| 0x24CBCBB1 | 1101 | Checks if the password S9L8V3L4 has been used. | `flg_password_1065` |
+| 0xBDC29A0B | 1102 | Checks if the password L8V6S3L4 has been used. | `flg_password_1066` |
+| 0xCAC5AA9D | 1103 | Checks if the password F6O7D6T9 has been used. | `flg_password_1067` |
+| 0x5A7AB70C | 1104 | Checks if the password O9N9V8I8 has been used. | `flg_password_1068` |
+| 0x2D7D879A | 1105 | Checks if the password O8Z6O6O5 has been used. | `flg_password_1069` |
+| 0x4DBA0E7F | 1106 | Checks if the password L4F8L6T6 has been used. | `flg_password_1070` |
+| 0x3ABD3EE9 | 1107 | Checks if the password S8J4D8I4 has been used. | `flg_password_1071` |
+| 0xA3B46F53 | 1108 | Checks if the password V7B5I7T3 has been used. | `flg_password_1072` |
+| 0xD4B35FC5 | 1109 | Checks if the password Z0O5D4N6 has been used. | `flg_password_1073` |
+| 0x4AD7CA66 | 1110 | Checks if the password T8S6U3N4 has been used. | `flg_password_1074` |
+| 0x3DD0FAF0 | 1111 | Checks if the password S0Z4O2L4 has been used. | `flg_password_1075` |
+| 0xA4D9AB4A | 1112 | Checks if the password Z0V5P9I0 has been used. | `flg_password_1076` |
+| 0xD3DE9BDC | 1113 | Checks if the password B4L2L7Z7 has been used. | `flg_password_1077` |
+| 0x4361864D | 1114 | Checks if the password O8N8N7I2 has been used. | `flg_password_1078` |
+| 0x3466B6DB | 1115 | Checks if the password I8L7O2O4 has been used. | `flg_password_1079` |
+| 0xCA2212B0 | 1116 | Checks if the password J7I7U3N6 has been used. | `flg_password_1080` |
+| 0xBD252226 | 1117 | Checks if the password S4L9Z8L7 has been used. | `flg_password_1081` |
+| 0x242C739C | 1118 | Checks if the password G4P3O4S5 has been used. | `flg_password_1082` |
+| 0x532B430A | 1119 | Checks if the password S7T3Z3Z0 has been used. | `flg_password_1083` |
+| 0xCD4FD6A9 | 1120 | Checks if the password L5P0S6I4 has been used. | `flg_password_1084` |
+| 0xBA48E63F | 1121 | Checks if the password S4J2T6T6 has been used. | `flg_password_1085` |
+| 0x2341B785 | 1122 | Checks if the password I6L0J6J7 has been used. | `flg_password_1086` |
+| 0x54468713 | 1123 | Checks if the password J6N9O6N6 has been used. | `flg_password_1087` |
+| 0xC4F99A82 | 1124 | Checks if the password F6I3J7O9 has been used. | `flg_password_1088` |
+| 0xB3FEAA14 | 1125 | Checks if the password T2S4S5D5 has been used. | `flg_password_1089` |
+| 0xD33923F1 | 1126 | Checks if the password L3Z5O4Z6 has been used. | `flg_password_1090` |
+| 0xA43E1367 | 1127 | Checks if the password I5L0O3P5 has been used. | `flg_password_1091` |
+| 0x3D3742DD | 1128 | Checks if the password O6L6O0Z3 has been used. | `flg_password_1092` |
+| 0x4A30724B | 1129 | Checks if the password P3S4N2L7 has been used. | `flg_password_1093` |
+| 0xD454E7E8 | 1130 | Checks if the password L4D6D9Z4 has been used. | `flg_password_1094` |
+| 0xA353D77E | 1131 | Checks if the password I9I3D7O3 has been used. | `flg_password_1095` |
+| 0x3A5A86C4 | 1132 | Checks if the password U9L4I5O8 has been used. | `flg_password_1096` |
+| 0x4D5DB652 | 1133 | Checks if the password L5T8T4L3 has been used. | `flg_password_1097` |
+| 0xDDE2ABC3 | 1134 | Checks if the password O9T3L3L6 has been used. | `flg_password_1098` |
+| 0xAAE59B55 | 1135 | Checks if the password N6I6U9G9 has been used. | `flg_password_1099` |
+| 0x0339F28F (0x339F28F) | 1136 | Checks if the password N4U6I6U5 has been used. | `flg_password_1100` |
 | 0xBC414715 | 1137 | - | - |
 | 0x86FD0F63 | 1138 | Checks if the password G1MM3@D0LL has been entered. | `pass_colb_00` |
 | 0xF1FA3FF5 | 1139 | Checks if the password M3G@3XPPLZ has been entered. | `pass_colb_01` |
@@ -1167,11 +1167,11 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x254DBAA2 | 1152 | Checks if the password LCK2WH15PR has been entered. | - |
 | 0x524A8A34 | 1153 | Checks if the password J1B@NY@N! has been entered. | - |
 | 0xCB43DB8E | 1154 | Checks if the password 3V3RYWH3R3 has been entered. | - |
-| 0xD7AE6568 | 1155 | - | - |
-| 0x4EA734D2 | 1156 | - | - |
-| 0x39A00444 | 1157 | - | - |
-| 0xA7C491E7 | 1158 | - | - |
-| 0xD0C3A171 | 1159 | - | - |
+| 0xD7AE6568 | 1155 | - | `ec_data_get_01` |
+| 0x4EA734D2 | 1156 | - | `ec_data_get_02` |
+| 0x39A00444 | 1157 | - | `ec_data_get_03` |
+| 0xA7C491E7 | 1158 | - | `ec_data_get_04` |
+| 0xD0C3A171 | 1159 | - | `ec_data_get_05` |
 | 0x49CAF0CB | 1160 | - | - |
 | 0x3ECDC05D | 1161 | - | - |
 | 0xAE72DDCC | 1162 | - | - |
@@ -1222,12 +1222,12 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xEDEE46DE | 1207 | Checks if the story scene ev70_1220 has been seen. | `ev70_1220` |
 | 0x925152B3 | 1208 | - | `ev05_btl0020` |
 | 0x9E72F21A | 1209 | - | - |
-| 0x8DDEE2A3 | 1210 | - | - |
-| 0x14D7B319 | 1211 | - | - |
-| 0x63D0838F | 1212 | - | - |
-| 0xFDB4162C | 1213 | - | - |
-| 0x8AB326BA | 1214 | - | - |
-| 0x13BA7700 | 1215 | - | - |
+| 0x8DDEE2A3 | 1210 | - | `flg_diary_01` |
+| 0x14D7B319 | 1211 | - | `flg_diary_02` |
+| 0x63D0838F | 1212 | - | `flg_diary_03` |
+| 0xFDB4162C | 1213 | - | `flg_diary_04` |
+| 0x8AB326BA | 1214 | - | `flg_diary_05` |
+| 0x13BA7700 | 1215 | - | `flg_diary_06` |
 | 0xAD0A76B3 | 1216 | - | - |
 | 0x68AD483D | 1217 | - | - |
 | 0xCEDA4389 | 1218 | - | - |
@@ -1531,9 +1531,9 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x3187334A | 1516 | - | - |
 | 0x8F67980F | 1517 | - | - |
 | 0xFEF7467B | 1518 | - | - |
-| 0x587C8C95 | 1519 | - | - |
-| 0xC175DD2F | 1520 | - | - |
-| 0xB672EDB9 | 1521 | - | - |
+| 0x587C8C95 | 1519 | - | `gate_goal_01` |
+| 0xC175DD2F | 1520 | - | `gate_goal_02` |
+| 0xB672EDB9 | 1521 | - | `gate_goal_03` |
 | 0x0FFDA5E9 (0xFFDA5E9) | 1522 | Checks if the story scene ev51_5000 has been seen. | `ev51_5000` |
 | 0x728A51AC | 1523 | Checks if the story scene ev51_5050 has been seen. | `ev51_5050` |
 | 0x0C797187 (0xC797187) | 1524 | Checks if the story scene ev51_5200 has been seen. | `ev51_5200` |
@@ -1567,7 +1567,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x068CFA1A (0x68CFA1A) | 1552 | - | `yspot_find_196` |
 | 0x718BCA8C | 1553 | - | `yspot_find_197` |
 | 0xE134D71D | 1554 | - | `yspot_find_198` |
-| 0xDA6CD404 | 1555 | - | - |
+| 0xDA6CD404 | 1555 | - | `flg_x001000_first` |
 | 0xE902ED20 | 1556 | - | `yspot_end_181` |
 | 0x700BBC9A | 1557 | - | `yspot_end_182` |
 | 0x070C8C0C (0x70C8C0C) | 1558 | - | `yspot_end_183` |
@@ -1587,50 +1587,50 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x197A7954 | 1572 | - | `yspot_end_197` |
 | 0x89C564C5 | 1573 | - | `yspot_end_198` |
 | 0x55CC16C7 | 1574 | - | `day_flg_x001000` |
-| 0x743EC219 | 1575 | Checks if the password I4T9G9S9 has been used. | - |
-| 0xED3793A3 | 1576 | Checks if the password T5L5I4L3 has been used. | - |
-| 0x9A30A335 | 1577 | Checks if the password V7U6I9B5 has been used. | - |
-| 0x04543696 (0x4543696) | 1578 | Checks if the password O3Z6T5O4 has been used. | - |
-| 0x73530600 | 1579 | Checks if the password S4D9S8T3 has been used. | - |
-| 0xEA5A57BA | 1580 | Checks if the password O3G5P3Z5 has been used. | - |
-| 0x9D5D672C | 1581 | Checks if the password O0O4O4O7 has been used. | - |
-| 0x0DE27ABD (0xDE27ABD) | 1582 | Checks if the password D2O6O8I5 has been used. | - |
-| 0x7AE54A2B | 1583 | Checks if the password B2F4O0V2 has been used. | - |
-| 0x1A22C3CE | 1584 | Checks if the password L9S3Z4I4 has been used. | - |
-| 0x6D25F358 | 1585 | Checks if the password Z2I7N4T8 has been used. | - |
-| 0xF42CA2E2 | 1586 | Checks if the password L8B5Z6T6 has been used. | - |
-| 0x832B9274 | 1587 | Checks if the password V8L5L5L8 has been used. | - |
-| 0x1D4F07D7 | 1588 | Checks if the password Z9I3U9N2 has been used. | - |
-| 0x6A483741 | 1589 | Checks if the password I5F4L7O5 has been used. | - |
-| 0xF34166FB | 1590 | Checks if the password S4L7P3S0 has been used. | - |
-| 0x8446566D | 1591 | Checks if the password S9I4I4F6 has been used. | - |
-| 0x14F94BFC | 1592 | Checks if the password N8D8N9L2 has been used. | - |
-| 0x63FE7B6A | 1593 | Checks if the password S6N7T2Z4 has been used. | - |
-| 0x310F900D | 1594 | Checks if the password N4D4N7S6 has been used. | - |
-| 0x4608A09B | 1595 | Checks if the password J5Z7Z3L6 has been used. | - |
-| 0xDF01F121 | 1596 | Checks if the password L3L8O4T8 has been used. | - |
-| 0xA806C1B7 | 1597 | Checks if the password I8I9I9I8 has been used. | - |
-| 0x36625414 | 1598 | Checks if the password N7J5V9P2 has been used. | - |
-| 0x41656482 | 1599 | Checks if the password L4O5L3L5 has been used. | - |
-| 0xD86C3538 | 1600 | Checks if the password N7I5Z7N3 has been used. | - |
-| 0xAF6B05AE | 1601 | Checks if the password B6O6F4N6 has been used. | - |
-| 0x3FD4183F | 1602 | Checks if the password L5U4O6N9 has been used. | - |
-| 0x48D328A9 | 1603 | Checks if the password L5V3D4Z6 has been used. | - |
-| 0x2814A14C | 1604 | Checks if the password L6S4I5N4 has been used. | - |
-| 0x5F1391DA | 1605 | Checks if the password V6Z7L6N7 has been used. | - |
-| 0xC61AC060 | 1606 | Checks if the password U0O8U6I7 has been used. | - |
-| 0xB11DF0F6 | 1607 | Checks if the password T6O3O8Z9 has been used. | - |
-| 0x2F796555 | 1608 | Checks if the password O4Z3U3U8 has been used. | - |
-| 0x587E55C3 | 1609 | Checks if the password O4I0N8O8 has been used. | - |
-| 0xC1770479 | 1610 | Checks if the password T4I7Z4O8 has been used. | - |
-| 0xB67034EF | 1611 | Checks if the password O5T6S6B6 has been used. | - |
-| 0x26CF297E | 1612 | Checks if the password V7V3F7O4 has been used. | - |
-| 0x51C819E8 | 1613 | Checks if the password O9L9O5N0 has been used. | - |
-| 0x6755378B | 1614 | Checks if the password L4O0Z3J4 has been used. | - |
-| 0x1052071D | 1615 | Checks if the password O3S8U2T0 has been used. | - |
-| 0x895B56A7 | 1616 | Checks if the password T2V8Z6O5 has been used. | - |
-| 0xFE5C6631 | 1617 | Checks if the password O4O2L9L8 has been used. | - |
-| 0x6038F392 | 1618 | Checks if the password O0V3U7U5 has been used. | - |
+| 0x743EC219 | 1575 | Checks if the password I4T9G9S9 has been used. | `flg_password_1101` |
+| 0xED3793A3 | 1576 | Checks if the password T5L5I4L3 has been used. | `flg_password_1102` |
+| 0x9A30A335 | 1577 | Checks if the password V7U6I9B5 has been used. | `flg_password_1103` |
+| 0x04543696 (0x4543696) | 1578 | Checks if the password O3Z6T5O4 has been used. | `flg_password_1104` |
+| 0x73530600 | 1579 | Checks if the password S4D9S8T3 has been used. | `flg_password_1105` |
+| 0xEA5A57BA | 1580 | Checks if the password O3G5P3Z5 has been used. | `flg_password_1106` |
+| 0x9D5D672C | 1581 | Checks if the password O0O4O4O7 has been used. | `flg_password_1107` |
+| 0x0DE27ABD (0xDE27ABD) | 1582 | Checks if the password D2O6O8I5 has been used. | `flg_password_1108` |
+| 0x7AE54A2B | 1583 | Checks if the password B2F4O0V2 has been used. | `flg_password_1109` |
+| 0x1A22C3CE | 1584 | Checks if the password L9S3Z4I4 has been used. | `flg_password_1110` |
+| 0x6D25F358 | 1585 | Checks if the password Z2I7N4T8 has been used. | `flg_password_1111` |
+| 0xF42CA2E2 | 1586 | Checks if the password L8B5Z6T6 has been used. | `flg_password_1112` |
+| 0x832B9274 | 1587 | Checks if the password V8L5L5L8 has been used. | `flg_password_1113` |
+| 0x1D4F07D7 | 1588 | Checks if the password Z9I3U9N2 has been used. | `flg_password_1114` |
+| 0x6A483741 | 1589 | Checks if the password I5F4L7O5 has been used. | `flg_password_1115` |
+| 0xF34166FB | 1590 | Checks if the password S4L7P3S0 has been used. | `flg_password_1116` |
+| 0x8446566D | 1591 | Checks if the password S9I4I4F6 has been used. | `flg_password_1117` |
+| 0x14F94BFC | 1592 | Checks if the password N8D8N9L2 has been used. | `flg_password_1118` |
+| 0x63FE7B6A | 1593 | Checks if the password S6N7T2Z4 has been used. | `flg_password_1119` |
+| 0x310F900D | 1594 | Checks if the password N4D4N7S6 has been used. | `flg_password_1120` |
+| 0x4608A09B | 1595 | Checks if the password J5Z7Z3L6 has been used. | `flg_password_1121` |
+| 0xDF01F121 | 1596 | Checks if the password L3L8O4T8 has been used. | `flg_password_1122` |
+| 0xA806C1B7 | 1597 | Checks if the password I8I9I9I8 has been used. | `flg_password_1123` |
+| 0x36625414 | 1598 | Checks if the password N7J5V9P2 has been used. | `flg_password_1124` |
+| 0x41656482 | 1599 | Checks if the password L4O5L3L5 has been used. | `flg_password_1125` |
+| 0xD86C3538 | 1600 | Checks if the password N7I5Z7N3 has been used. | `flg_password_1126` |
+| 0xAF6B05AE | 1601 | Checks if the password B6O6F4N6 has been used. | `flg_password_1127` |
+| 0x3FD4183F | 1602 | Checks if the password L5U4O6N9 has been used. | `flg_password_1128` |
+| 0x48D328A9 | 1603 | Checks if the password L5V3D4Z6 has been used. | `flg_password_1129` |
+| 0x2814A14C | 1604 | Checks if the password L6S4I5N4 has been used. | `flg_password_1130` |
+| 0x5F1391DA | 1605 | Checks if the password V6Z7L6N7 has been used. | `flg_password_1131` |
+| 0xC61AC060 | 1606 | Checks if the password U0O8U6I7 has been used. | `flg_password_1132` |
+| 0xB11DF0F6 | 1607 | Checks if the password T6O3O8Z9 has been used. | `flg_password_1133` |
+| 0x2F796555 | 1608 | Checks if the password O4Z3U3U8 has been used. | `flg_password_1134` |
+| 0x587E55C3 | 1609 | Checks if the password O4I0N8O8 has been used. | `flg_password_1135` |
+| 0xC1770479 | 1610 | Checks if the password T4I7Z4O8 has been used. | `flg_password_1136` |
+| 0xB67034EF | 1611 | Checks if the password O5T6S6B6 has been used. | `flg_password_1137` |
+| 0x26CF297E | 1612 | Checks if the password V7V3F7O4 has been used. | `flg_password_1138` |
+| 0x51C819E8 | 1613 | Checks if the password O9L9O5N0 has been used. | `flg_password_1139` |
+| 0x6755378B | 1614 | Checks if the password L4O0Z3J4 has been used. | `flg_password_1140` |
+| 0x1052071D | 1615 | Checks if the password O3S8U2T0 has been used. | `flg_password_1141` |
+| 0x895B56A7 | 1616 | Checks if the password T2V8Z6O5 has been used. | `flg_password_1142` |
+| 0xFE5C6631 | 1617 | Checks if the password O4O2L9L8 has been used. | `flg_password_1143` |
+| 0x6038F392 | 1618 | Checks if the password O0V3U7U5 has been used. | `flg_password_1144` |
 | 0x8E75EB4C | 1619 | Checks if the story scene ev13_0900 has been seen. | `ev13_0900` |
 | 0x59010A18 | 1620 | - | `day_flg_qs0091` |
 | 0xC0085BA2 | 1621 | - | `day_flg_qs0092` |
@@ -1794,7 +1794,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x6485D410 | 1779 | Checks if the Mirapo at Yo-kai World World's Edge is unlocked. | `warp_t001d41` |
 | 0xFD8C85AA | 1780 | Checks if the Mirapo at Yo-kai World Entry Hall is unlocked. | `warp_t001d42` |
 | 0x40093CE5 | 1781 | Checks if the Mirapo at Mount Wildwood Summit is unlocked. (Warp #08) | `warp_t102d02` |
-| 0x7566A379 | 1782 | - | - |
+| 0x7566A379 | 1782 | - | `warp_t121g00_02` |
 | 0x621BD94D | 1783 | Checks if the Mirapo at Fullface Rock is unlocked. | `warp_t131d03` |
 | 0xACF880B6 | 1784 | - | `t103d41` |
 | 0x3A69876F | 1785 | - | `t106d33` |
@@ -2106,7 +2106,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xA3551F7A | 2091 | - | - |
 | 0x3A5C4EC0 | 2092 | - | - |
 | 0x4D5B7E56 | 2093 | - | - |
-| 0x315B6F07 | 2094 | - | - |
+| 0x315B6F07 | 2094 | - | `flg_x002000_first` |
 | 0x4CCCF7E0 | 2095 | - | `territory_t102g00_01` |
 | 0xD5C5A65A | 2096 | - | `territory_t102g00_02` |
 | 0xA2C296CC | 2097 | - | `territory_t102g00_03` |
@@ -2116,13 +2116,13 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x7CB364CB | 2101 | - | - |
 | 0xE2D7F168 | 2102 | - | - |
 | 0xEABBFC54 | 2103 | - | `territory_t103g00_01` |
-| 0xAA9CE0F4 | 2104 | Checks if you have met Jibanyan S. | - |
-| 0x527C1B03 | 2105 | Checks if you have met Komasan S. | - |
-| 0x9ED61B9D | 2106 | Checks if you have met Komajiro S. | - |
+| 0xAA9CE0F4 | 2104 | Checks if you have met Jibanyan S. | `flg_y152900_first` |
+| 0x527C1B03 | 2105 | Checks if you have met Komasan S. | `flg_y159900_first` |
+| 0x9ED61B9D | 2106 | Checks if you have met Komajiro S. | `flg_y159910_first` |
 | 0x34CA0E53 | 2107 | - | - |
-| 0xA1B1EBD6 | 2108 | - | - |
-| 0xF1882DA2 | 2109 | - | - |
-| 0xE71AB877 | 2110 | Checks if you have met Moximous N/Moximous K. | - |
+| 0xA1B1EBD6 | 2108 | - | `flg_y134020_first` |
+| 0xF1882DA2 | 2109 | - | `flg_y221020_first` |
+| 0xE71AB877 | 2110 | Checks if you have met Moximous N/Moximous K. | `flg_y354000_first` |
 | 0x2F1CC2DA | 2111 | - | `territory_t104g00_01` |
 | 0xB6159360 | 2112 | - | `territory_t104g00_02` |
 | 0xC112A3F6 | 2113 | - | `territory_t104g00_03` |
@@ -2147,9 +2147,9 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xFFFB704E | 2132 | - | - |
 | 0x88FC40D8 | 2133 | - | - |
 | 0x1698D57B | 2134 | - | - |
-| 0x6871A0EB | 2135 | - | - |
+| 0x6871A0EB | 2135 | - | `day_flg_qs0123_end` |
 | 0x411DA171 | 2136 | - | `day_flg_x461000` |
-| 0x31DF2538 | 2137 | - | - |
+| 0x31DF2538 | 2137 | - | `flg_x461000_first` |
 | 0x1EF4D847 | 2138 | - | `territory_t107g00_01` |
 | 0xC0852A40 | 2139 | - | - |
 | 0x3F01EA00 | 2140 | - | `territory_t121g00_01` |
@@ -2286,7 +2286,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x410B8801 | 2271 | Checks if you've obtained the Sunshine Station Stamp (Stamp Rally). | `station_stamp_t100s18` |
 | 0x4AE86950 | 2272 | Checks if you've collected all Stamp Rally Stamps. | `station_stamp_complete` |
 | 0x69CC7255 | 2273 | Checks if you've unlocked Rudy in the Friends/Contacts app. | - |
-| 0x123304A7 | 2274 | - | - |
+| 0x123304A7 | 2274 | - | `flg_x003010_first` |
 | 0xE6DEEF0D | 2275 | - | `day_flg_x003010` |
 | 0x1F16E509 | 2276 | - | - |
 | 0x861FB4B3 | 2277 | - | - |
@@ -2300,7 +2300,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xE7AA5C54 | 2285 | Bugs: Swarming! Active (Weather Event) | - |
 | 0x90AD6CC2 | 2286 | Fish: Good fishing! Active (Weather Event) | - |
 | 0xE8A2453B | 2287 | - | - |
-| 0x8B10A06F | 2288 | - | - |
+| 0x8B10A06F | 2288 | - | `day_flg_makie` |
 | 0xED6921E4 | 2289 | - | - |
 | 0x7460705E | 2290 | - | - |
 | 0x036740C8 (0x36740C8) | 2291 | - | - |
@@ -2338,16 +2338,16 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x23DD6425 | 2323 | - | `tournament08` |
 | 0x54DA54B3 | 2324 | - | `tournament09` |
 | 0x341DDD56 | 2325 | - | `tournament10` |
-| 0x8C13CEDD | 2326 | - | - |
-| 0x151A9F67 | 2327 | - | - |
-| 0x621DAFF1 | 2328 | - | - |
-| 0xFC793A52 | 2329 | - | - |
-| 0x8B7E0AC4 | 2330 | - | - |
-| 0x12775B7E | 2331 | - | - |
-| 0x65706BE8 | 2332 | - | - |
-| 0xF5CF7679 | 2333 | - | - |
-| 0x82C846EF | 2334 | - | - |
-| 0xE20FCF0A | 2335 | - | - |
+| 0x8C13CEDD | 2326 | - | `bossrush01` |
+| 0x151A9F67 | 2327 | - | `bossrush02` |
+| 0x621DAFF1 | 2328 | - | `bossrush03` |
+| 0xFC793A52 | 2329 | - | `bossrush04` |
+| 0x8B7E0AC4 | 2330 | - | `bossrush05` |
+| 0x12775B7E | 2331 | - | `bossrush06` |
+| 0x65706BE8 | 2332 | - | `bossrush07` |
+| 0xF5CF7679 | 2333 | - | `bossrush08` |
+| 0x82C846EF | 2334 | - | `bossrush09` |
+| 0xE20FCF0A | 2335 | - | `bossrush10` |
 | 0xEF015E9E | 2336 | - | `mission01` |
 | 0x76080F24 | 2337 | - | `mission02` |
 | 0x010F3FB2 (0x10F3FB2) | 2338 | - | `mission03` |
@@ -2466,27 +2466,27 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xC82B69C1 | 2451 | - | - |
 | 0x5122387B | 2452 | - | - |
 | 0x4F4C0918 | 2453 | - | - |
-| 0x90FFEE66 | 2454 | Checks if you have met Hovernyan. | - |
-| 0x2B8A17F0 | 2455 | - | - |
-| 0xC9560C89 | 2456 | Checks if you have met Robonyan F. | - |
-| 0x2261B78A | 2457 | Checks if you have met Sailornyan. | - |
-| 0xCDA3DCB4 | 2458 | Checks if you have met Machonyan. | - |
-| 0x3CA88739 | 2459 | - | - |
-| 0xD36AEC07 | 2460 | Checks if you have met Jetnyan. | - |
-| 0xEEF1180D | 2461 | Checks if you have met Wondernyan. | - |
-| 0xA13B7B3A | 2462 | Checks if you have met Robokapp. | - |
-| 0xC4CC36F1 | 2463 | Checks if you have met Robokoma. | - |
-| 0x2B0E5DCF | 2464 | Checks if you have met Robogramps. | - |
-| 0xC039E6CC | 2465 | Checks if you have met Robomutt. | - |
-| 0x2FFB8DF2 | 2466 | Checks if you have met Robonoko. | - |
-| 0xCD27968B | 2467 | Checks if you have met Robodraggie. | - |
-| 0x22E5FDB5 | 2468 | Checks if you have met Melonyan. | - |
-| 0xEE4FFD2B | 2469 | Checks if you have met Oranyan. | - |
-| 0x60C0FAC8 | 2470 | Checks if you have met Kiwinyan. | - |
-| 0xAC6AFA56 | 2471 | Checks if you have met Grapenyan. | - |
-| 0xA6AFF34F | 2472 | Checks if you have met Strawbnyan. | - |
-| 0x6A05F3D1 | 2473 | Checks if you have met Watermelnyan. | - |
-| 0x0927277E (0x927277E) | 2474 | - | - |
+| 0x90FFEE66 | 2454 | Checks if you have met Hovernyan. | `flg_y236000_first` |
+| 0x2B8A17F0 | 2455 | - | `flg_y342000_first` |
+| 0xC9560C89 | 2456 | Checks if you have met Robonyan F. | `flg_y345000_first` |
+| 0x2261B78A | 2457 | Checks if you have met Sailornyan. | `flg_y346000_first` |
+| 0xCDA3DCB4 | 2458 | Checks if you have met Machonyan. | `flg_y347000_first` |
+| 0x3CA88739 | 2459 | - | `flg_y348000_first` |
+| 0xD36AEC07 | 2460 | Checks if you have met Jetnyan. | `flg_y349000_first` |
+| 0xEEF1180D | 2461 | Checks if you have met Wondernyan. | `flg_y350000_first` |
+| 0xA13B7B3A | 2462 | Checks if you have met Robokapp. | `flg_y719000_first` |
+| 0xC4CC36F1 | 2463 | Checks if you have met Robokoma. | `flg_y720000_first` |
+| 0x2B0E5DCF | 2464 | Checks if you have met Robogramps. | `flg_y721000_first` |
+| 0xC039E6CC | 2465 | Checks if you have met Robomutt. | `flg_y722000_first` |
+| 0x2FFB8DF2 | 2466 | Checks if you have met Robonoko. | `flg_y723000_first` |
+| 0xCD27968B | 2467 | Checks if you have met Robodraggie. | `flg_y724000_first` |
+| 0x22E5FDB5 | 2468 | Checks if you have met Melonyan. | `flg_y725000_first` |
+| 0xEE4FFD2B | 2469 | Checks if you have met Oranyan. | `flg_y725010_first` |
+| 0x60C0FAC8 | 2470 | Checks if you have met Kiwinyan. | `flg_y725020_first` |
+| 0xAC6AFA56 | 2471 | Checks if you have met Grapenyan. | `flg_y725030_first` |
+| 0xA6AFF34F | 2472 | Checks if you have met Strawbnyan. | `flg_y725040_first` |
+| 0x6A05F3D1 | 2473 | Checks if you have met Watermelnyan. | `flg_y725050_first` |
+| 0x0927277E (0x927277E) | 2474 | - | `flg_y210010_first` |
 | 0xCE984575 | 2475 | Checks if you have permission to fight Robonyan F. | - |
 | 0xDC2DEA9B | 2476 | Checks if you have permission to fight Sailornyan. | - |
 | 0xC4269CF7 | 2477 | - | - |
@@ -2587,7 +2587,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xB3E9494F | 7 | Checks what version you are playing. (Transferred saves appear to inherit the version it was previously from) 1 = Bony Spirits, 2 = Fleshy Souls | - |
 | 0x78002D2E | 8 | - | `count_offertory box` |
 | 0x74CAA867 | 9 | - | `count_gold_egg` |
-| 0xDF0B0383 | 11 | Checks what doughnut you have selected. 1 = Spirit Doughnuts, 2 = Soul Doughnuts  | - |
+| 0xDF0B0383 | 11 | Checks what doughnut you have selected. 1 = Spirit Doughnuts, 2 = Soul Doughnuts  | `ev_branch_01` |
 | 0xA6D7BB27 | 12 | Checks which Yo-kai side you have selected. 0 = Undecided, 1 = Bony, 2 = Fleshy. | - |
 | 0xEE5E8CA9 | 13 | Counts the amount of death. After reaching 255 it caps out instead of overflowing. | `count_died` |
 | 0x5CAB924C | 14 | - | `passcomm_num` |
@@ -2606,7 +2606,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x1EF9C219 | 27 | Month section of the Date where the Wanted Yo-criminal leaves. | `wanted_limit_month` |
 | 0x25BD6200 | 28 | Day section of the Date where the Wanted Yo-criminal leaves. | `wanted_limit_day` |
 | 0x2B660368 | 29 | - | - |
-| 0xEC5A92F8 | 30 | - | - |
+| 0xEC5A92F8 | 30 | - | `wanted_continuum_clear` |
 | 0x0D6B2DF9 (0xD6B2DF9) | 31 | - | - |
 | 0xDE3AEC45 | 32 | - | `bad_time_change` |
 | 0x2F508D80 | 33 | - | - |
@@ -2636,7 +2636,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xD646CCDB | 61 | Checks how much stock is left for Bantery Bakery's Curry Bread. | `shpN006_03` |
 | 0xC985A65D | 62 | - | `shpN039_03` |
 | 0xE18C4284 | 63 | - | `shpN036_06` |
-| 0xBC694B53 | 64 | - | - |
+| 0xBC694B53 | 64 | - | `nazo_t102g00_02_cnt` |
 | 0xAFD49481 | 65 | - | - |
 | 0xD7C5200E | 66 | - | - |
 | 0x677CF8CA | 67 | - | - |
@@ -2919,7 +2919,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x7DC7CDC8 | 374 | - | - |
 | 0xE3A3586B | 375 | - | - |
 | 0x46EDD0CF | 376 | - | - |
-| 0x944F30B6 | 377 | - | - |
+| 0x944F30B6 | 377 | - | `cnt_gomamiso` |
 | 0xDEA3FEA5 | 378 | - | - |
 | 0xA9A4CE33 | 379 | - | - |
 | 0x30AD9F89 | 380 | - | - |
@@ -3129,7 +3129,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x248C6A1B | 587 | - | - |
 | 0x44FF1FD7 | 588 | - | - |
 | 0xDA9B8A74 | 589 | - | - |
-| 0xF4204FA3 | 590 | - | - |
+| 0xF4204FA3 | 590 | - | `cnt_diary` |
 | 0x4C79CA23 | 591 | - | - |
 | 0x3AE69C16 | 592 | - | `dinner_rotation` |
 | 0x18801635 | 593 | - | `flg_byte_y211010_item` |
@@ -3820,9 +3820,9 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x469F91A9 | 97 | - | `tmp_quest_tlk_cnt_03` |
 | 0x0CEF6188 (0xCEF6188) | 98 | - | `tmp_quest_battle` |
 | 0x8A47C32D | 99 | - | `tmp_watchmap_battle` |
-| 0xB0BA8BF8 | 100 | - | - |
-| 0x29B3DA42 | 101 | - | - |
-| 0x5EB4EAD4 | 102 | - | - |
+| 0xB0BA8BF8 | 100 | - | `tmp_music_01` |
+| 0x29B3DA42 | 101 | - | `tmp_music_02` |
+| 0x5EB4EAD4 | 102 | - | `tmp_music_03` |
 | 0xEC636EB8 | 103 | - | - |
 | 0xF58E123F | 104 | - | - |
 | 0x8324D669 | 105 | - | - |
@@ -3909,7 +3909,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x5D130AE2 | 19 | - | `orgeTimeDoorAppear_second` |
 | 0x974BB3D3 | 21 | - | `tmp_byte_quest_rank` |
 | 0x386B243E | 23 | - | `tmp_npc_talk_sel` |
-| 0xE5D4C20D | 24 | - | - |
+| 0xE5D4C20D | 24 | - | `tmp_rbkpnum` |
 | 0x1331193D | 27 | - | - |
 | 0x8A0BE7F0 | 30 | - | `tmp_gate_rest_enemy` |
 | 0x578FE84E | 31 | - | - |
