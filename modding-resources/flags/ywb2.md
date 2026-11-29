@@ -3484,7 +3484,7 @@ Be aware that, being Busters 2, DWE decided to leave nearly all the flags from Y
 | 0xA45A65EC | 16 | - | `gacha_use_count` |
 | 0x191A188B | 17 | - | - |
 | 0x8EC8C103 | 18 | - | - |
-| 0x497DA933 | 19 | - | - |
+| 0x497DA933 | 19 | - | `count_tumble` |
 | 0x0646F45E (0x646F45E) | 20 | - | `story_chara_num` |
 | 0x81B5A9FC | 21 | - | `wanted_no` |
 | 0xB5891C2B | 22 | - | `wanted_phase` |
