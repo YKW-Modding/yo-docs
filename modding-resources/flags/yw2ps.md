@@ -94,7 +94,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xD05D1E41 | 78 | Checks if the Medal Swap app is unlocked. | `apps_trade_release` |
 | 0x6826BCB0 | 79 | Checks if the Weather app is unlocked. | `apps_weather_release` |
 | 0x7B97F16C | 80 | Checks if the Trophies app is unlocked. | `apps_trophy_release` |
-| 0xE434FFFF | 81 | Checks if the Contacts/Friends app is unlocked. | - |
+| 0xE434FFFF | 81 | Checks if the Contacts/Friends app is unlocked. | `apps_friend_book_release` |
 | 0xB42589B1 | 82 | - | - |
 | 0x187D3371 | 83 | - | - |
 | 0x7D2EC7B5 | 84 | - | - |
@@ -2147,7 +2147,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xFFFB704E | 2132 | - | - |
 | 0x88FC40D8 | 2133 | - | - |
 | 0x1698D57B | 2134 | - | - |
-| 0x6871A0EB | 2135 | - | - |
+| 0x6871A0EB | 2135 | - | `day_flg_qs0123_end` |
 | 0x411DA171 | 2136 | - | `day_flg_x461000` |
 | 0x31DF2538 | 2137 | - | `flg_x461000_first` |
 | 0x1EF4D847 | 2138 | - | `territory_t107g00_01` |
@@ -2606,7 +2606,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x1EF9C219 | 27 | Month section of the Date where the Wanted Yo-criminal leaves. | `wanted_limit_month` |
 | 0x25BD6200 | 28 | Day section of the Date where the Wanted Yo-criminal leaves. | `wanted_limit_day` |
 | 0x2B660368 | 29 | - | - |
-| 0xEC5A92F8 | 30 | - | - |
+| 0xEC5A92F8 | 30 | - | `wanted_continuum_clear` |
 | 0x0D6B2DF9 (0xD6B2DF9) | 31 | - | - |
 | 0xDE3AEC45 | 32 | - | `bad_time_change` |
 | 0x2F508D80 | 33 | - | - |
@@ -3129,7 +3129,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x248C6A1B | 587 | - | - |
 | 0x44FF1FD7 | 588 | - | - |
 | 0xDA9B8A74 | 589 | - | - |
-| 0xF4204FA3 | 590 | - | - |
+| 0xF4204FA3 | 590 | - | `cnt_diary` |
 | 0x4C79CA23 | 591 | - | - |
 | 0x3AE69C16 | 592 | - | `dinner_rotation` |
 | 0x18801635 | 593 | - | `flg_byte_y211010_item` |
