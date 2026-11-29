@@ -720,8 +720,8 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xEA9F8974 | 705 | - | `ysp_520` |
 | 0xF384B835 | 706 | - | `ysp_530` |
 | 0xBCC52EF2 | 707 | - | `ysp_540` |
-| 0x2A4F4CDE | 708 | - | - |
-| 0xE6E54C40 | 709 | - | - |
+| 0x2A4F4CDE | 708 | - | `flg_y211000_first` |
+| 0xE6E54C40 | 709 | - | `flg_y211010_first` |
 | 0x9A08A489 | 710 | Checks if you have claimed your reward from Nokotopia's chief (Pandanoko) today. | `day_flg_y211010` |
 | 0x48E8BEC7 | 711 | - | `yspot_find_001` |
 | 0xD1E1EF7D | 712 | - | `yspot_find_002` |
@@ -1567,7 +1567,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x068CFA1A (0x68CFA1A) | 1552 | - | `yspot_find_196` |
 | 0x718BCA8C | 1553 | - | `yspot_find_197` |
 | 0xE134D71D | 1554 | - | `yspot_find_198` |
-| 0xDA6CD404 | 1555 | - | - |
+| 0xDA6CD404 | 1555 | - | `flg_x001000_first` |
 | 0xE902ED20 | 1556 | - | `yspot_end_181` |
 | 0x700BBC9A | 1557 | - | `yspot_end_182` |
 | 0x070C8C0C (0x70C8C0C) | 1558 | - | `yspot_end_183` |
@@ -2106,7 +2106,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xA3551F7A | 2091 | - | - |
 | 0x3A5C4EC0 | 2092 | - | - |
 | 0x4D5B7E56 | 2093 | - | - |
-| 0x315B6F07 | 2094 | - | - |
+| 0x315B6F07 | 2094 | - | `flg_x002000_first` |
 | 0x4CCCF7E0 | 2095 | - | `territory_t102g00_01` |
 | 0xD5C5A65A | 2096 | - | `territory_t102g00_02` |
 | 0xA2C296CC | 2097 | - | `territory_t102g00_03` |
@@ -2116,13 +2116,13 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x7CB364CB | 2101 | - | - |
 | 0xE2D7F168 | 2102 | - | - |
 | 0xEABBFC54 | 2103 | - | `territory_t103g00_01` |
-| 0xAA9CE0F4 | 2104 | Checks if you have met Jibanyan S. | - |
-| 0x527C1B03 | 2105 | Checks if you have met Komasan S. | - |
-| 0x9ED61B9D | 2106 | Checks if you have met Komajiro S. | - |
+| 0xAA9CE0F4 | 2104 | Checks if you have met Jibanyan S. | `flg_y152900_first` |
+| 0x527C1B03 | 2105 | Checks if you have met Komasan S. | `flg_y159900_first` |
+| 0x9ED61B9D | 2106 | Checks if you have met Komajiro S. | `flg_y159910_first` |
 | 0x34CA0E53 | 2107 | - | - |
-| 0xA1B1EBD6 | 2108 | - | - |
-| 0xF1882DA2 | 2109 | - | - |
-| 0xE71AB877 | 2110 | Checks if you have met Moximous N/Moximous K. | - |
+| 0xA1B1EBD6 | 2108 | - | `flg_y134020_first` |
+| 0xF1882DA2 | 2109 | - | `flg_y221020_first` |
+| 0xE71AB877 | 2110 | Checks if you have met Moximous N/Moximous K. | `flg_y354000_first` |
 | 0x2F1CC2DA | 2111 | - | `territory_t104g00_01` |
 | 0xB6159360 | 2112 | - | `territory_t104g00_02` |
 | 0xC112A3F6 | 2113 | - | `territory_t104g00_03` |
@@ -2149,7 +2149,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x1698D57B | 2134 | - | - |
 | 0x6871A0EB | 2135 | - | - |
 | 0x411DA171 | 2136 | - | `day_flg_x461000` |
-| 0x31DF2538 | 2137 | - | - |
+| 0x31DF2538 | 2137 | - | `flg_x461000_first` |
 | 0x1EF4D847 | 2138 | - | `territory_t107g00_01` |
 | 0xC0852A40 | 2139 | - | - |
 | 0x3F01EA00 | 2140 | - | `territory_t121g00_01` |
@@ -2286,7 +2286,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x410B8801 | 2271 | Checks if you've obtained the Sunshine Station Stamp (Stamp Rally). | `station_stamp_t100s18` |
 | 0x4AE86950 | 2272 | Checks if you've collected all Stamp Rally Stamps. | `station_stamp_complete` |
 | 0x69CC7255 | 2273 | Checks if you've unlocked Rudy in the Friends/Contacts app. | - |
-| 0x123304A7 | 2274 | - | - |
+| 0x123304A7 | 2274 | - | `flg_x003010_first` |
 | 0xE6DEEF0D | 2275 | - | `day_flg_x003010` |
 | 0x1F16E509 | 2276 | - | - |
 | 0x861FB4B3 | 2277 | - | - |
@@ -2466,27 +2466,27 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xC82B69C1 | 2451 | - | - |
 | 0x5122387B | 2452 | - | - |
 | 0x4F4C0918 | 2453 | - | - |
-| 0x90FFEE66 | 2454 | Checks if you have met Hovernyan. | - |
-| 0x2B8A17F0 | 2455 | - | - |
-| 0xC9560C89 | 2456 | Checks if you have met Robonyan F. | - |
-| 0x2261B78A | 2457 | Checks if you have met Sailornyan. | - |
-| 0xCDA3DCB4 | 2458 | Checks if you have met Machonyan. | - |
-| 0x3CA88739 | 2459 | - | - |
-| 0xD36AEC07 | 2460 | Checks if you have met Jetnyan. | - |
-| 0xEEF1180D | 2461 | Checks if you have met Wondernyan. | - |
-| 0xA13B7B3A | 2462 | Checks if you have met Robokapp. | - |
-| 0xC4CC36F1 | 2463 | Checks if you have met Robokoma. | - |
-| 0x2B0E5DCF | 2464 | Checks if you have met Robogramps. | - |
-| 0xC039E6CC | 2465 | Checks if you have met Robomutt. | - |
-| 0x2FFB8DF2 | 2466 | Checks if you have met Robonoko. | - |
-| 0xCD27968B | 2467 | Checks if you have met Robodraggie. | - |
-| 0x22E5FDB5 | 2468 | Checks if you have met Melonyan. | - |
-| 0xEE4FFD2B | 2469 | Checks if you have met Oranyan. | - |
-| 0x60C0FAC8 | 2470 | Checks if you have met Kiwinyan. | - |
-| 0xAC6AFA56 | 2471 | Checks if you have met Grapenyan. | - |
-| 0xA6AFF34F | 2472 | Checks if you have met Strawbnyan. | - |
-| 0x6A05F3D1 | 2473 | Checks if you have met Watermelnyan. | - |
-| 0x0927277E (0x927277E) | 2474 | - | - |
+| 0x90FFEE66 | 2454 | Checks if you have met Hovernyan. | `flg_y236000_first` |
+| 0x2B8A17F0 | 2455 | - | `flg_y342000_first` |
+| 0xC9560C89 | 2456 | Checks if you have met Robonyan F. | `flg_y345000_first` |
+| 0x2261B78A | 2457 | Checks if you have met Sailornyan. | `flg_y346000_first` |
+| 0xCDA3DCB4 | 2458 | Checks if you have met Machonyan. | `flg_y347000_first` |
+| 0x3CA88739 | 2459 | - | `flg_y348000_first` |
+| 0xD36AEC07 | 2460 | Checks if you have met Jetnyan. | `flg_y349000_first` |
+| 0xEEF1180D | 2461 | Checks if you have met Wondernyan. | `flg_y350000_first` |
+| 0xA13B7B3A | 2462 | Checks if you have met Robokapp. | `flg_y719000_first` |
+| 0xC4CC36F1 | 2463 | Checks if you have met Robokoma. | `flg_y720000_first` |
+| 0x2B0E5DCF | 2464 | Checks if you have met Robogramps. | `flg_y721000_first` |
+| 0xC039E6CC | 2465 | Checks if you have met Robomutt. | `flg_y722000_first` |
+| 0x2FFB8DF2 | 2466 | Checks if you have met Robonoko. | `flg_y723000_first` |
+| 0xCD27968B | 2467 | Checks if you have met Robodraggie. | `flg_y724000_first` |
+| 0x22E5FDB5 | 2468 | Checks if you have met Melonyan. | `flg_y725000_first` |
+| 0xEE4FFD2B | 2469 | Checks if you have met Oranyan. | `flg_y725010_first` |
+| 0x60C0FAC8 | 2470 | Checks if you have met Kiwinyan. | `flg_y725020_first` |
+| 0xAC6AFA56 | 2471 | Checks if you have met Grapenyan. | `flg_y725030_first` |
+| 0xA6AFF34F | 2472 | Checks if you have met Strawbnyan. | `flg_y725040_first` |
+| 0x6A05F3D1 | 2473 | Checks if you have met Watermelnyan. | `flg_y725050_first` |
+| 0x0927277E (0x927277E) | 2474 | - | `flg_y210010_first` |
 | 0xCE984575 | 2475 | Checks if you have permission to fight Robonyan F. | - |
 | 0xDC2DEA9B | 2476 | Checks if you have permission to fight Sailornyan. | - |
 | 0xC4269CF7 | 2477 | - | - |
