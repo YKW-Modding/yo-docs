@@ -3598,7 +3598,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x97580970 | 2 | - | `weather_condition` |
 | 0xC629E7F8 | 3 | - | `watch_mode` |
 | 0xEE5E8CA9 | 4 | - | `count_died` |
-| 0x43E0B1FC | 5 | - | - |
+| 0x43E0B1FC | 5 | - | `count_died_f` |
 | 0xB3E9494F | 7 | - | - |
 | 0x78002D2E | 8 | - | `count_offertory box` |
 | 0x74CAA867 | 9 | - | `count_gold_egg` |
@@ -3611,7 +3611,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xA45A65EC | 16 | - | `gacha_use_count` |
 | 0x191A188B | 17 | - | - |
 | 0x8EC8C103 | 18 | - | - |
-| 0x497DA933 | 19 | - | - |
+| 0x497DA933 | 19 | - | `count_tumble` |
 | 0x0646F45E (0x646F45E) | 20 | - | `story_chara_num` |
 | 0x81B5A9FC | 21 | - | `wanted_no` |
 | 0xB5891C2B | 22 | - | `wanted_phase` |

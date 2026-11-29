@@ -2286,8 +2286,8 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x410B8801 | 2271 | Checks if you've obtained the Sunshine Station Stamp (Stamp Rally). | `station_stamp_t100s18` |
 | 0x4AE86950 | 2272 | Checks if you've collected all Stamp Rally Stamps. | `station_stamp_complete` |
 | 0x69CC7255 | 2273 | Checks if you've unlocked Rudy in the Friends/Contacts app. | - |
-| 0x123304A7 | 2274 | - | `flg_x003010_first` |
-| 0xE6DEEF0D | 2275 | - | `day_flg_x003010` |
+| 0x123304A7 | 2274 | Checks if you have met Orcanos. | `flg_x003010_first` |
+| 0xE6DEEF0D | 2275 | Checks if you have fought Orcanos today. | `day_flg_x003010` |
 | 0x1F16E509 | 2276 | - | - |
 | 0x861FB4B3 | 2277 | - | - |
 | 0xF1188425 | 2278 | - | - |
@@ -2467,11 +2467,11 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x5122387B | 2452 | - | - |
 | 0x4F4C0918 | 2453 | - | - |
 | 0x90FFEE66 | 2454 | Checks if you have met Hovernyan. | `flg_y236000_first` |
-| 0x2B8A17F0 | 2455 | - | `flg_y342000_first` |
+| 0x2B8A17F0 | 2455 | Checks if you have met Darknyan. | `flg_y342000_first` |
 | 0xC9560C89 | 2456 | Checks if you have met Robonyan F. | `flg_y345000_first` |
 | 0x2261B78A | 2457 | Checks if you have met Sailornyan. | `flg_y346000_first` |
 | 0xCDA3DCB4 | 2458 | Checks if you have met Machonyan. | `flg_y347000_first` |
-| 0x3CA88739 | 2459 | - | `flg_y348000_first` |
+| 0x3CA88739 | 2459 | Checks if you have met Jibakoma. | `flg_y348000_first` |
 | 0xD36AEC07 | 2460 | Checks if you have met Jetnyan. | `flg_y349000_first` |
 | 0xEEF1180D | 2461 | Checks if you have met Wondernyan. | `flg_y350000_first` |
 | 0xA13B7B3A | 2462 | Checks if you have met Robokapp. | `flg_y719000_first` |
@@ -2486,7 +2486,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xAC6AFA56 | 2471 | Checks if you have met Grapenyan. | `flg_y725030_first` |
 | 0xA6AFF34F | 2472 | Checks if you have met Strawbnyan. | `flg_y725040_first` |
 | 0x6A05F3D1 | 2473 | Checks if you have met Watermelnyan. | `flg_y725050_first` |
-| 0x0927277E (0x927277E) | 2474 | - | `flg_y210010_first` |
+| 0x0927277E (0x927277E) | 2474 | Checks if you have met Awevil. | `flg_y210010_first` |
 | 0xCE984575 | 2475 | Checks if you have permission to fight Robonyan F. | - |
 | 0xDC2DEA9B | 2476 | Checks if you have permission to fight Sailornyan. | - |
 | 0xC4269CF7 | 2477 | - | - |
@@ -2595,7 +2595,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xA45A65EC | 16 | Stores how many Crank-a-kai attempts are left. | `gacha_use_count` |
 | 0x9B568822 | 17 | - | `count_t104i23` |
 | 0x3C28BE20 | 18 | - | `count_battle` |
-| 0x497DA933 | 19 | - | - |
+| 0x497DA933 | 19 | Counts the amount of times the player has tripped. | `count_tumble` |
 | 0x0646F45E (0x646F45E) | 20 | Yo-kai Cap reduction, Yo-kai Cap = MaxCap - ThisFlag. | `story_chara_num` |
 | 0x81B5A9FC | 21 | - | `wanted_no` |
 | 0xB5891C2B | 22 | - | `wanted_phase` |
