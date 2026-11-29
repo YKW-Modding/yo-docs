@@ -3472,7 +3472,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x97580970 | 2 | - | `weather_condition` |
 | 0xC629E7F8 | 3 | - | `watch_mode` |
 | 0xEE5E8CA9 | 4 | - | `count_died` |
-| 0x43E0B1FC | 5 | - | - |
+| 0x43E0B1FC | 5 | - | `count_died_f` |
 | 0xB3E9494F | 7 | - | - |
 | 0x78002D2E | 8 | - | `count_offertory box` |
 | 0x74CAA867 | 9 | - | `count_gold_egg` |
