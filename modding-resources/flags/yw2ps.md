@@ -602,7 +602,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x03BF23DF (0x3BF23DF) | 587 | Checks if 13F at the Springdale Business Tower has been unlocked. | `office building_floor_13` |
 | 0x3B5A580B | 588 | - | - |
 | 0x66B60907 | 589 | - | - |
-| 0x9380A713 | 590 | - | `day_flg_x191000` |
+| 0x9380A713 | 590 | Checks if you have fought Wobblewok today. | `day_flg_x191000` |
 | 0x5E3694FC | 591 | - | `t105d13_01` |
 | 0xC73FC546 | 592 | - | `t105d13_02` |
 | 0x69E864CE | 593 | - | `t105d16_01` |
