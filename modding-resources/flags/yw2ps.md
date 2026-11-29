@@ -602,7 +602,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x03BF23DF (0x3BF23DF) | 587 | Checks if 13F at the Springdale Business Tower has been unlocked. | `office building_floor_13` |
 | 0x3B5A580B | 588 | - | - |
 | 0x66B60907 | 589 | - | - |
-| 0x9380A713 | 590 | - | `day_flg_x191000` |
+| 0x9380A713 | 590 | Checks if you have fought Wobblewok today. | `day_flg_x191000` |
 | 0x5E3694FC | 591 | - | `t105d13_01` |
 | 0xC73FC546 | 592 | - | `t105d13_02` |
 | 0x69E864CE | 593 | - | `t105d16_01` |
@@ -720,8 +720,8 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xEA9F8974 | 705 | - | `ysp_520` |
 | 0xF384B835 | 706 | - | `ysp_530` |
 | 0xBCC52EF2 | 707 | - | `ysp_540` |
-| 0x2A4F4CDE | 708 | - | `flg_y211000_first` |
-| 0xE6E54C40 | 709 | - | `flg_y211010_first` |
+| 0x2A4F4CDE | 708 | Checks if you have met Noko. | `flg_y211000_first` |
+| 0xE6E54C40 | 709 | Checks if you have met Nokotopia's chief (Pandanoko). | `flg_y211010_first` |
 | 0x9A08A489 | 710 | Checks if you have claimed your reward from Nokotopia's chief (Pandanoko) today. | `day_flg_y211010` |
 | 0x48E8BEC7 | 711 | - | `yspot_find_001` |
 | 0xD1E1EF7D | 712 | - | `yspot_find_002` |
