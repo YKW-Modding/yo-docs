@@ -9,7 +9,7 @@ grand_parent: Modding Resources
 
 IDs in padded hex for convenience (with non-padded versions in brackets, when the ID is padded!).
 
-Be aware that, being Busters 2, DWE decided to leave nearly all the flags from YW3 meaning that most of these flags are unused.
+Be aware that, being Busters 2, DWE decided to leave nearly all the flags from YW3 remaining, meaning that most of these flags are unused leftovers from YW3.
 
 ## FLAG_INFO_0 (0, 3446) - GlobalBitFlag
 
