@@ -2467,11 +2467,11 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x5122387B | 2452 | - | - |
 | 0x4F4C0918 | 2453 | - | - |
 | 0x90FFEE66 | 2454 | Checks if you have met Hovernyan. | `flg_y236000_first` |
-| 0x2B8A17F0 | 2455 | - | `flg_y342000_first` |
+| 0x2B8A17F0 | 2455 | Checks if you have met Darknyan. | `flg_y342000_first` |
 | 0xC9560C89 | 2456 | Checks if you have met Robonyan F. | `flg_y345000_first` |
 | 0x2261B78A | 2457 | Checks if you have met Sailornyan. | `flg_y346000_first` |
 | 0xCDA3DCB4 | 2458 | Checks if you have met Machonyan. | `flg_y347000_first` |
-| 0x3CA88739 | 2459 | - | `flg_y348000_first` |
+| 0x3CA88739 | 2459 | Checks if you have met Jibakoma. | `flg_y348000_first` |
 | 0xD36AEC07 | 2460 | Checks if you have met Jetnyan. | `flg_y349000_first` |
 | 0xEEF1180D | 2461 | Checks if you have met Wondernyan. | `flg_y350000_first` |
 | 0xA13B7B3A | 2462 | Checks if you have met Robokapp. | `flg_y719000_first` |
@@ -2486,7 +2486,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xAC6AFA56 | 2471 | Checks if you have met Grapenyan. | `flg_y725030_first` |
 | 0xA6AFF34F | 2472 | Checks if you have met Strawbnyan. | `flg_y725040_first` |
 | 0x6A05F3D1 | 2473 | Checks if you have met Watermelnyan. | `flg_y725050_first` |
-| 0x0927277E (0x927277E) | 2474 | - | `flg_y210010_first` |
+| 0x0927277E (0x927277E) | 2474 | Checks if you have met Awevil. | `flg_y210010_first` |
 | 0xCE984575 | 2475 | Checks if you have permission to fight Robonyan F. | - |
 | 0xDC2DEA9B | 2476 | Checks if you have permission to fight Sailornyan. | - |
 | 0xC4269CF7 | 2477 | - | - |
