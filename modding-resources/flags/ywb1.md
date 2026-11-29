@@ -497,11 +497,11 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x524A8A34             | 1020 | Checks if the password SG0DNSTAC has been used. | - |
 | 0xD4FD3B7C             | 1021 | Checks if the password YFFULFAG3M has been used. | - |
 | 0x4DF46AC6             | 1022 | Checks if the password P3AC3FULLY has been used. | - |
-| 0xC0CF17BE             | 1023 | Checks if the password K0YUWMA3IM has been used. | - |
-| 0x59C64604             | 1024 | Checks if the password 13K0U2M0T0 has been used. | - |
-| 0x2EC17692             | 1025 | Checks if the password U9KIYU60R3 has been used. | - |
-| 0xB0A5E331             | 1026 | Checks if the password NUTAWTAS0T has been used. | - |
-| 0xC7A2D3A7             | 1027 | Checks if the password NIN98R3HI7 has been used. | - |
+| 0xC0CF17BE             | 1023 | Checks if the password K0YUWMA3IM has been used. | `pass_colb_special_01` |
+| 0x59C64604             | 1024 | Checks if the password 13K0U2M0T0 has been used. | `pass_colb_special_02` |
+| 0x2EC17692             | 1025 | Checks if the password U9KIYU60R3 has been used. | `pass_colb_special_03` |
+| 0xB0A5E331             | 1026 | Checks if the password NUTAWTAS0T has been used. | `pass_colb_special_04` |
+| 0xC7A2D3A7             | 1027 | Checks if the password NIN98R3HI7 has been used. | `pass_colb_special_05` |
 | 0xCE60202E             | 1028 | Checks if the password P4PWA36SGU has been used. | - |
 | 0x57697194             | 1029 | Checks if the password R9DR3H7VZA has been used. | - |
 | 0x206E4102             | 1030 | Checks if the password TI8AKUL2UM has been used. | - |
