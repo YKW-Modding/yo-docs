@@ -2286,8 +2286,8 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x410B8801 | 2271 | Checks if you've obtained the Sunshine Station Stamp (Stamp Rally). | `station_stamp_t100s18` |
 | 0x4AE86950 | 2272 | Checks if you've collected all Stamp Rally Stamps. | `station_stamp_complete` |
 | 0x69CC7255 | 2273 | Checks if you've unlocked Rudy in the Friends/Contacts app. | - |
-| 0x123304A7 | 2274 | - | `flg_x003010_first` |
-| 0xE6DEEF0D | 2275 | - | `day_flg_x003010` |
+| 0x123304A7 | 2274 | Checks if you have met Orcanos. | `flg_x003010_first` |
+| 0xE6DEEF0D | 2275 | Checks if you have fought Orcanos today. | `day_flg_x003010` |
 | 0x1F16E509 | 2276 | - | - |
 | 0x861FB4B3 | 2277 | - | - |
 | 0xF1188425 | 2278 | - | - |
@@ -2595,7 +2595,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xA45A65EC | 16 | Stores how many Crank-a-kai attempts are left. | `gacha_use_count` |
 | 0x9B568822 | 17 | - | `count_t104i23` |
 | 0x3C28BE20 | 18 | - | `count_battle` |
-| 0x497DA933 | 19 | - | - |
+| 0x497DA933 | 19 | Counts the amount of times the player has tripped. | `count_tumble` |
 | 0x0646F45E (0x646F45E) | 20 | Yo-kai Cap reduction, Yo-kai Cap = MaxCap - ThisFlag. | `story_chara_num` |
 | 0x81B5A9FC | 21 | - | `wanted_no` |
 | 0xB5891C2B | 22 | - | `wanted_phase` |
