@@ -4409,7 +4409,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x3198A13F | 96 | - | `tmp_quest_tlk_cnt_02` |
 | 0x469F91A9 | 97 | - | `tmp_quest_tlk_cnt_03` |
 | 0x8A47C32D | 99 | - | `tmp_watchmap_battle` |
-| 0xF654B9AF | 100 | - | - |
+| 0xF654B9AF | 100 | - | `tmp_nazo_circle_correct` |
 | 0xB0BA8BF8 | 101 | - | `tmp_music_01` |
 | 0x29B3DA42 | 102 | - | `tmp_music_02` |
 | 0x5EB4EAD4 | 103 | - | `tmp_music_03` |
