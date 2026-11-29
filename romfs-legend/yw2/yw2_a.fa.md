@@ -14,7 +14,7 @@ This is the main game archive; it consists of all files that don't change across
 It contains:
 * `ctr/` - Game Icons.
 * `sky/` - A folder containing `default.xk`, an archive of skybox data.
-* `fnt/` - A folder containing `ft_nrm.xf` and `ft_sml.xf` - the games font files. Can be opened with Kuriimu2 or XFontEditor
-* `seq/` - A folder containing the game's `.xq` scripts which set up events, UI etc
-* `data/` - A folder containing everything else.
-* `fix.xr` - an XPCK encoded archive which contains important data i.e. home menu icons, shader data etc
+* `fnt/` - A folder containing `ft_nrm.xf` and `ft_sml.xf` - the game's font files. Can be opened with Kuriimu2 or XFontEditor.
+* `seq/` - A folder containing the game's `.xq` scripts which set up events, UIs, and more.
+* `data/` - A folder containing everything else, within this archive, from config files to assets.
+* `fix.xr` - the game's shader file.
