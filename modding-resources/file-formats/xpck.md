@@ -30,43 +30,64 @@ The XPCK file format is a generic flat archive (no directories) used to bundle r
 | `.xr`       | Generic resource bundle. Can contain 2D or 3D assets, though mostly 2D.                                                   |
 | `.xb`       | -                                                                                                                         |
 
-An XPCK file is composed of a header, followed by the file entry table, the (compressed) name table and then the (4-byte aligned) file data section. 
-All offsets are stored in units of 4 bytes (32-bit words). Meaning, to derive the offset in bytes you must multiply them by 4 (or `<< 2`). This however, will be mentioned for each applicable field, to be safe.
+XPCK has an earlier sibling format by the name of XFSP. Many games allow their use interchangeably such as Yo-kai Watch 1 for Smartphone. However, despite their (theoretical) utility, they are unused in the Yo-kai Watch series in favour of XPCK.
+Therefore, XFSP will not be documented here.
+
+An XPCK archive has the following layout:
+
+| XPCK |
+| ---- |
+| Header |
+| File Entry Table |
+| L5CC(Name Table) |
+| *(4-byte alignment pad)* |
+| File Data Section |
+
+> [!NOTE]
+> All offsets within an XPCK archive are stored as 32-bit words (4 byte units). Meaning, to derive the offset in bytes, you must multiply the given offset by 4 (or `<< 2`). 
+> This will still be mentioned for each applicable field to be safe.
 
 ## Header
 
-| Offset | Size | Type    | Name             | Notes                                                                                                                   |
-| ------ | ---- | ------- | ---------------- | ----------------------------------------------------------------------------------------------------------------------- |
-| 0x00   | 4    | char[4] | magic (`XPCK`)   | Magic. Must always be equal to `0x4B435058`.                                                                            |
-| 0x04   | 2    | u16     | fileCountData    | `fileCount = fileCountData & 0xFFF;`, `fileIdxBits = fileCountData >> 12;`                                              |
-| 0x06   | 2    | u16     | infoOffset       | `infoOffset << 2` defines the start of the File Entry table.                                                            |
-| 0x08   | 2    | u16     | nameTableOffset  | `nameTableOffset << 2` defines the start of the *compressed* Name Table.                                                |
-| 0x0A   | 2    | u16     | dataOffset       | Offset into the file data section in 32-bit words.                                                                      |
-| 0x0C   | 2    | u16     | infoSize         | Size of the File Entry Table section in 32-bit words; `infoSize << 2` is equivalent to the size in bytes.               |
-| 0x0E   | 2    | u16     | nameTableSize    | Size of the *compressed* Name Table section in 32-bit words; `nameTableSize << 2` is equivalent to the size in bytes.   |
-| 0x10   | 4    | u32     | dataSize         | Size of the file data section in 32-bit words; `dataSize << 2` is equivalent to the size in bytes.                      |
-
-Note that `fileIdxBits` can be calculated using the following formula: `ceil(log2(fileCount))`. It appears to be unused, so in theory, one may ignore this field. It is unknown what occurs in the case `fileCount == 0` as no such samples exist within the Yo-kai Watch games using `XPCK`.
-
-## File Entry Table
-The file entry table is located at the offset referenced by `infoOffset << 2`, with there being `fileCount` entries - each of size `0x0C`. Therefore the size (in bytes) can be calculated as: `fileCount * 0x0C`. Aditionally, entries are sorted by their `crc32` value in ascending order when written.
-
-### Structure
-
-| Offset | Size | Type | Name            | Notes                                                                                                              |
-| ------ | ---- | ---- | --------------- | ------------------------------------------------------------------------------------------------------------------ |
-| 0x00   | 4    | u32  | crc32           | CRC32-B (ISO-HDLC) of the filename string.                                                                         |
-| 0x04   | 2    | u16  | nameOffset      | Offset relative to the start of the *decompressed* name table. Decompress the table before utilising this pointer. |
-| 0x06   | 2    | u16  | fileOffsetLow   | -                                                                                                                  |
-| 0x08   | 2    | u16  | fileSizeLow     | -                                                                                                                  |
-| 0x0A   | 1    | u8   | fileOffsetHigh  | -                                                                                                                  |
-| 0x0B   | 1    | u8   | fileSizeHigh    | -                                                                                                                  |
+```cpp
+struct XPCKHeader {
+    u32 magic; // XPCK
+    u16 fileCountData; // the high nibble is fileIdxBits, the remainder is fileCount
+    u16 fileMetadataOffset; // offset to the File Entry Table in words
+    u16 nameTableOffset; // offset to the (compressed) Name Table in words
+    u16 fileDataOffset; // offset to the File Data section in words
+    u16 fileMetadataSize; // size of the File Entry Table in words
+    u16 nameTableSize; // size of the (compressed) Name Table in words
+    u32 fileDataSize; // size of the File Data section in words
+};
+```
 
 > [!NOTE]
-> As typical with Level-5, the CRC-32 hash does *not* include the null terminator. Additionally, note that `fileOffset` is relative to `dataOffset`, and is measured in words, therefore `* 4` or `<< 2` before using as a relative offset.
+> `fileIdxBits` can be calculated using the following formula: `ceil(log2(fileCount))`.
+> It appears to be unused, so in theory, one may ignore this field.
+> 
+> It is unknown what occurs in the case `fileCount == 0` as no such samples exist within the Yo-kai Watch franchise, although it is very likely that in this case `fileIdxBits = 0`.
+
+## File Entry Table
+This table contains `fileCount` entries - each of size `0x0C`. Aditionally, all entries are sorted by their `crc32` value in ascending order when written.
+
+```cpp
+struct XPCKFileEntry {
+    u32 crc32; // CRC-32B (ISO-HLDC) hash of the filename string
+    u16 nameOffset; // offset relative to the start of the (decompressed) name table in words
+    // okay what the hell level5 alignment cannot be this important
+    u16 fileOffsetLow;
+    u16 fileSizeLow;
+    u8 fileOffsetHigh;
+    u8 fileSizeHigh;
+};
+```
+
+> [!NOTE]
+> As typical with Level-5, the CRC-32 hash does *not* include the null terminator.
 
 ## Name Table
 The Name Table is a compressed string table located at `nameTableOffset << 2`, of (compressed) size `nameTableSize << 2` - it is composed of sequential null-terminated ASCII filenames.
 
 ## Entry Ordering
-Note that when writing, files must be sorted alphabetically by name when assigning offsets, just as the entries of the file entry table are sorted by `crc32`.
+Note that when writing, files should be sorted alphabetically by name when assigning offsets, just as the entries of the file entry table are sorted by `crc32`.
