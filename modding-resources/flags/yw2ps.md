@@ -122,7 +122,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x097E17A4 (0x97E17A4) | 106 | Checks if the story scene ev01_0440 has been seen. | `ev01_0440` |
 | 0x3B487526 | 107 | Checks if the story scene ev01_0460 has been seen. | `ev01_0460` |
 | 0x6CD0B897 | 108 | Checks if the story scene ev01_0500 has been seen. | `ev01_0500` |
-| 0x3EF0998A | 109 | - | - |
+| 0x3EF0998A | 109 | - | `ev01_manju` |
 | 0x6E9606CE | 110 | Checks if the story scene ev01_0600 has been seen. | `ev01_0600` |
 | 0x6F546CF9 | 111 | Checks if the story scene ev01_0700 has been seen. | `ev01_0700` |
 | 0x122398BC | 112 | Checks if the story scene ev01_0750 has been seen. | `ev01_0750` |
@@ -1004,7 +1004,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x6F1A87F9 | 989 | - | `yspot_find_164` |
 | 0x181DB76F | 990 | - | `yspot_find_165` |
 | 0x8114E6D5 | 991 | - | `yspot_find_166` |
-| 0xED5D8C4B | 992 | - | - |
+| 0xED5D8C4B | 992 | - | `tb_t001d07_a_06` |
 | 0x66ACCBD2 | 993 | - | `yspot_find_168` |
 | 0x11ABFB44 | 994 | - | `yspot_find_169` |
 | 0x716C72A1 | 995 | - | `yspot_find_170` |
@@ -1048,7 +1048,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x1746494B | 1033 | - | `yspot_end_178` |
 | 0x604179DD | 1034 | - | `yspot_end_179` |
 | 0x9E05DDB6 | 1035 | - | `yspot_end_180` |
-| 0x3A6BA89D | 1036 | - | - |
+| 0x3A6BA89D | 1036 | - | `flg_y211010_item` |
 | 0x75FCA82E | 1037 | Checks if the password I4S9S2I6 has been used. | `flg_password_1001` |
 | 0xECF5F994 | 1038 | Checks if the password I3V5N9O6 has been used. | `flg_password_1002` |
 | 0x9BF2C902 | 1039 | Checks if the password U7L4N6L3 has been used. | `flg_password_1003` |
@@ -1172,17 +1172,17 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x39A00444 | 1157 | - | `ec_data_get_03` |
 | 0xA7C491E7 | 1158 | - | `ec_data_get_04` |
 | 0xD0C3A171 | 1159 | - | `ec_data_get_05` |
-| 0x49CAF0CB | 1160 | - | - |
-| 0x3ECDC05D | 1161 | - | - |
-| 0xAE72DDCC | 1162 | - | - |
-| 0xD975ED5A | 1163 | - | - |
-| 0xB9B264BF | 1164 | - | - |
-| 0xCEB55429 | 1165 | - | - |
-| 0x57BC0593 | 1166 | - | - |
-| 0x20BB3505 | 1167 | - | - |
-| 0xBEDFA0A6 | 1168 | - | - |
-| 0xC9D89030 | 1169 | - | - |
-| 0x50D1C18A | 1170 | - | - |
+| 0x49CAF0CB | 1160 | - | `ec_data_get_06` |
+| 0x3ECDC05D | 1161 | - | `ec_data_get_07` |
+| 0xAE72DDCC | 1162 | - | `ec_data_get_08` |
+| 0xD975ED5A | 1163 | - | `ec_data_get_09` |
+| 0xB9B264BF | 1164 | - | `ec_data_get_10` |
+| 0xCEB55429 | 1165 | - | `ec_data_get_11` |
+| 0x57BC0593 | 1166 | - | `ec_data_get_12` |
+| 0x20BB3505 | 1167 | - | `ec_data_get_13` |
+| 0xBEDFA0A6 | 1168 | - | `ec_data_get_14` |
+| 0xC9D89030 | 1169 | - | `ec_data_get_15` |
+| 0x50D1C18A | 1170 | - | `ec_data_get_16` |
 | 0x979F19B1 | 1171 | - | `btl_qs0003_01` |
 | 0x61AB3BA7 | 1172 | - | - |
 | 0xC834150D | 1173 | - | `btl_qs0025_01` |
@@ -1332,8 +1332,8 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x8E7F3757 | 1317 | Checks if the story scene mv_photo97/ev50_2590 has been seen. | `ev50_2590` |
 | 0x441726E2 | 1318 | - | `enc_ura_03_101` |
 | 0xDD1E7758 | 1319 | - | `enc_ura_03_102` |
-| 0xF637FAF2 | 1320 | - | - |
-| 0x6F3EAB48 | 1321 | - | - |
+| 0xF637FAF2 | 1320 | - | `enc_ura_04_101` |
+| 0x6F3EAB48 | 1321 | - | `enc_ura_04_102` |
 | 0xC5C25E05 | 1322 | Checks if the Infinite Inferno has been cleared. | `ev50_btl0180` |
 | 0x2D374578 | 1323 | - | - |
 | 0x3997F743 | 1324 | Checks if the story scene mv_photo102/ev50_2640 has been seen. | `ev50_2640` |
@@ -1411,7 +1411,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x8D687DA7 | 1396 | - | - |
 | 0xE7BD7C0E | 1397 | - | - |
 | 0xDADD55BE | 1398 | - | - |
-| 0x0EEF3065 (0xEEF3065) | 1399 | - | - |
+| 0x0EEF3065 (0xEEF3065) | 1399 | - | `flg_qs0122_08` |
 | 0xE7A51C84 | 1400 | Checks if the bonus quest scene mv_photo17/yw2_evec_0100 has been seen. | `yw2_evec_0100` |
 | 0xE5E3A2DD | 1401 | Checks if the bonus quest scene mv_photo20/yw2_evec_0200 has been seen. | `yw2_evec_0200` |
 | 0xE421C8EA | 1402 | Checks if the bonus quest scene mv_photo23/yw2_evec_0300 has been seen. | `yw2_evec_0300` |
@@ -2103,23 +2103,23 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xE42DBCC7 | 2088 | - | `territory_t101g00_02` |
 | 0x932A8C51 | 2089 | - | `territory_t101g00_03` |
 | 0xD52078AB | 2090 | - | - |
-| 0xA3551F7A | 2091 | - | - |
-| 0x3A5C4EC0 | 2092 | - | - |
-| 0x4D5B7E56 | 2093 | - | - |
+| 0xA3551F7A | 2091 | - | `nazonazo_t101g00_01` |
+| 0x3A5C4EC0 | 2092 | - | `nazonazo_t101g00_02` |
+| 0x4D5B7E56 | 2093 | - | `nazonazo_t101g00_03` |
 | 0x315B6F07 | 2094 | Checks if you have met Ogralus. | `flg_x002000_first` |
 | 0x4CCCF7E0 | 2095 | - | `territory_t102g00_01` |
 | 0xD5C5A65A | 2096 | - | `territory_t102g00_02` |
 | 0xA2C296CC | 2097 | - | `territory_t102g00_03` |
 | 0x3CA6036F | 2098 | - | `territory_t102g00_04` |
-| 0x92BD05E7 | 2099 | - | - |
-| 0x0BB4545D (0xBB4545D) | 2100 | - | - |
-| 0x7CB364CB | 2101 | - | - |
-| 0xE2D7F168 | 2102 | - | - |
+| 0x92BD05E7 | 2099 | - | `nazonazo_t102g00_01` |
+| 0x0BB4545D (0xBB4545D) | 2100 | - | `nazonazo_t102g00_02` |
+| 0x7CB364CB | 2101 | - | `nazonazo_t102g00_03` |
+| 0xE2D7F168 | 2102 | - | `nazonazo_t102g00_04` |
 | 0xEABBFC54 | 2103 | - | `territory_t103g00_01` |
 | 0xAA9CE0F4 | 2104 | Checks if you have met Jibanyan S. | `flg_y152900_first` |
 | 0x527C1B03 | 2105 | Checks if you have met Komasan S. | `flg_y159900_first` |
 | 0x9ED61B9D | 2106 | Checks if you have met Komajiro S. | `flg_y159910_first` |
-| 0x34CA0E53 | 2107 | - | - |
+| 0x34CA0E53 | 2107 | - | `nazonazo_t103g00_01` |
 | 0xA1B1EBD6 | 2108 | Checks if you have met Darkyubi. | `flg_y134020_first` |
 | 0xF1882DA2 | 2109 | Checks if you have met Illuminoct. | `flg_y221020_first` |
 | 0xE71AB877 | 2110 | Checks if you have met Moximous N/Moximous K. | `flg_y354000_first` |
@@ -2127,15 +2127,15 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xB6159360 | 2112 | - | `territory_t104g00_02` |
 | 0xC112A3F6 | 2113 | - | `territory_t104g00_03` |
 | 0x3918B7A6 | 2114 | Checks if the story scene ev13_1000 has been seen. | `ev13_1000` |
-| 0xF16D30DD | 2115 | - | - |
-| 0x68646167 | 2116 | - | - |
-| 0x1F6351F1 | 2117 | - | - |
+| 0xF16D30DD | 2115 | - | `nazonazo_t104g00_01` |
+| 0x68646167 | 2116 | - | `nazonazo_t104g00_02` |
+| 0x1F6351F1 | 2117 | - | `nazonazo_t104g00_03` |
 | 0x4779B929 | 2118 | Checks if you have fought Ogralus today. | `day_flg_x002000` |
 | 0x896BC96E | 2119 | - | `territory_t105g00_01` |
 | 0xED63D5C7 | 2120 | Checks if you have fought Jibanyan S today. | `day_flg_y152900` |
 | 0x3A6252C6 | 2121 | Checks if you have fought Komasan S today. | `day_flg_y159900` |
 | 0x23796387 | 2122 | Checks if you have fought Komajiro S today. | `day_flg_y159910` |
-| 0x571A3B69 | 2123 | - | - |
+| 0x571A3B69 | 2123 | - | `nazonazo_t105g00_01` |
 | 0x7AAF26B6 | 2124 | Checks if you have fought Darkyubi today. | `day_flg_y134020` |
 | 0xF6858D9A | 2125 | Checks if you have fought Illuminoct today. | `day_flg_y221020` |
 | 0x32AD77FA | 2126 | Checks if you have fought Moximous N/Moximous K today. | `day_flg_y355000` |
@@ -2143,50 +2143,50 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x218A8249 | 2128 | - | `territory_t106g00_02` |
 | 0x568DB2DF | 2129 | - | `territory_t106g00_03` |
 | 0xC8E9277C | 2130 | - | `territory_t106g00_04` |
-| 0x66F221F4 | 2131 | - | - |
-| 0xFFFB704E | 2132 | - | - |
-| 0x88FC40D8 | 2133 | - | - |
-| 0x1698D57B | 2134 | - | - |
+| 0x66F221F4 | 2131 | - | `nazonazo_t106g00_01` |
+| 0xFFFB704E | 2132 | - | `nazonazo_t106g00_02` |
+| 0x88FC40D8 | 2133 | - | `nazonazo_t106g00_03` |
+| 0x1698D57B | 2134 | - | `nazonazo_t106g00_04` |
 | 0x6871A0EB | 2135 | - | `day_flg_qs0123_end` |
 | 0x411DA171 | 2136 | Checks if you have fought Kabuking today. | `day_flg_x461000` |
 | 0x31DF2538 | 2137 | Checks if you have met Kabuking. | `flg_x461000_first` |
 | 0x1EF4D847 | 2138 | - | `territory_t107g00_01` |
-| 0xC0852A40 | 2139 | - | - |
+| 0xC0852A40 | 2139 | - | `nazonazo_t107g00_01` |
 | 0x3F01EA00 | 2140 | - | `territory_t121g00_01` |
-| 0xE1701807 | 2141 | - | - |
-| 0x81689241 | 2142 | - | - |
-| 0x5F196046 | 2143 | - | - |
-| 0xB342E5DB | 2144 | - | - |
-| 0x6D3317DC | 2145 | - | - |
+| 0xE1701807 | 2141 | - | `nazonazo_t121g00_01` |
+| 0x81689241 | 2142 | - | `territory_t100s21_01` |
+| 0x5F196046 | 2143 | - | `nazonazo_t100s21_01` |
+| 0xB342E5DB | 2144 | - | `territory_t001d42_01` |
+| 0x6D3317DC | 2145 | - | `nazonazo_t001d42_01` |
 | 0xA608BBBA | 2146 | - | `territory_t121g00_02` |
-| 0x787949BD | 2147 | - | - |
+| 0x787949BD | 2147 | - | `nazonazo_t121g00_02` |
 | 0xF3ABEA9E | 2148 | - | `territory_t131g00_01` |
-| 0x2DDA1899 | 2149 | - | - |
+| 0x2DDA1899 | 2149 | - | `nazonazo_t131g00_01` |
 | 0xD10F8B2C | 2150 | - | `territory_t121g00_03` |
-| 0x0F7E792B (0xF7E792B) | 2151 | - | - |
+| 0x0F7E792B (0xF7E792B) | 2151 | - | `nazonazo_t121g00_03` |
 | 0x4F6B1E8F | 2152 | - | `territory_t121g00_04` |
-| 0x911AEC88 | 2153 | - | - |
+| 0x911AEC88 | 2153 | - | `nazonazo_t121g00_04` |
 | 0x386C2E19 | 2154 | - | `territory_t121g00_05` |
-| 0xE61DDC1E | 2155 | - | - |
+| 0xE61DDC1E | 2155 | - | `nazonazo_t121g00_05` |
 | 0x44A9D1B8 | 2156 | - | `territory_t201g00_01` |
-| 0x9AD823BF | 2157 | - | - |
+| 0x9AD823BF | 2157 | - | `nazonazo_t201g00_01` |
 | 0xDDA08002 | 2158 | - | `territory_t201g00_02` |
-| 0x03D17205 (0x3D17205) | 2159 | - | - |
+| 0x03D17205 (0x3D17205) | 2159 | - | `nazonazo_t201g00_02` |
 | 0x19F1ED79 | 2160 | - | - |
 | 0xEEE77038 | 2161 | - | `warp_t001d03` |
 | 0xFFD40738 | 2162 | - | - |
-| 0x773388C1 | 2163 | - | - |
-| 0xEE3AD97B | 2164 | - | - |
-| 0x993DE9ED | 2165 | - | - |
-| 0x07597C4E (0x7597C4E) | 2166 | - | - |
-| 0x705E4CD8 | 2167 | - | - |
-| 0xE9571D62 | 2168 | - | - |
-| 0x9E502DF4 | 2169 | - | - |
-| 0xCF8FEFA4 | 2170 | - | - |
-| 0x5686BE1E | 2171 | - | - |
-| 0xF92EB4EC | 2172 | Checks if you have activated Master Oden's Baffle Board. | - |
+| 0x773388C1 | 2163 | - | `flg_qs0122_01` |
+| 0xEE3AD97B | 2164 | - | `flg_qs0122_02` |
+| 0x993DE9ED | 2165 | - | `flg_qs0122_03` |
+| 0x07597C4E (0x7597C4E) | 2166 | - | `flg_qs0122_04` |
+| 0x705E4CD8 | 2167 | - | `flg_qs0122_05` |
+| 0xE9571D62 | 2168 | - | `flg_qs0122_06` |
+| 0x9E502DF4 | 2169 | - | `flg_qs0122_07` |
+| 0xCF8FEFA4 | 2170 | - | `flg_qs0123_01` |
+| 0x5686BE1E | 2171 | - | `flg_qs0123_02` |
+| 0xF92EB4EC | 2172 | Checks if you have activated Master Oden's Baffle Board. | `y250000_oden_release` |
 | 0xFE13A95A | 2173 | Checks if the story scene ev51_8200 has been seen. | `ev51_8200` |
-| 0xBBF62CB8 | 2174 | - | - |
+| 0xBBF62CB8 | 2174 | - | `y179010_coin_release` |
 | 0xF3842C8C | 2175 | Checks if the story scene ev51_8800 has been seen. | `ev51_8800` |
 | 0xFC551703 | 2176 | Checks if the story scene ev51_8100 has been seen. | `ev51_8100` |
 | 0x501BCF22 | 2177 | - | - |
@@ -2200,42 +2200,42 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x5131AE05 | 2185 | Has spoken to Dimmy (Secrecy; Bony Spirits) in Yo-kai World - Liar Mountain | - |
 | 0xD16562A1 | 2186 | - | - |
 | 0xD296EFB1 | 2187 | - | - |
-| 0x3F811D6A | 2188 | - | - |
-| 0x48862DFC | 2189 | - | - |
-| 0xD6E2B85F | 2190 | - | - |
-| 0xA1E588C9 | 2191 | - | - |
-| 0x38ECD973 | 2192 | - | - |
-| 0x4FEBE9E5 | 2193 | - | - |
-| 0xDF54F474 | 2194 | - | - |
-| 0xA853C4E2 | 2195 | - | - |
-| 0xC8944D07 | 2196 | - | - |
-| 0xBF937D91 | 2197 | - | - |
-| 0x269A2C2B | 2198 | - | - |
-| 0x519D1CBD | 2199 | - | - |
-| 0xCFF9891E | 2200 | - | - |
-| 0xB8FEB988 | 2201 | - | - |
-| 0x21F7E832 | 2202 | - | - |
-| 0x56F0D8A4 | 2203 | - | - |
-| 0xC64FC535 | 2204 | - | - |
-| 0xB148F5A3 | 2205 | - | - |
-| 0xE3B91EC4 | 2206 | - | - |
-| 0x94BE2E52 | 2207 | - | - |
-| 0x0DB77FE8 (0xDB77FE8) | 2208 | - | - |
-| 0x7AB04F7E | 2209 | - | - |
-| 0xE4D4DADD | 2210 | - | - |
-| 0x93D3EA4B | 2211 | - | - |
-| 0x0ADABBF1 (0xADABBF1) | 2212 | - | - |
-| 0x95DF59E5 | 2213 | - | - |
-| 0xE2D86973 | 2214 | - | - |
-| 0x7CBCFCD0 | 2215 | - | - |
-| 0x0BBBCC46 (0xBBBCC46) | 2216 | - | - |
-| 0x92B29DFC | 2217 | - | - |
-| 0xE5B5AD6A | 2218 | - | - |
-| 0x750AB0FB | 2219 | - | - |
-| 0x020D806D (0x20D806D) | 2220 | - | - |
-| 0x62CA0988 | 2221 | - | - |
-| 0x15CD391E | 2222 | - | - |
-| 0x8CC468A4 | 2223 | - | - |
+| 0x3F811D6A | 2188 | - | `title_reward_relese02` |
+| 0x48862DFC | 2189 | - | `title_reward_relese03` |
+| 0xD6E2B85F | 2190 | - | `title_reward_relese04` |
+| 0xA1E588C9 | 2191 | - | `title_reward_relese05` |
+| 0x38ECD973 | 2192 | - | `title_reward_relese06` |
+| 0x4FEBE9E5 | 2193 | - | `title_reward_relese07` |
+| 0xDF54F474 | 2194 | - | `title_reward_relese08` |
+| 0xA853C4E2 | 2195 | - | `title_reward_relese09` |
+| 0xC8944D07 | 2196 | - | `title_reward_relese10` |
+| 0xBF937D91 | 2197 | - | `title_reward_relese11` |
+| 0x269A2C2B | 2198 | - | `title_reward_relese12` |
+| 0x519D1CBD | 2199 | - | `title_reward_relese13` |
+| 0xCFF9891E | 2200 | - | `title_reward_relese14` |
+| 0xB8FEB988 | 2201 | - | `title_reward_relese15` |
+| 0x21F7E832 | 2202 | - | `title_reward_relese16` |
+| 0x56F0D8A4 | 2203 | - | `title_reward_relese17` |
+| 0xC64FC535 | 2204 | - | `title_reward_relese18` |
+| 0xB148F5A3 | 2205 | - | `title_reward_relese19` |
+| 0xE3B91EC4 | 2206 | - | `title_reward_relese20` |
+| 0x94BE2E52 | 2207 | - | `title_reward_relese21` |
+| 0x0DB77FE8 (0xDB77FE8) | 2208 | - | `title_reward_relese22` |
+| 0x7AB04F7E | 2209 | - | `title_reward_relese23` |
+| 0xE4D4DADD | 2210 | - | `title_reward_relese24` |
+| 0x93D3EA4B | 2211 | - | `title_reward_relese25` |
+| 0x0ADABBF1 (0xADABBF1) | 2212 | - | `title_reward_relese26` |
+| 0x95DF59E5 | 2213 | - | `title_reward_end02` |
+| 0xE2D86973 | 2214 | - | `title_reward_end03` |
+| 0x7CBCFCD0 | 2215 | - | `title_reward_end04` |
+| 0x0BBBCC46 (0xBBBCC46) | 2216 | - | `title_reward_end05` |
+| 0x92B29DFC | 2217 | - | `title_reward_end06` |
+| 0xE5B5AD6A | 2218 | - | `title_reward_end07` |
+| 0x750AB0FB | 2219 | - | `title_reward_end08` |
+| 0x020D806D (0x20D806D) | 2220 | - | `title_reward_end09` |
+| 0x62CA0988 | 2221 | - | `title_reward_end10` |
+| 0x15CD391E | 2222 | - | `title_reward_end11` |
+| 0x8CC468A4 | 2223 | - | `title_reward_end12` |
 | 0xEB4E7ACE | 2224 | Checks if Mad Kappa has been fused. | `combine_50` |
 | 0x9C494A58 | 2225 | Checks if Shamasol has been fused. | `combine_51` |
 | 0x05401BE2 (0x5401BE2) | 2226 | Checks if Defectabull has been fused. | `combine_52` |
@@ -2252,20 +2252,20 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x596A78B7 | 2237 | Checks if the Spell Bell has been fused. | `combine_63` |
 | 0xC70EED14 | 2238 | Checks if the Tough Bell has been fused. | `combine_64` |
 | 0xB009DD82 | 2239 | Checks if the Speed Bell has been fused. | `combine_65` |
-| 0xFBC35832 | 2240 | - | - |
-| 0x65A7CD91 | 2241 | - | - |
-| 0x12A0FD07 | 2242 | - | - |
-| 0x8BA9ACBD | 2243 | - | - |
-| 0xFCAE9C2B | 2244 | - | - |
-| 0x6C1181BA | 2245 | - | - |
-| 0x1B16B12C | 2246 | - | - |
-| 0x49E75A4B | 2247 | - | - |
-| 0x3EE06ADD | 2248 | - | - |
-| 0xA7E93B67 | 2249 | - | - |
-| 0xD0EE0BF1 | 2250 | - | - |
-| 0x4E8A9E52 | 2251 | - | - |
-| 0x398DAEC4 | 2252 | - | - |
-| 0xA084FF7E | 2253 | - | - |
+| 0xFBC35832 | 2240 | - | `title_reward_end13` |
+| 0x65A7CD91 | 2241 | - | `title_reward_end14` |
+| 0x12A0FD07 | 2242 | - | `title_reward_end15` |
+| 0x8BA9ACBD | 2243 | - | `title_reward_end16` |
+| 0xFCAE9C2B | 2244 | - | `title_reward_end17` |
+| 0x6C1181BA | 2245 | - | `title_reward_end18` |
+| 0x1B16B12C | 2246 | - | `title_reward_end19` |
+| 0x49E75A4B | 2247 | - | `title_reward_end20` |
+| 0x3EE06ADD | 2248 | - | `title_reward_end21` |
+| 0xA7E93B67 | 2249 | - | `title_reward_end22` |
+| 0xD0EE0BF1 | 2250 | - | `title_reward_end23` |
+| 0x4E8A9E52 | 2251 | - | `title_reward_end24` |
+| 0x398DAEC4 | 2252 | - | `title_reward_end25` |
+| 0xA084FF7E | 2253 | - | `title_reward_end26` |
 | 0x21CC01E4 | 2254 | Checks if you've obtained the Springdale Central Station Stamp (Stamp Rally). | `station_stamp_t100s01` |
 | 0xB8C5505E | 2255 | Checks if you've obtained the Green Street Station Stamp (Stamp Rally). | `station_stamp_t100s02` |
 | 0xCFC260C8 | 2256 | Checks if you've obtained the Hibarly Hills Station Stamp (Stamp Rally). | `station_stamp_t100s03` |
@@ -2465,7 +2465,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x0D6F7563 (0xD6F7563) | 2450 | - | - |
 | 0xC82B69C1 | 2451 | - | - |
 | 0x5122387B | 2452 | - | - |
-| 0x4F4C0918 | 2453 | - | - |
+| 0x4F4C0918 | 2453 | - | `flg_y191010_end` |
 | 0x90FFEE66 | 2454 | Checks if you have met Hovernyan. | `flg_y236000_first` |
 | 0x2B8A17F0 | 2455 | Checks if you have met Darknyan. | `flg_y342000_first` |
 | 0xC9560C89 | 2456 | Checks if you have met Robonyan F. | `flg_y345000_first` |
@@ -2487,10 +2487,10 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xA6AFF34F | 2472 | Checks if you have met Strawbnyan. | `flg_y725040_first` |
 | 0x6A05F3D1 | 2473 | Checks if you have met Watermelnyan. | `flg_y725050_first` |
 | 0x0927277E (0x927277E) | 2474 | Checks if you have met Awevil. | `flg_y210010_first` |
-| 0xCE984575 | 2475 | Checks if you have permission to fight Robonyan F. | - |
-| 0xDC2DEA9B | 2476 | Checks if you have permission to fight Sailornyan. | - |
-| 0xC4269CF7 | 2477 | - | - |
-| 0x64918DFE | 2478 | Checks if you have permission to fight Machonyan. | - |
+| 0xCE984575 | 2475 | Checks if you have permission to fight Robonyan F. | `right_ecommerce_y345000` |
+| 0xDC2DEA9B | 2476 | Checks if you have permission to fight Sailornyan. | `right_ecommerce_y346000` |
+| 0xC4269CF7 | 2477 | - | `right_ecommerce_y350000` |
+| 0x64918DFE | 2478 | Checks if you have permission to fight Machonyan. | `right_ecommerce_y347000` |
 | 0x3E9B7DD6 | 2479 | Checks if you have been given a Red Box. | - |
 | 0x14744422 | 2480 | - | - |
 | 0x57486B3C | 2481 | - | `ev75_0440` |
@@ -2498,11 +2498,11 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x43EC8993 | 2483 | - | - |
 | 0x5AF7B8D2 | 2484 | Checks if you are inside a Gate of Whimsy. | - |
 | 0x71DAEB11 | 2485 | - | - |
-| 0x6167D49C | 2486 | - | - |
-| 0x880471A9 | 2487 | - | - |
-| 0xFF03413F | 2488 | - | - |
+| 0x6167D49C | 2486 | - | `flg_rqs101_04` |
+| 0x880471A9 | 2487 | - | `flg_rqs101_02` |
+| 0xFF03413F | 2488 | - | `flg_rqs101_03` |
 | 0x67C9D091 | 2489 | - | - |
-| 0xEA34F92D | 2490 | - | - |
+| 0xEA34F92D | 2490 | - | `btl_rqs102_01` |
 | 0xE3C80E18 | 2491 | - | `red_box_return` |
 | 0x784F378E | 2492 | - | - |
 | 0x0010E493 (0x10E493) | 2493 | - | - |
@@ -2537,9 +2537,9 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x758AAEEF | 2522 | - | - |
 | 0x2CEC9DE6 | 2523 | Checks if you have fought Neighfarious today. | `day_flg_y191010` |
 | 0x5510BEB5 | 2524 | - | `day_flg_t121i10_01` |
-| 0xCC19EF0F | 2525 | - | - |
-| 0xBB1EDF99 | 2526 | - | - |
-| 0x257A4A3A | 2527 | - | - |
+| 0xCC19EF0F | 2525 | - | `day_flg_t121i10_02` |
+| 0xBB1EDF99 | 2526 | - | `day_flg_t121i10_03` |
+| 0x257A4A3A | 2527 | - | `day_flg_t121i10_04` |
 | 0x6F7D22E6 | 2528 | Checks if the Infinite Tunnel has been visited today. | `day_flg_enen` |
 | 0xB83BCEE1 | 2529 | Checks if the Oni Misfortune reward for the day has already been claimed.  | - |
 | 0xECAF7455 | 2530 | - | `day_flg_qs0041` |
@@ -2588,7 +2588,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x78002D2E | 8 | - | `count_offertory box` |
 | 0x74CAA867 | 9 | - | `count_gold_egg` |
 | 0xDF0B0383 | 11 | Checks what doughnut you have selected. 1 = Spirit Doughnuts, 2 = Soul Doughnuts  | `ev_branch_01` |
-| 0xA6D7BB27 | 12 | Checks which Yo-kai side you have selected. 0 = Undecided, 1 = Bony, 2 = Fleshy. | - |
+| 0xA6D7BB27 | 12 | Checks which Yo-kai side you have selected. 0 = Undecided, 1 = Bony, 2 = Fleshy. | `ev_branch_08` |
 | 0xEE5E8CA9 | 13 | Counts the amount of death. After reaching 255 it caps out instead of overflowing. | `count_died` |
 | 0x5CAB924C | 14 | - | `passcomm_num` |
 | 0x3ABC5212 | 15 | - | `scratch_count` |
@@ -2638,7 +2638,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xE18C4284 | 63 | - | `shpN036_06` |
 | 0xBC694B53 | 64 | - | `nazo_t102g00_02_cnt` |
 | 0xAFD49481 | 65 | - | - |
-| 0xD7C5200E | 66 | - | - |
+| 0xD7C5200E | 66 | - | `red_box_count` |
 | 0x677CF8CA | 67 | - | - |
 | 0x90091C2B | 68 | - | `weatherScaduleContinueResion` |
 | 0x4463988F | 71 | Positive Karma | `good_boy` |
@@ -2866,48 +2866,48 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x19C1EC8A | 320 | - | `tboxp_pop_f_end` |
 | 0xBA359BAC | 321 | - | - |
 | 0x233CCA16 | 322 | - | - |
-| 0x110D2013 | 323 | - | - |
-| 0x4BEE4916 | 324 | - | - |
-| 0x03B88FFD (0x3B88FFD) | 325 | - | - |
-| 0x9AB1DE47 | 326 | - | - |
+| 0x110D2013 | 323 | - | `flg_rqs101_01` |
+| 0x4BEE4916 | 324 | - | `flg_rqs101_open` |
+| 0x03B88FFD (0x3B88FFD) | 325 | - | `flg_rqs102_01` |
+| 0x9AB1DE47 | 326 | - | `flg_rqs102_02` |
 | 0xDCF1E688 | 327 | - | - |
 | 0x45F8B732 | 328 | - | - |
 | 0xEBB229AB | 329 | - | - |
 | 0xF84DA5F1 | 330 | - | - |
 | 0x3DEBCAB6 | 331 | Leadoni Data. | - |
-| 0x28BDB64B | 332 | - | - |
+| 0x28BDB64B | 332 | - | `cnt_gate_01` |
 | 0x9A75ECDD | 333 | - | - |
 | 0xA0C8FC9D | 334 | - | - |
-| 0x360271DB | 335 | - | - |
+| 0x360271DB | 335 | - | `flg_rqs801_01` |
 | 0x1CC6C4A4 | 336 | - | - |
-| 0xBE28C919 | 337 | - | - |
-| 0xC754C30E | 338 | 1 when Soba Delivery Driver should appear (Global for all areas that have him!). Other values are unknown. | - |
+| 0xBE28C919 | 337 | - | `flg_rqs101_result` |
+| 0xC754C30E | 338 | 1 when Soba Delivery Driver should appear (Global for all areas that have him!). Other values are unknown. | `flg_rqs701_01` |
 | 0xC182B4BA | 339 | - | - |
 | 0xB9C98CFE | 340 | - | - |
 | 0x82FDB31D | 341 | - | - |
 | 0x566619C1 | 342 | - | - |
 | 0xE00F2133 | 343 | - | - |
-| 0xE17FE810 | 345 | - | - |
-| 0x7876B9AA | 346 | - | - |
-| 0x0A485313 (0xA485313) | 347 | - | - |
-| 0x934102A9 | 348 | - | - |
-| 0xE58A382D | 349 | - | - |
-| 0x7C836997 | 350 | - | - |
+| 0xE17FE810 | 345 | - | `yokai_train_car_01_enemy_01` |
+| 0x7876B9AA | 346 | - | `yokai_train_car_01_enemy_02` |
+| 0x0A485313 (0xA485313) | 347 | - | `yokai_train_car_02_enemy_01` |
+| 0x934102A9 | 348 | - | `yokai_train_car_02_enemy_02` |
+| 0xE58A382D | 349 | - | `yokai_train_car_03_enemy_01` |
+| 0x7C836997 | 350 | - | `yokai_train_car_03_enemy_02` |
 | 0x879B58C6 | 351 | - | - |
 | 0xBE166403 | 352 | - | - |
 | 0xA96D7040 | 353 | - | - |
-| 0x984C9E0A | 354 | - | - |
-| 0x0145CFB0 (0x145CFB0) | 355 | - | - |
-| 0x7642FF26 | 356 | - | - |
-| 0xE8266A85 | 357 | - | - |
-| 0x16C399E9 | 358 | - | - |
-| 0x8FCAC853 | 359 | - | - |
-| 0xF8CDF8C5 | 360 | - | - |
-| 0x66A96D66 | 361 | - | - |
-| 0xDA699977 | 362 | - | - |
-| 0x4360C8CD | 363 | - | - |
-| 0x3467F85B | 364 | - | - |
-| 0xAA036DF8 | 365 | - | - |
+| 0x984C9E0A | 354 | - | `yokai_train_car_01_npc_01` |
+| 0x0145CFB0 (0x145CFB0) | 355 | - | `yokai_train_car_01_npc_02` |
+| 0x7642FF26 | 356 | - | `yokai_train_car_01_npc_03` |
+| 0xE8266A85 | 357 | - | `yokai_train_car_01_npc_04` |
+| 0x16C399E9 | 358 | - | `yokai_train_car_02_npc_01` |
+| 0x8FCAC853 | 359 | - | `yokai_train_car_02_npc_02` |
+| 0xF8CDF8C5 | 360 | - | `yokai_train_car_02_npc_03` |
+| 0x66A96D66 | 361 | - | `yokai_train_car_02_npc_04` |
+| 0xDA699977 | 362 | - | `yokai_train_car_03_npc_01` |
+| 0x4360C8CD | 363 | - | `yokai_train_car_03_npc_02` |
+| 0x3467F85B | 364 | - | `yokai_train_car_03_npc_03` |
+| 0xAA036DF8 | 365 | - | `yokai_train_car_03_npc_04` |
 | 0x232F8376 | 366 | - | - |
 | 0xD7B7B76E | 367 | - | - |
 | 0x33F82F41 | 368 | - | - |
@@ -2937,58 +2937,58 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xA33F0D1D | 393 | - | - |
 | 0xEDF60911 | 394 | - | - |
 | 0x26B2A8A3 | 395 | - | - |
-| 0x1D647A90 | 397 | - | - |
-| 0x846D2B2A | 398 | - | - |
-| 0xF36A1BBC | 399 | - | - |
-| 0x6D0E8E1F | 400 | - | - |
-| 0x1A09BE89 | 401 | - | - |
-| 0x8300EF33 | 402 | - | - |
-| 0xF407DFA5 | 403 | - | - |
-| 0x64B8C234 | 404 | - | - |
-| 0x13BFF2A2 | 405 | - | - |
-| 0x73787B47 | 406 | - | - |
-| 0x047F4BD1 (0x47F4BD1) | 407 | - | - |
-| 0x9D761A6B | 408 | - | - |
-| 0xEA712AFD | 409 | - | - |
-| 0x7415BF5E | 410 | - | - |
-| 0x03128FC8 (0x3128FC8) | 411 | - | - |
-| 0x9A1BDE72 | 412 | - | - |
-| 0xED1CEEE4 | 413 | - | - |
-| 0x7DA3F375 | 414 | - | - |
-| 0x0AA4C3E3 (0xAA4C3E3) | 415 | - | - |
-| 0x58552884 | 416 | - | - |
-| 0x2F521812 | 417 | - | - |
-| 0xB65B49A8 | 418 | - | - |
-| 0xC15C793E | 419 | - | - |
-| 0x5F38EC9D | 420 | - | - |
-| 0x283FDC0B | 421 | - | - |
-| 0xB1368DB1 | 422 | - | - |
-| 0xC631BD27 | 423 | - | - |
-| 0x568EA0B6 | 424 | - | - |
-| 0x21899020 | 425 | - | - |
-| 0x414E19C5 | 426 | - | - |
-| 0x36492953 | 427 | - | - |
-| 0xAF4078E9 | 428 | - | - |
-| 0xD847487F | 429 | - | - |
-| 0x4623DDDC | 430 | - | - |
-| 0x3124ED4A | 431 | - | - |
-| 0xA82DBCF0 | 432 | - | - |
-| 0xDF2A8C66 | 433 | - | - |
-| 0x4F9591F7 | 434 | - | - |
-| 0x3892A161 | 435 | - | - |
-| 0x0E0F8F02 (0xE0F8F02) | 436 | - | - |
-| 0x7908BF94 | 437 | - | - |
-| 0xE001EE2E | 438 | - | - |
-| 0x9706DEB8 | 439 | - | - |
-| 0x09624B1B (0x9624B1B) | 440 | - | - |
-| 0x7E657B8D | 441 | - | - |
-| 0xE76C2A37 | 442 | - | - |
-| 0x906B1AA1 | 443 | - | - |
-| 0x00D40730 (0xD40730) | 444 | - | - |
-| 0x77D337A6 | 445 | - | - |
-| 0x1714BE43 | 446 | - | - |
-| 0x60138ED5 | 447 | - | - |
-| 0xF91ADF6F | 448 | - | - |
+| 0x1D647A90 | 397 | - | `wanted01` |
+| 0x846D2B2A | 398 | - | `wanted02` |
+| 0xF36A1BBC | 399 | - | `wanted03` |
+| 0x6D0E8E1F | 400 | - | `wanted04` |
+| 0x1A09BE89 | 401 | - | `wanted05` |
+| 0x8300EF33 | 402 | - | `wanted06` |
+| 0xF407DFA5 | 403 | - | `wanted07` |
+| 0x64B8C234 | 404 | - | `wanted08` |
+| 0x13BFF2A2 | 405 | - | `wanted09` |
+| 0x73787B47 | 406 | - | `wanted10` |
+| 0x047F4BD1 (0x47F4BD1) | 407 | - | `wanted11` |
+| 0x9D761A6B | 408 | - | `wanted12` |
+| 0xEA712AFD | 409 | - | `wanted13` |
+| 0x7415BF5E | 410 | - | `wanted14` |
+| 0x03128FC8 (0x3128FC8) | 411 | - | `wanted15` |
+| 0x9A1BDE72 | 412 | - | `wanted16` |
+| 0xED1CEEE4 | 413 | - | `wanted17` |
+| 0x7DA3F375 | 414 | - | `wanted18` |
+| 0x0AA4C3E3 (0xAA4C3E3) | 415 | - | `wanted19` |
+| 0x58552884 | 416 | - | `wanted20` |
+| 0x2F521812 | 417 | - | `wanted21` |
+| 0xB65B49A8 | 418 | - | `wanted22` |
+| 0xC15C793E | 419 | - | `wanted23` |
+| 0x5F38EC9D | 420 | - | `wanted24` |
+| 0x283FDC0B | 421 | - | `wanted25` |
+| 0xB1368DB1 | 422 | - | `wanted26` |
+| 0xC631BD27 | 423 | - | `wanted27` |
+| 0x568EA0B6 | 424 | - | `wanted28` |
+| 0x21899020 | 425 | - | `wanted29` |
+| 0x414E19C5 | 426 | - | `wanted30` |
+| 0x36492953 | 427 | - | `wanted31` |
+| 0xAF4078E9 | 428 | - | `wanted32` |
+| 0xD847487F | 429 | - | `wanted33` |
+| 0x4623DDDC | 430 | - | `wanted34` |
+| 0x3124ED4A | 431 | - | `wanted35` |
+| 0xA82DBCF0 | 432 | - | `wanted36` |
+| 0xDF2A8C66 | 433 | - | `wanted37` |
+| 0x4F9591F7 | 434 | - | `wanted38` |
+| 0x3892A161 | 435 | - | `wanted39` |
+| 0x0E0F8F02 (0xE0F8F02) | 436 | - | `wanted40` |
+| 0x7908BF94 | 437 | - | `wanted41` |
+| 0xE001EE2E | 438 | - | `wanted42` |
+| 0x9706DEB8 | 439 | - | `wanted43` |
+| 0x09624B1B (0x9624B1B) | 440 | - | `wanted44` |
+| 0x7E657B8D | 441 | - | `wanted45` |
+| 0xE76C2A37 | 442 | - | `wanted46` |
+| 0x906B1AA1 | 443 | - | `wanted47` |
+| 0x00D40730 (0xD40730) | 444 | - | `wanted48` |
+| 0x77D337A6 | 445 | - | `wanted49` |
+| 0x1714BE43 | 446 | - | `wanted50` |
+| 0x60138ED5 | 447 | - | `wanted51` |
+| 0xF91ADF6F | 448 | - | `wanted52` |
 | 0x94A8E484 | 450 | - | `cnt_qs0001` |
 | 0x0DA1B53E (0xDA1B53E) | 451 | - | `cnt_qs0002` |
 | 0x7AA685A8 | 452 | - | `cnt_qs0003` |
@@ -3123,10 +3123,10 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x1832E103 | 581 | - | - |
 | 0x00C1584D (0xC1584D) | 582 | - | - |
 | 0xCD0C1D89 | 583 | - | - |
-| 0x54E69E94 | 584 | - | - |
-| 0xCDEFCF2E | 585 | - | - |
-| 0xBAE8FFB8 | 586 | - | - |
-| 0x248C6A1B | 587 | - | - |
+| 0x54E69E94 | 584 | - | `yokai_train_car_00_npc_01` |
+| 0xCDEFCF2E | 585 | - | `yokai_train_car_00_npc_02` |
+| 0xBAE8FFB8 | 586 | - | `yokai_train_car_00_npc_03` |
+| 0x248C6A1B | 587 | - | `yokai_train_car_00_npc_04` |
 | 0x44FF1FD7 | 588 | - | - |
 | 0xDA9B8A74 | 589 | - | - |
 | 0xF4204FA3 | 590 | - | `cnt_diary` |
@@ -3846,12 +3846,12 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x1E28CA87 | 123 | - | - |
 | 0xD798B2CF | 126 | - | `check_soft1` |
 | 0x4E91E375 | 127 | - | `check_soft2` |
-| 0x76EE5AAB | 128 | - | - |
-| 0xEFE70B11 | 129 | - | - |
-| 0x9DD9E1A8 | 130 | - | - |
-| 0x04D0B012 (0x4D0B012) | 131 | - | - |
-| 0x721B8A96 | 132 | - | - |
-| 0xEB12DB2C | 133 | - | - |
+| 0x76EE5AAB | 128 | - | `flg_yokaitrain_car01_battle01` |
+| 0xEFE70B11 | 129 | - | `flg_yokaitrain_car01_battle02` |
+| 0x9DD9E1A8 | 130 | - | `flg_yokaitrain_car02_battle01` |
+| 0x04D0B012 (0x4D0B012) | 131 | - | `flg_yokaitrain_car02_battle02` |
+| 0x721B8A96 | 132 | - | `flg_yokaitrain_car03_battle01` |
+| 0xEB12DB2C | 133 | - | `flg_yokaitrain_car03_battle02` |
 | 0xFD239155 | 134 | - | - |
 | 0xEF963EBB | 135 | - | - |
 | 0x72419191 | 136 | - | - |
@@ -3863,25 +3863,25 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x33CEE5A0 | 142 | Checks if the Happy-Go-Lucky Express is able to spawn. | - |
 | 0x5EEE653A | 145 | - | - |
 | 0xA82A2107 | 150 | - | - |
-| 0xADB5A999 | 161 | - | - |
-| 0x34BCF823 | 162 | - | - |
-| 0x43BBC8B5 | 163 | - | - |
-| 0xDDDF5D16 | 164 | - | - |
-| 0xAAD86D80 | 165 | - | - |
-| 0x33D13C3A | 166 | - | - |
-| 0x44D60CAC | 167 | - | - |
-| 0xD469113D | 168 | - | - |
-| 0xA36E21AB | 169 | - | - |
-| 0xC3A9A84E | 170 | - | - |
-| 0xB4AE98D8 | 171 | - | - |
-| 0x2DA7C962 | 172 | - | - |
-| 0x5AA0F9F4 | 173 | - | - |
-| 0xC4C46C57 | 174 | - | - |
-| 0xB3C35CC1 | 175 | - | - |
-| 0x2ACA0D7B | 176 | - | - |
-| 0x5DCD3DED | 177 | - | - |
-| 0xCD72207C | 178 | - | - |
-| 0x77D6959D | 179 | - | - |
+| 0xADB5A999 | 161 | - | `tmp_qs0121_01` |
+| 0x34BCF823 | 162 | - | `tmp_qs0121_02` |
+| 0x43BBC8B5 | 163 | - | `tmp_qs0121_03` |
+| 0xDDDF5D16 | 164 | - | `tmp_qs0121_04` |
+| 0xAAD86D80 | 165 | - | `tmp_qs0121_05` |
+| 0x33D13C3A | 166 | - | `tmp_qs0121_06` |
+| 0x44D60CAC | 167 | - | `tmp_qs0121_07` |
+| 0xD469113D | 168 | - | `tmp_qs0121_08` |
+| 0xA36E21AB | 169 | - | `tmp_qs0121_09` |
+| 0xC3A9A84E | 170 | - | `tmp_qs0121_10` |
+| 0xB4AE98D8 | 171 | - | `tmp_qs0121_11` |
+| 0x2DA7C962 | 172 | - | `tmp_qs0121_12` |
+| 0x5AA0F9F4 | 173 | - | `tmp_qs0121_13` |
+| 0xC4C46C57 | 174 | - | `tmp_qs0121_14` |
+| 0xB3C35CC1 | 175 | - | `tmp_qs0121_15` |
+| 0x2ACA0D7B | 176 | - | `tmp_qs0121_16` |
+| 0x5DCD3DED | 177 | - | `tmp_qs0121_17` |
+| 0xCD72207C | 178 | - | `tmp_qs0121_18` |
+| 0x77D6959D | 179 | - | `tmp_qs0123_04` |
 | 0xC0D9B906 | 180 | - | - |
 | 0x59D0E8BC | 181 | - | - |
 
