@@ -43,7 +43,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x5752E0DD             | 62   | Checks if you have broken the Ultra Mode Red Paws/Swirlious Omai statue. | - |
 | 0x4C58B88D             | 66   | Checks if you can take on "Komajiro's Rescue Mission!"? | - |
 | 0x2B7C254E             | 67   | - | - |
-| 0x6DF6D0F5             | 68   | Checks if you have unlocked Wazzat. | - |
+| 0x6DF6D0F5             | 68   | Checks if you have unlocked Wazzat. | `release_name_change` |
 | 0xDD27DC87             | 69   | Checks if you have unlocked the Secret Closet. | - |
 | 0x472BC296             | 70   | - | - |
 | 0x78E27986             | 71   | Checks if you have unlocked Yo-kai Evolution and Fusion. | `release_evolution` |
@@ -67,15 +67,15 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x6C84E69B             | 91   | - | `get_flg_y159910` |
 | 0xCA5C0AD5             | 92   | - | `get_flg_y457000` |
 | 0x923F1A83             | 93   | - | `get_flg_y458000` |
-| 0x62228CBC             | 94   | Checks if you can befriend Lord Enma in "Lord Enma and the Five Trials". | - |
-| 0xB2EB1757             | 95   | Checks if you can befriend Momonyan in "Momotaro Hunter". | - |
-| 0xA05EB8B9             | 96   | Checks if you can befriend Puppynyan in "Momotaro Hunter". | - |
-| 0x18E2DFDC             | 97   | Checks if you can befriend Chimpanyan in "Momotaro Hunter". | - |
-| 0x8535E765             | 98   | Checks if you can befriend Pheasanyan in "Momotaro Hunter". | - |
-| 0xC6DBFE07             | 99   | Checks if you can take on "Pink Emperor!" | - |
+| 0x62228CBC             | 94   | Checks if you can befriend Lord Enma in "Lord Enma and the Five Trials". | `qr_y473000` |
+| 0xB2EB1757             | 95   | Checks if you can befriend Momonyan in "Momotaro Hunter". | `qr_y451000` |
+| 0xA05EB8B9             | 96   | Checks if you can befriend Puppynyan in "Momotaro Hunter". | `qr_y452000` |
+| 0x18E2DFDC             | 97   | Checks if you can befriend Chimpanyan in "Momotaro Hunter". | `qr_y453000` |
+| 0x8535E765             | 98   | Checks if you can befriend Pheasanyan in "Momotaro Hunter". | `qr_y454000` |
+| 0xC6DBFE07             | 99   | Checks if you can take on "Pink Emperor!" | `qr_x551010` |
 | 0xC346486A             | 100  | - | - |
-| 0x4749D360             | 101  | Checks if you can befriend Odysseynyan in "Momotaro Hunter 2". | - |
-| 0x55FC7C8E             | 102  | Checks if you can befriend Kintaronyan in "Momotaro Hunter 2". | - |
+| 0x4749D360             | 101  | Checks if you can befriend Odysseynyan in "Momotaro Hunter 2". | `qr_y475000` |
+| 0x55FC7C8E             | 102  | Checks if you can befriend Kintaronyan in "Momotaro Hunter 2". | `qr_y476000` |
 | 0xB90818A3             | 103  | - | - |
 | 0x72A20DD2             | 104  | - | - |
 | 0x40558F58             | 105  | - | - |
@@ -129,7 +129,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x0CA98B84 (0xCA98B84) | 156  | Checks if connected to a copy of Yo-kai Watch 2: Bony Spirits. | `connected_yw2_g` |
 | 0x9C169615             | 157  | Checks if connected to a copy of Yo-kai Watch 2: Fleshy Souls. | `connected_yw2_h` |
 | 0x16735FF9             | 158  | Checks if connected to a copy of Yo-kai Watch 2: Psychic Specters. | `connected_yw2_s` |
-| 0x44B7F117             | 159  | Checks if you can take on "Red Palace 21" and "21st Century Dogs". | - |
+| 0x44B7F117             | 159  | Checks if you can take on "Red Palace 21" and "21st Century Dogs". | `connected_ywb` |
 | 0x245F00CD             | 160  | - | - |
 | 0x0AD4B5ED (0xAD4B5ED) | 161  | - | - |
 | 0x21C1ECD0             | 181  | Checks if the story event ev13_1110 has been seen. (The scene where Unfairy befriends you) | `ev13_1110` |
