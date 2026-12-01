@@ -16,18 +16,18 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x4FF4F23F             | 0    | Dummy flag. Should be zero. | `dummy` |
 | 0x176F56BB             | 1    | Checks if you have beaten Whisped Cream during the story. | `game_clear1` |
 | 0x8E660701             | 2    | Checks if you have beaten Red Paws/Swirlious Omai during the story. | `game_clear2` |
-| 0xF24F1BCA             | 17   | Checks if you have gotten the Music App. | - |
-| 0x316FD2E9             | 19   | Checks if you have gotten the Movies App. | - |
-| 0x29FB87DA             | 21   | Checks if you have registered for the Red Cat Corps/White Dog Squad. | - |
-| 0x804457A6             | 23   | Checks if you have unlocked Leveling Up. | - |
+| 0xF24F1BCA             | 17   | Checks if the Music App has been unlocked. | `release_apps_sound` |
+| 0x316FD2E9             | 19   | Checks if the Movies App has been unlocked. | `release_apps_event` |
+| 0x29FB87DA             | 21   | Checks if the Red Cat/White Dog Notebook App has been unlocked. | `release_apps_notebook` |
+| 0x804457A6             | 23   | Checks if the Trophies App has been unlocked. | `release_apps_trophy` |
 | 0x0CB7C57E (0xCB7C57E) | 25   | - | - |
-| 0x74DB9B28             | 27   | Checks if you have beaten Sproink during the story. | - |
-| 0xE18A5737             | 29   | Checks if you have unlocked Moving Out. | - |
-| 0x8A81D006             | 35   | - | `dictionary_comp_notice` |
+| 0x74DB9B28             | 27   | Checks if the Medal Swap App has been unlocked. | `release_apps_trade` |
+| 0xE18A5737             | 29   | Checks if the Move-Out Members App has been unlocked. | `release_apps_member` |
+| 0x8A81D006             | 35   | Checks if you have completed the Yo-kai Medallium | `dictionary_comp_notice` |
 | 0x04FA47F4 (0x4FA47F4) | 36   | Checks if you have completed your Movie Collection. | `event_comp_notice` |
 | 0x40BA71A2             | 37   | - | - |
 | 0x7FA66054             | 38   | Checks if you have completed your Music Collection. | `sound_comp_notice` |
-| 0xAB5B9E4E             | 39   | - | - |
+| 0xAB5B9E4E             | 39   | - | `new_trophy_notice` |
 | 0xAFF78D0C             | 40   | - | - |
 | 0x0030A6B0 (0x30A6B0)  | 41   | Checks if you have unlocked the Crank-a-kai. | `gacha_release` |
 | 0xD09164E7             | 42   | - | `gacha_valid` |
@@ -41,55 +41,55 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xB95C81F1             | 60   | Checks if you have broken the Normal Mode Red Paws/Swirlious Omai statue. | - |
 | 0x2055D04B             | 61   | Checks if you have broken the Super Mode Red Paws/Swirlious Omai statue. | - |
 | 0x5752E0DD             | 62   | Checks if you have broken the Ultra Mode Red Paws/Swirlious Omai statue. | - |
-| 0x4C58B88D             | 66   | Checks if you can take on "Komajiro's Rescue Mission!"? | - |
-| 0x2B7C254E             | 67   | - | - |
-| 0x6DF6D0F5             | 68   | Checks if you have unlocked Wazzat. | `release_name_change` |
-| 0xDD27DC87             | 69   | Checks if you have unlocked the Secret Closet. | - |
-| 0x472BC296             | 70   | - | - |
+| 0x4C58B88D             | 66   | - | - |
+| 0x2B7C254E             | 67   | - | `release_myset` |
+| 0x6DF6D0F5             | 68   | Checks if you have unlocked Wazzat and changing nicknames. | `release_name_change` |
+| 0xDD27DC87             | 69   | Checks if you have unlocked changing outfits. | `release_fashion_change` |
+| 0x472BC296             | 70   | - | `release_craftsman` |
 | 0x78E27986             | 71   | Checks if you have unlocked Yo-kai Evolution and Fusion. | `release_evolution` |
 | 0xBE45F884             | 72   | Checks if you have unlocked Patrols. | - |
 | 0x0ED75D62 (0xED75D62) | 74   | Checks if you can go to YBA Hall to register for Red Cat Corps/White Dog Squad? | - |
-| 0x65562D74             | 75   | Checks if you have unlocked Sub Missions. | - |
+| 0x65562D74             | 75   | Checks if you have unlocked multiplayer. | `release_multi_play` |
 | 0x058CDE9D (0x58CDE9D) | 76   | - | - |
 | 0x49EF0603             | 77   | - | - |
 | 0x51F15479             | 78   | Checks if you can go to YBA Hall to register for Red Cat Corps/White Dog Squad? | - |
 | 0xFBC8FDF9             | 79   | - | - |
-| 0xCBB6FF0D             | 80   | Checks if you can swap into Usapyon B's outfit. | - |
-| 0x83AAFC54             | 81   | Checks if you can swap into Football Usapyon's outfit. | - |
-| 0xA887AF97             | 82   | Checks if you can swap into Marine Usapyon's outfit. | - |
-| 0xB19C9ED6             | 83   | Checks if you can swap into Military Usapyon's outfit. | - |
-| 0xFEDD0811             | 84   | Checks if you can swap into Racing Usapyon's outfit. | - |
-| 0x3E143B3A             | 85   | Checks if you can swap into Jibanyan B's outfit. | - |
-| 0x2CA194D4             | 86   | Checks if you can swap into Komasan B's outfit. | - |
+| 0xCBB6FF0D             | 80   | Checks if you can swap into Usapyon B's outfit. | `suit_y471000` |
+| 0x83AAFC54             | 81   | Checks if you can swap into Football Usapyon's outfit. | `suit_y597010` |
+| 0xA887AF97             | 82   | Checks if you can swap into Marine Usapyon's outfit. | `suit_y597020` |
+| 0xB19C9ED6             | 83   | Checks if you can swap into Military Usapyon's outfit. | `suit_y597030` |
+| 0xFEDD0811             | 84   | Checks if you can swap into Racing Usapyon's outfit. | `suit_y597040` |
+| 0x3E143B3A             | 85   | Checks if you can swap into Jibanyan B's outfit. | `suit_y455000` |
+| 0x2CA194D4             | 86   | Checks if you can swap into Komasan B's outfit. | `suit_y456000` |
 | 0x30485E4F             | 87   | Checks if you have befriended Blizzie in "A Legend Appears! The B-Team!" | - |
-| 0xA29E50DB             | 89   | - | `get_flg_y152900` |
-| 0x759FD7DA             | 90   | - | `get_flg_y159900` |
-| 0x6C84E69B             | 91   | - | `get_flg_y159910` |
-| 0xCA5C0AD5             | 92   | - | `get_flg_y457000` |
-| 0x923F1A83             | 93   | - | `get_flg_y458000` |
-| 0x62228CBC             | 94   | Checks if you can befriend Lord Enma in "Lord Enma and the Five Trials". | `qr_y473000` |
-| 0xB2EB1757             | 95   | Checks if you can befriend Momonyan in "Momotaro Hunter". | `qr_y451000` |
-| 0xA05EB8B9             | 96   | Checks if you can befriend Puppynyan in "Momotaro Hunter". | `qr_y452000` |
-| 0x18E2DFDC             | 97   | Checks if you can befriend Chimpanyan in "Momotaro Hunter". | `qr_y453000` |
-| 0x8535E765             | 98   | Checks if you can befriend Pheasanyan in "Momotaro Hunter". | `qr_y454000` |
-| 0xC6DBFE07             | 99   | Checks if you can take on "Pink Emperor!" | `qr_x551010` |
+| 0xA29E50DB             | 89   | Checks if you have challenged Jibanyan S today. | `get_flg_y152900` |
+| 0x759FD7DA             | 90   | Checks if you have challenged Komasan S today. | `get_flg_y159900` |
+| 0x6C84E69B             | 91   | Checks if you have challenged Komajiro S today. | `get_flg_y159910` |
+| 0xCA5C0AD5             | 92   | Checks if you have challenged Sir Nyansalot today. | `get_flg_y457000` |
+| 0x923F1A83             | 93   | Checks if you have challenged Maginyan today. | `get_flg_y458000` |
+| 0x62228CBC             | 94   | Checks if you have scanned Lord Enma's QR Code. | `qr_y473000` |
+| 0xB2EB1757             | 95   | Checks if you have scanned Momonyan's QR Code. | `qr_y451000` |
+| 0xA05EB8B9             | 96   | Checks if you have scanned Puppynyan's QR Code. | `qr_y452000` |
+| 0x18E2DFDC             | 97   | Checks if you have scanned Chimpanyan's QR Code. | `qr_y453000` |
+| 0x8535E765             | 98   | Checks if you have scanned Pheasanyan's QR Code. | `qr_y454000` |
+| 0xC6DBFE07             | 99   | Checks if you have scanned Pink Emperor's QR Code. | `qr_x551010` |
 | 0xC346486A             | 100  | - | - |
-| 0x4749D360             | 101  | Checks if you can befriend Odysseynyan in "Momotaro Hunter 2". | `qr_y475000` |
-| 0x55FC7C8E             | 102  | Checks if you can befriend Kintaronyan in "Momotaro Hunter 2". | `qr_y476000` |
+| 0x4749D360             | 101  | Checks if you have scanned Odysseynyan's QR Code. | `qr_y475000` |
+| 0x55FC7C8E             | 102  | Checks if you have scanned Kintaronyan's QR Code. | `qr_y476000` |
 | 0xB90818A3             | 103  | - | - |
 | 0x72A20DD2             | 104  | - | - |
-| 0x40558F58             | 105  | - | - |
+| 0x40558F58             | 105  | Checks if you can access the Secret Closet? | `open_secret_closet` |
 | 0x29CB76D7             | 106  | - | - |
 | 0xAAE71453             | 107  | Checks if you have beaten Super Red Paws/Swirlious Omai once. | - |
 | 0x90D6104C             | 108  | - | - |
 | 0x4631101A             | 109  | - | - |
 | 0x99FAD5EA             | 110  | Checks if you can do VIP Links. | - |
-| 0x59B9C20D             | 111  | - | - |
+| 0x59B9C20D             | 111  | - | `shop_kintama` |
 | 0xFCE7A16E             | 112  | - | - |
 | 0x7E069A7D             | 113  | Checks if you can do True Challenge Missions. | - |
 | 0xBF1EF113             | 114  | Checks if you can swap Move-Out Members. | - |
 | 0x6D68C288             | 115  | Checks if you can request songs from KJ? | - |
-| 0xE4EFBD99             | 116  | Checks if you can view requested songs from friends? | - |
+| 0xE4EFBD99             | 116  | Checks if you can view requested songs from friends? | `release_song_system` |
 | 0x46760D56             | 117  | Checks if you can use the Momotaro wallpaper. | `wallpaper09_release` |
 | 0x0517D033 (0x517D033) | 118  | Checks if you can use the G of Enma wallpaper. | `wallpaper10_release` |
 | 0x126CC470             | 119  | Checks if you can use the Sunshine wallpaper. | `wallpaper11_release` |
@@ -1451,7 +1451,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x2F508D80             | 4    | - | - |
 | 0xDE3AEC45             | 5    | Checks if you have manually altered the time on the console. | `bad_time_change` |
 | 0x5CAB924C             | 6    | Checks how many Wandering Yo-kai you have. | `passcomm_num` |
-| 0xAFD49481             | 7    | - | - |
+| 0xAFD49481             | 7    | - | `trade_count` |
 | 0xC7AC3064             | 8    | - | - |
 | 0xB004D541             | 9    | - | - |
 | 0x3E80ECFC             | 11   | - | `soul_create_count` |
@@ -1461,20 +1461,20 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xE169E31C             | 17   | - | - |
 | 0x84353CAD             | 18   | - | `busters_house_exterior` |
 | 0xD7948016             | 19   | - | `busters_house_interior` |
-| 0xB2EB776E             | 20   | - | - |
-| 0x9EAE46A3             | 21   | - | - |
+| 0xB2EB776E             | 20   | - | `rank_mission` |
+| 0x9EAE46A3             | 21   | - | `rank_gacha` |
 | 0xF2AC3275             | 22   | - | - |
 | 0x49A7D72F             | 23   | - | - |
 | 0xA2829D2B             | 24   | - | - |
 | 0x2E89CCA2             | 25   | - | - |
 | 0x29D73FD6             | 27   | - | - |
 | 0xB2F37C93             | 29   | Checks how many Insignias you can place on the statues. | - |
-| 0x742405E9             | 30   | - | - |
+| 0x742405E9             | 30   | - | `badge_count_100` |
 | 0xD57270E7             | 31   | - | - |
-| 0x22A41C38             | 32   | - | - |
+| 0x22A41C38             | 32   | - | `yokaicircle_release` |
 | 0x00AEB164 (0xAEB164)  | 34   | - | - |
 | 0x0831DB26 (0x831DB26) | 35   | - | - |
-| 0xE6BD7293             | 37   | Appears to be a general flag checked for cutscene befriends? | - |
+| 0xE6BD7293             | 37   | Appears to be a general flag checked for cutscene befriends? | `friend_in_event` |
 | 0xF5AB271D             | 38   | - | - |
 | 0x05E163F4 (0x5E163F4) | 40   | Checks how much stock is left for Houzzat's Int.: Shabby Base. | `shpR001_01` |
 | 0x9CE8324E             | 41   | Checks how much stock is left for Houzzat's Int.: Funky Fresh. | `shpR001_02` |
@@ -1554,17 +1554,17 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xF3086A1E             | 10   | - | - |
 | 0x60342C40             | 17   | - | `tmp_disable_save_pos` |
 | 0x06B29C0E (0x6B29C0E) | 18   | - | `tmp_member_in` |
-| 0xB19D7A28             | 19   | - | - |
+| 0xB19D7A28             | 19   | - | `tmp_mission_rank_up` |
 | 0x606B51C8             | 20   | - | `tmp_is_amm` |
 | 0xA494B844             | 21   | - | `tmp_is_cancel_nm` |
 | 0x6242919A             | 22   | - | `tmp_did_add_member` |
 | 0x209E3EB5             | 23   | - | `tmp_save_call` |
 | 0x141DC04D             | 24   | - | `tmp_return_title` |
 | 0xC79E50EF             | 25   | - | `menu_disable` |
-| 0x5C114B59             | 26   | - | - |
+| 0x5C114B59             | 26   | - | `menu_all_off` |
 | 0xD4BA0DFB             | 27   | - | - |
 | 0x871BB140             | 28   | - | - |
-| 0x0E46AE1F (0xE46AE1F) | 29   | - | - |
+| 0x0E46AE1F (0xE46AE1F) | 29   | - | `tmp_main_menu` |
 | 0x6955F504             | 30   | - | `coop_disable` |
 | 0x28A3401A             | 42   | - | - |
 | 0x57DE584B             | 43   | - | - |
@@ -1576,7 +1576,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x4BED7A1A             | 57   | - | - |
 | 0x2EB475EE             | 58   | - | - |
 | 0xE1559E0C             | 59   | - | - |
-| 0x662C9C64             | 60   | - | - |
+| 0x662C9C64             | 60   | - | `tmp_ppsmsg_no_appear` |
 | 0x6809ED1F             | 61   | - | `tmp_challenge_mission_exit` |
 | 0xD76C67A6             | 62   | - | - |
 | 0xEC6A64EB             | 64   | - | - |
@@ -1585,11 +1585,11 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xB5395A38             | 67   | - | - |
 | 0xDAD320CD             | 68   | - | `forbit_npc_rebuild` |
 | 0x3EA37A17             | 70   | - | - |
-| 0x3F23D14F             | 71   | - | - |
+| 0x3F23D14F             | 71   | - | `tmp_use_gokudama` |
 | 0x0FDFC8BD (0xFDFC8BD) | 72   | - | - |
 | 0xC9B326BF             | 73   | - | `tmp_gaya_stop` |
-| 0x49EBC157             | 76   | - | - |
-| 0x7765AB6A             | 77   | - | - |
+| 0x49EBC157             | 76   | - | `tmp_friend_in_battle` |
+| 0x7765AB6A             | 77   | - | `force_event_skip` |
 | 0xE17FE3B6             | 80   | - | `tmp_gacha_result_yokai` |
 | 0xD26BE87F             | 81   | - | `tmp_name_change_is_reset` |
 | 0x282A4E4B             | 82   | - | - |
@@ -1602,15 +1602,15 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x3EFD209C             | 94   | - | `update_cross_door_icon` |
 | 0x14BCA816             | 95   | - | - |
 | 0x69F2B210             | 100  | - | - |
-| 0xECF5A2BF             | 101  | - | - |
-| 0xEBACCC1D             | 102  | - | - |
+| 0xECF5A2BF             | 101  | - | `tmp_tutorial_member` |
+| 0xEBACCC1D             | 102  | - | `tmp_tutorial_lvup` |
 | 0x65691C07             | 103  | - | `tmp_tutorial_equip_item` |
-| 0xFB94A214             | 104  | - | - |
-| 0x74E22472             | 106  | - | - |
+| 0xFB94A214             | 104  | - | `tmp_mission_accept` |
+| 0x74E22472             | 106  | - | `tmp_return_movie_menu` |
 | 0x8D4ACE84             | 107  | - | - |
 | 0xEA771B02             | 108  | - | - |
-| 0x244C0BD7             | 109  | - | - |
-| 0x2228C941             | 110  | - | - |
+| 0x244C0BD7             | 109  | - | `tmp_aura_use` |
+| 0x2228C941             | 110  | - | `tmp_song_use` |
 | 0xABBCEB69             | 111  | - | `souvenir_01` |
 | 0x32B5BAD3             | 112  | - | `souvenir_02` |
 | 0x45B28A45             | 113  | - | `souvenir_03` |
