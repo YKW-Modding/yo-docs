@@ -19,10 +19,10 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xF9613797 | 3 | - | `game_clear3` |
 | 0xB9CDBFB0 | 6 | - | - |
 | 0x768A8E93 | 7 | - | `weatherScaduleContinue` |
-| 0x65D5B885 | 8 | - | `exist_mitibiki_tbox` |
+| 0x65D5B885 | 8 | Checks if Leadoni can lead you to a chest. | `exist_mitibiki_tbox` |
 | 0x8411BFA3 | 9 | - | - |
 | 0x053DA610 (0x53DA610) | 10 | - | - |
-| 0x8BA55778 | 11 | - | `oni_time_valid` |
+| 0x8BA55778 | 11 | Checks if you can enter Terror Time. | `oni_time_valid` |
 | 0x410231D1 | 12 | - | - |
 | 0x43677DBA | 13 | - | - |
 | 0x07596C9E (0x7596C9E) | 14 | - | - |
@@ -32,12 +32,12 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xB0EA5597 | 18 | - | - |
 | 0x79A2ABEB | 19 | - | `bustup_gekiga` |
 | 0x5EEA3531 | 20 | - | - |
-| 0xE32CCA14 | 21 | - | `creature_dictionary_comp_notice` |
-| 0x8A81D006 | 22 | - | `dictionary_comp_notice` |
-| 0x04FA47F4 (0x4FA47F4) | 23 | - | `event_comp_notice` |
-| 0x7FA66054 | 24 | - | `sound_comp_notice` |
-| 0x62D2B8A6 | 25 | - | `wanted_comp_notice` |
-| 0x1600AB7C | 26 | - | `yspot_comp_notice` |
+| 0xE32CCA14 | 21 | Checks if the Critter Collection has been completed. | `creature_dictionary_comp_notice` |
+| 0x8A81D006 | 22 | Checks if the Yo-kai Medallium has been completed. | `dictionary_comp_notice` |
+| 0x04FA47F4 (0x4FA47F4) | 23 | Checks if you have completed the Movies App. | `event_comp_notice` |
+| 0x7FA66054 | 24 | Checks if you have completed the Music App. | `sound_comp_notice` |
+| 0x62D2B8A6 | 25 | Checks if you have completed the Yo-criminals app. | `wanted_comp_notice` |
+| 0x1600AB7C | 26 | Checks if all the Yo-kai Spots have been found. | `yspot_comp_notice` |
 | 0x40BA71A2 | 27 | - | - |
 | 0x33F7918D | 28 | - | - |
 | 0xAB5B9E4E | 29 | - | - |
@@ -48,16 +48,16 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x4A120170 | 34 | - | - |
 | 0x0C65BA25 (0xC65BA25) | 35 | - | - |
 | 0x90D6104C | 36 | - | - |
-| 0xEB671121 | 41 | - | `never_die` |
-| 0xF47C9134 | 42 | - | `wanderer_soul_valid` |
-| 0x640273DE | 43 | - | `appear_wanderer_soul` |
-| 0x3E1E067A | 44 | - | `battle_aim` |
-| 0xB4D0F387 | 45 | - | `battle_friend_bonus` |
-| 0x487CE688 | 46 | - | `battle_item` |
-| 0x232C6951 | 47 | - | `enemy_dependence_valid` |
-| 0xABCB4EE6 | 48 | - | `compulsory_add_member` |
-| 0x0CC4EC4E (0xCC4EC4E) | 49 | - | `not_add_member` |
-| 0x1DD878BF | 50 | - | `friend_yokai_x4` |
+| 0xEB671121 | 41 | Checks if your Yo-kai dying is disabled. | `never_die` |
+| 0xF47C9134 | 42 | Checks if Wisps can appear. | `wanderer_soul_valid` |
+| 0x640273DE | 43 | Checks if Wisps will always appear. | `appear_wanderer_soul` |
+| 0x3E1E067A | 44 | Checks if Pinning in battle has been unlocked. | `battle_aim` |
+| 0xB4D0F387 | 45 | Checks if Tribe Unity has been unlocked. | `battle_friend_bonus` |
+| 0x487CE688 | 46 | Checks if using items in battle has been unlocked. | `battle_item` |
+| 0x232C6951 | 47 | Checks if enemies can use Inspirits. | `enemy_dependence_valid` |
+| 0xABCB4EE6 | 48 | Checks if befriending Yo-kai after battle is guaranteed. | `compulsory_add_member` |
+| 0x0CC4EC4E (0xCC4EC4E) | 49 | Checks if befriending Yo-kai after battle is disabled. | `not_add_member` |
+| 0x1DD878BF | 50 | Checks if enemy Yo-kai have a x4 boost to become your friend. | `friend_yokai_x4` |
 | 0x098025C8 (0x98025C8) | 51 | - | - |
 | 0xB21DEC15 | 52 | - | - |
 | 0x4706B5C5 | 53 | - | - |
@@ -66,9 +66,9 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xA3219494 | 56 | - | - |
 | 0xFAE09004 | 61 | - | - |
 | 0x0961A019 (0x961A019) | 62 | - | - |
-| 0x9FC6CB55 | 65 | - | `disable_time_sleep` |
+| 0x9FC6CB55 | 65 | Checks if sleeping is disabled. | `disable_time_sleep` |
 | 0x1351BAE6 | 66 | - | - |
-| 0xB443AA77 | 67 | - | `enable_orge_time` |
+| 0xB443AA77 | 67 | Checks if Terror Time has been unlocked. | `enable_orge_time` |
 | 0x7DD2686D | 68 | - | - |
 | 0x1288236D | 69 | - | - |
 | 0x61195A40 | 70 | - | - |
@@ -76,20 +76,20 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xA1BCED20 | 72 | - | - |
 | 0x285BFBDB | 73 | - | - |
 | 0xC2BD02E7 | 74 | - | - |
-| 0x8E0E672C | 75 | - | `bicycle_release` |
+| 0x8E0E672C | 75 | Checks if the bike has been unlocked. | `bicycle_release` |
 | 0x32CC8652 | 76 | - | - |
-| 0x9B933272 | 77 | - | `bicycle_valid` |
+| 0x9B933272 | 77 | Checks if you can use your bike. | `bicycle_valid` |
 | 0x6FDD0222 | 78 | - | - |
 | 0x6F422013 | 79 | - | - |
 | 0x14A2E263 | 80 | - | - |
-| 0x23129852 | 81 | - | `kon_release` |
-| 0xFE232B46 | 82 | - | `lens_release` |
-| 0x91B9489C | 83 | - | `lens_valid` |
-| 0x67B99C8E | 85 | - | `watch_release` |
+| 0x23129852 | 81 | Checks if Soulcery has been unlocked. | `kon_release` |
+| 0xFE232B46 | 82 | Checks if the Yo-kai Lens has been unlocked. | `lens_release` |
+| 0x91B9489C | 83 | Checks if you can use the Yo-kai Lens. | `lens_valid` |
+| 0x67B99C8E | 85 | Checks if the watch modes have been unlocked. | `watch_release` |
 | 0x84929A1A | 86 | - | - |
-| 0x7E34D611 | 87 | - | `watch_valid` |
-| 0xEB822ABC | 88 | - | `watch_is_lock` |
-| 0x6E9A22CF | 89 | - | `watch_is_radar` |
+| 0x7E34D611 | 87 | Checks if you can use the watch. | `watch_valid` |
+| 0xEB822ABC | 88 | Checks if you can switch watch modes. 1 = Can't switch, 2 = Can switch | `watch_is_lock` |
+| 0x6E9A22CF | 89 | Checks which watch mode is currently active in the overworld. 0 = Clock, 1 = Radar. | `watch_is_radar` |
 | 0x412973F6 | 90 | - | - |
 | 0x20E01A08 | 91 | - | `watch_dream_release` |
 | 0xED90C49B | 92 | - | `watch_dream_release_f` |
@@ -102,20 +102,20 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x23710843 | 99 | - | - |
 | 0xEF64A539 | 100 | - | `fishing_release` |
 | 0x7013A2B0 | 101 | - | - |
-| 0x7D24EA33 | 102 | - | `fishing_valid` |
-| 0xE39F2A32 | 103 | - | `magnifying_glass_valid` |
+| 0x7D24EA33 | 102 | Checks if you can do fishing. | `fishing_valid` |
+| 0xE39F2A32 | 103 | Checks if you can look around at search spots. | `magnifying_glass_valid` |
 | 0x8F954D85 | 104 | - | - |
-| 0x0CF17A93 (0xCF17A93) | 105 | - | `map_valid` |
-| 0x9B0A23F4 | 106 | - | `watch_map_yokai_off` |
+| 0x0CF17A93 (0xCF17A93) | 105 | Checks if you can use the map. | `map_valid` |
+| 0x9B0A23F4 | 106 | Checks if Yo-kai icons are disabled on the map. | `watch_map_yokai_off` |
 | 0x5B9AFA16 | 107 | - | - |
 | 0x2866BE19 | 108 | - | - |
-| 0x45031239 | 109 | - | `elevator_control` |
+| 0x45031239 | 109 | Checks if you can use the elevator to the Yo-kai World. | `elevator_control` |
 | 0xAE6E90AE | 111 | - | - |
 | 0xB29365A2 | 112 | - | - |
-| 0xA5011B7E | 113 | - | `enable_cross_walk` |
+| 0xA5011B7E | 113 | Checks if crosswalk events are enabled. | `enable_cross_walk` |
 | 0xCD64AD12 | 114 | - | `t106i23_open` |
 | 0xB14CC857 | 115 | - | `youki_release` |
-| 0xD03ED610 | 116 | - | `gate_release` |
+| 0xD03ED610 | 116 | Checks if Gates of Whimsy have been unlocked. | `gate_release` |
 | 0xB8573214 | 117 | - | - |
 | 0x032EA1A4 (0x32EA1A4) | 118 | - | - |
 | 0xACAA3D15 | 119 | - | - |
@@ -148,19 +148,19 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x4DBB6FD4 | 153 | - | - |
 | 0x4890D357 | 154 | - | - |
 | 0x320B9764 | 155 | - | - |
-| 0x22BEF6EF | 156 | - | `apps_y_spot_release` |
+| 0x22BEF6EF | 156 | Checks if the Yo-kai Spots app is unlocked. | `apps_y_spot_release` |
 | 0x55130DBD | 157 | - | - |
-| 0xE434FFFF | 158 | - | `apps_friend_book_release` |
-| 0x5EDE5FB0 | 159 | - | `vs_release` |
-| 0x794B1F0D | 160 | - | `apps_vs_release` |
-| 0xD05D1E41 | 161 | - | `apps_trade_release` |
-| 0xDA23D924 | 162 | - | `apps_watch_release` |
+| 0xE434FFFF | 158 | Checks if the Contacts/Friends app is unlocked. | `apps_friend_book_release` |
+| 0x5EDE5FB0 | 159 | Checks if you have fought players locally or online. | `vs_release` |
+| 0x794B1F0D | 160 | Checks if the Battle app is unlocked. | `apps_vs_release` |
+| 0xD05D1E41 | 161 | Checks if the Medal Swap app is unlocked. | `apps_trade_release` |
+| 0xDA23D924 | 162 | Checks if the Summon app is unlocked. | `apps_watch_release` |
 | 0xD6CCC6FC | 163 | - | - |
-| 0x21EFC7C8 | 164 | - | `apps_sound_release` |
-| 0xA68AEF18 | 165 | - | `apps_event_release` |
+| 0x21EFC7C8 | 164 | Checks if the Music app is unlocked. | `apps_sound_release` |
+| 0xA68AEF18 | 165 | Checks if the Movies app is unlocked. | `apps_event_release` |
 | 0xE2B828E5 | 166 | - | - |
 | 0xCE97DAE2 | 167 | - | - |
-| 0x6826BCB0 | 168 | - | `apps_weather_release` |
+| 0x6826BCB0 | 168 | Checks if the Weather app is unlocked. | `apps_weather_release` |
 | 0x6354A8EF | 169 | - | - |
 | 0xEE64D86F | 170 | - | `apps_oshirase_release` |
 | 0xB24654E3 | 171 | - | - |
@@ -173,9 +173,9 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x5AB1D63E | 178 | - | - |
 | 0xF65EA124 | 179 | - | - |
 | 0x3D3F3721 | 180 | - | - |
-| 0x1DAB1698 | 183 | - | `menu_valid` |
+| 0x1DAB1698 | 183 | Checks if you can open the Yo-kai Pad menu. | `menu_valid` |
 | 0xB42589B1 | 185 | - | - |
-| 0x0030A6B0 (0x30A6B0) | 186 | - | `gacha_release` |
+| 0x0030A6B0 (0x30A6B0) | 186 | Checks if the Crank-a-kai has been unlocked. | `gacha_release` |
 | 0x035B3F5C (0x35B3F5C) | 187 | - | - |
 | 0xA0415874 | 188 | - | - |
 | 0x99CC64B1 | 189 | - | - |
@@ -327,30 +327,30 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x0E615C29 (0xE615C29) | 358 | - | - |
 | 0x09A940C3 (0x9A940C3) | 359 | - | - |
 | 0x34C96973 | 360 | - | - |
-| 0x1E40B827 | 361 | - | `cross_walk_first_fail` |
+| 0x1E40B827 | 361 | Checks if you ignored the crosswalk once. | `cross_walk_first_fail` |
 | 0xE9B7D16F | 362 | - | - |
-| 0xA4F31422 | 363 | - | `cross_walk_first_success` |
+| 0xA4F31422 | 363 | Checks if you obeyed the crosswalk once. | `cross_walk_first_success` |
 | 0xEA5722B0 | 364 | - | - |
 | 0xE249771C | 365 | - | - |
 | 0x83769BDD | 366 | - | - |
 | 0x11113C32 | 367 | - | - |
-| 0xC355F6D4 | 372 | - | `ev60_0100` |
-| 0xC113488D | 373 | - | `ev60_0200` |
-| 0xC0D122BA | 374 | - | `ev60_0300` |
-| 0xC59E343F | 375 | - | `ev60_0400` |
-| 0xC45C5E08 | 376 | - | `ev60_0500` |
-| 0xC61AE051 | 377 | - | `ev60_0600` |
-| 0xC7D88A66 | 378 | - | `ev60_0700` |
-| 0xCC84CD5B | 379 | - | `ev60_0800` |
-| 0xCD46A76C | 380 | - | `ev60_0900` |
-| 0x7A2BFB86 | 381 | - | `ev60_1000` |
-| 0x7BE991B1 | 382 | - | `ev60_1100` |
-| 0x79AF2FE8 | 383 | - | `ev60_1200` |
-| 0x786D45DF | 384 | - | `ev60_1300` |
-| 0x7D22535A | 385 | - | `ev60_1400` |
-| 0x7F64ED03 | 386 | - | `ev60_1700` |
-| 0x7438AA3E | 387 | - | `ev60_1800` |
-| 0x75FAC009 | 388 | - | `ev60_1900` |
+| 0xC355F6D4 | 372 | Checks if the story scene ev60_0100 has been seen. | `ev60_0100` |
+| 0xC113488D | 373 | Checks if the story scene ev60_0200 has been seen. | `ev60_0200` |
+| 0xC0D122BA | 374 | Checks if the story scene ev60_0300 has been seen. | `ev60_0300` |
+| 0xC59E343F | 375 | Checks if the story scene ev60_0400 has been seen. | `ev60_0400` |
+| 0xC45C5E08 | 376 | Checks if the story scene ev60_0500 has been seen. | `ev60_0500` |
+| 0xC61AE051 | 377 | Checks if the story scene ev60_0600 has been seen. | `ev60_0600` |
+| 0xC7D88A66 | 378 | Checks if the story scene ev60_0700 has been seen. | `ev60_0700` |
+| 0xCC84CD5B | 379 | Checks if the story scene ev60_0800 has been seen. | `ev60_0800` |
+| 0xCD46A76C | 380 | Checks if the story scene ev60_0900 has been seen. | `ev60_0900` |
+| 0x7A2BFB86 | 381 | Checks if the story scene ev60_1000 has been seen. | `ev60_1000` |
+| 0x7BE991B1 | 382 | Checks if the story scene ev60_1100 has been seen. | `ev60_1100` |
+| 0x79AF2FE8 | 383 | Checks if the story scene ev60_1200 has been seen. | `ev60_1200` |
+| 0x786D45DF | 384 | Checks if the story scene ev60_1300 has been seen. | `ev60_1300` |
+| 0x7D22535A | 385 | Checks if the story scene ev60_1400 has been seen. | `ev60_1400` |
+| 0x7F64ED03 | 386 | Checks if the story scene ev60_1700 has been seen. | `ev60_1700` |
+| 0x7438AA3E | 387 | Checks if the story scene ev60_1800 has been seen. | `ev60_1800` |
+| 0x75FAC009 | 388 | Checks if the story scene ev60_1900 has been seen. | `ev60_1900` |
 | 0x9CF8EB98 | 391 | - | - |
 | 0x05F1BA22 (0x5F1BA22) | 392 | - | - |
 | 0x72F68AB4 | 393 | - | - |
@@ -944,204 +944,204 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x8215A90E | 998 | - | - |
 | 0xF5129998 | 999 | - | - |
 | 0x65AD8409 | 1000 | - | - |
-| 0xAF9F3D02 | 1001 | - | `hlp_0010` |
-| 0xDFF5C98D | 1002 | - | `hlp_0015` |
-| 0x84B26EC1 | 1003 | - | `hlp_0020` |
-| 0x9DA95F80 | 1004 | - | `hlp_0030` |
-| 0xD2E8C947 | 1005 | - | `hlp_0040` |
-| 0xA2823DC8 | 1006 | - | `hlp_0045` |
-| 0xCBF3F806 | 1007 | - | `hlp_0050` |
-| 0xE0DEABC5 | 1008 | - | `hlp_0060` |
-| 0xF9C59A84 | 1009 | - | `hlp_0070` |
-| 0x7E5D864B | 1010 | - | `hlp_0080` |
-| 0x6746B70A | 1011 | - | `hlp_0090` |
-| 0xB7466674 | 1012 | - | `hlp_0100` |
-| 0xAE5D5735 | 1013 | - | `hlp_0110` |
-| 0x857004F6 | 1014 | - | `hlp_0120` |
-| 0x9C6B35B7 | 1015 | - | `hlp_0130` |
-| 0xD32AA370 | 1016 | - | `hlp_0140` |
-| 0xCA319231 | 1017 | - | `hlp_0150` |
-| 0xE11CC1F2 | 1018 | - | `hlp_0160` |
-| 0xF807F0B3 | 1019 | - | `hlp_0170` |
-| 0x7F9FEC7C | 1020 | - | `hlp_0180` |
-| 0x6684DD3D | 1021 | - | `hlp_0190` |
-| 0xB500D82D | 1022 | - | `hlp_0200` |
-| 0xAC1BE96C | 1023 | - | `hlp_0210` |
-| 0x8736BAAF | 1024 | - | `hlp_0220` |
-| 0x9E2D8BEE | 1025 | - | `hlp_0230` |
-| 0xEE477F61 | 1026 | - | `hlp_0235` |
-| 0xD16C1D29 | 1027 | - | `hlp_0240` |
-| 0xC8772C68 | 1028 | - | `hlp_0250` |
-| 0xE35A7FAB | 1029 | - | `hlp_0260` |
-| 0x93308B24 | 1030 | - | `hlp_0265` |
-| 0xFA414EEA | 1031 | - | `hlp_0270` |
-| 0x7DD95225 | 1032 | - | `hlp_0280` |
-| 0x64C26364 | 1033 | - | `hlp_0290` |
-| 0x14A897EB | 1034 | - | `hlp_0295` |
-| 0xB4C2B21A | 1035 | - | `hlp_0300` |
-| 0xADD9835B | 1036 | - | `hlp_0310` |
-| 0x86F4D098 | 1037 | - | `hlp_0320` |
-| 0x9FEFE1D9 | 1038 | - | `hlp_0330` |
-| 0xD0AE771E | 1039 | - | `hlp_0340` |
-| 0xC9B5465F | 1040 | - | `hlp_0350` |
-| 0xE298159C | 1041 | - | `hlp_0360` |
-| 0xFB8324DD | 1042 | - | `hlp_0370` |
-| 0x7C1B3812 | 1043 | - | `hlp_0380` |
-| 0x0E386B26 (0xE386B26) | 1044 | - | `hlp_1000` |
-| 0x17235A67 | 1045 | - | `hlp_1010` |
-| 0x3C0E09A4 | 1046 | - | `hlp_1020` |
-| 0x251538E5 | 1047 | - | `hlp_1030` |
-| 0x6A54AE22 | 1048 | - | `hlp_1040` |
-| 0x734F9F63 | 1049 | - | `hlp_1050` |
-| 0x5862CCA0 | 1050 | - | `hlp_1060` |
-| 0x4179FDE1 | 1051 | - | `hlp_1070` |
-| 0xC6E1E12E | 1052 | - | `hlp_1080` |
-| 0xB68B15A1 | 1053 | - | `hlp_1085` |
-| 0xDFFAD06F | 1054 | - | `hlp_1090` |
-| 0x0FFA0111 (0xFFA0111) | 1055 | - | `hlp_1100` |
-| 0x16E13050 | 1056 | - | `hlp_1110` |
-| 0x3DCC6393 | 1057 | - | `hlp_1120` |
-| 0x24D752D2 | 1058 | - | `hlp_1130` |
-| 0x6B96C415 | 1059 | - | `hlp_1140` |
-| 0x728DF554 | 1060 | - | `hlp_1150` |
-| 0x59A0A697 | 1061 | - | `hlp_1160` |
-| 0x0596F589 (0x596F589) | 1062 | - | `hlp_2010` |
-| 0x2EBBA64A | 1063 | - | `hlp_2020` |
-| 0x37A0970B | 1064 | - | `hlp_2030` |
-| 0x78E101CC | 1065 | - | `hlp_2040` |
-| 0x61FA308D | 1066 | - | `hlp_2050` |
-| 0x4AD7634E | 1067 | - | `hlp_2060` |
-| 0x53CC520F | 1068 | - | `hlp_2070` |
-| 0xD4544EC0 | 1069 | - | `hlp_2080` |
-| 0xCD4F7F81 | 1070 | - | `hlp_2090` |
-| 0x1D4FAEFF | 1071 | - | `hlp_2100` |
-| 0x04549FBE (0x4549FBE) | 1072 | - | `hlp_2110` |
-| 0xBD2A92EC | 1073 | - | `hlp_3010` |
-| 0x9607C12F | 1074 | - | `hlp_3020` |
-| 0x8F1CF06E | 1075 | - | `hlp_3030` |
-| 0xC05D66A9 | 1076 | - | `hlp_3040` |
-| 0xD94657E8 | 1077 | - | `hlp_3050` |
-| 0xF26B042B | 1078 | - | `hlp_3060` |
-| 0xEB70356A | 1079 | - | `hlp_3070` |
-| 0x6CE829A5 | 1080 | - | `hlp_3080` |
-| 0x75F318E4 | 1081 | - | `hlp_3090` |
-| 0xA5F3C99A | 1082 | - | `hlp_3100` |
-| 0xBCE8F8DB | 1083 | - | `hlp_3110` |
-| 0x97C5AB18 | 1084 | - | `hlp_3120` |
-| 0x8EDE9A59 | 1085 | - | `hlp_3130` |
-| 0xC19F0C9E | 1086 | - | `hlp_3140` |
-| 0xD8843DDF | 1087 | - | `hlp_3150` |
-| 0xF3A96E1C | 1088 | - | `hlp_3160` |
-| 0xEAB25F5D | 1089 | - | `hlp_3170` |
-| 0x6D2A4392 | 1090 | - | `hlp_3180` |
-| 0x743172D3 | 1091 | - | `hlp_3190` |
-| 0xA7B577C3 | 1092 | - | `hlp_3200` |
-| 0x20FDAA55 | 1093 | - | `hlp_4010` |
-| 0x0BD0F996 (0xBD0F996) | 1094 | - | `hlp_4020` |
-| 0x12CBC8D7 | 1095 | - | `hlp_4030` |
-| 0x5D8A5E10 | 1096 | - | `hlp_4040` |
-| 0x44916F51 | 1097 | - | `hlp_4050` |
-| 0x6FBC3C92 | 1098 | - | `hlp_4060` |
-| 0x2F79CC7D | 1099 | - | `hlp_2120` |
-| 0xE8F6B12E | 1101 | - | `new_hlp_0010` |
-| 0x989C45A1 | 1102 | - | `new_hlp_0015` |
-| 0xC3DBE2ED | 1103 | - | `new_hlp_0020` |
-| 0xDAC0D3AC | 1104 | - | `new_hlp_0030` |
-| 0x9581456B | 1105 | - | `new_hlp_0040` |
-| 0xE5EBB1E4 | 1106 | - | `new_hlp_0045` |
-| 0x8C9A742A | 1107 | - | `new_hlp_0050` |
-| 0xA7B727E9 | 1108 | - | `new_hlp_0060` |
-| 0xBEAC16A8 | 1109 | - | `new_hlp_0070` |
-| 0x39340A67 | 1110 | - | `new_hlp_0080` |
-| 0x202F3B26 | 1111 | - | `new_hlp_0090` |
-| 0xF02FEA58 | 1112 | - | `new_hlp_0100` |
-| 0xE934DB19 | 1113 | - | `new_hlp_0110` |
-| 0xC21988DA | 1114 | - | `new_hlp_0120` |
-| 0xDB02B99B | 1115 | - | `new_hlp_0130` |
-| 0x94432F5C | 1116 | - | `new_hlp_0140` |
-| 0x8D581E1D | 1117 | - | `new_hlp_0150` |
-| 0xA6754DDE | 1118 | - | `new_hlp_0160` |
-| 0xBF6E7C9F | 1119 | - | `new_hlp_0170` |
-| 0x38F66050 | 1120 | - | `new_hlp_0180` |
-| 0x21ED5111 | 1121 | - | `new_hlp_0190` |
-| 0xF2695401 | 1122 | - | `new_hlp_0200` |
-| 0xEB726540 | 1123 | - | `new_hlp_0210` |
-| 0xC05F3683 | 1124 | - | `new_hlp_0220` |
-| 0xD94407C2 | 1125 | - | `new_hlp_0230` |
-| 0xA92EF34D | 1126 | - | `new_hlp_0235` |
-| 0x96059105 | 1127 | - | `new_hlp_0240` |
-| 0x8F1EA044 | 1128 | - | `new_hlp_0250` |
-| 0xA433F387 | 1129 | - | `new_hlp_0260` |
-| 0xD4590708 | 1130 | - | `new_hlp_0265` |
-| 0xBD28C2C6 | 1131 | - | `new_hlp_0270` |
-| 0x3AB0DE09 | 1132 | - | `new_hlp_0280` |
-| 0x23ABEF48 | 1133 | - | `new_hlp_0290` |
-| 0x53C11BC7 | 1134 | - | `new_hlp_0295` |
-| 0xF3AB3E36 | 1135 | - | `new_hlp_0300` |
-| 0xEAB00F77 | 1136 | - | `new_hlp_0310` |
-| 0xC19D5CB4 | 1137 | - | `new_hlp_0320` |
-| 0xD8866DF5 | 1138 | - | `new_hlp_0330` |
-| 0x97C7FB32 | 1139 | - | `new_hlp_0340` |
-| 0x8EDCCA73 | 1140 | - | `new_hlp_0350` |
-| 0xA5F199B0 | 1141 | - | `new_hlp_0360` |
-| 0xBCEAA8F1 | 1142 | - | `new_hlp_0370` |
-| 0x3B72B43E | 1143 | - | `new_hlp_0380` |
-| 0x4951E70A | 1144 | - | `new_hlp_1000` |
-| 0x504AD64B | 1145 | - | `new_hlp_1010` |
-| 0x7B678588 | 1146 | - | `new_hlp_1020` |
-| 0x627CB4C9 | 1147 | - | `new_hlp_1030` |
-| 0x2D3D220E | 1148 | - | `new_hlp_1040` |
-| 0x3426134F | 1149 | - | `new_hlp_1050` |
-| 0x1F0B408C | 1150 | - | `new_hlp_1060` |
-| 0x061071CD (0x61071CD) | 1151 | - | `new_hlp_1070` |
-| 0x81886D02 | 1152 | - | `new_hlp_1080` |
-| 0xF1E2998D | 1153 | - | `new_hlp_1085` |
-| 0x98935C43 | 1154 | - | `new_hlp_1090` |
-| 0x48938D3D | 1155 | - | `new_hlp_1100` |
-| 0x5188BC7C | 1156 | - | `new_hlp_1110` |
-| 0x7AA5EFBF | 1157 | - | `new_hlp_1120` |
-| 0x63BEDEFE | 1158 | - | `new_hlp_1130` |
-| 0x2CFF4839 | 1159 | - | `new_hlp_1140` |
-| 0x35E47978 | 1160 | - | `new_hlp_1150` |
-| 0x1EC92ABB | 1161 | - | `new_hlp_1160` |
-| 0x42FF79A5 | 1162 | - | `new_hlp_2010` |
-| 0x69D22A66 | 1163 | - | `new_hlp_2020` |
-| 0x70C91B27 | 1164 | - | `new_hlp_2030` |
-| 0x3F888DE0 | 1165 | - | `new_hlp_2040` |
-| 0x2693BCA1 | 1166 | - | `new_hlp_2050` |
-| 0x0DBEEF62 (0xDBEEF62) | 1167 | - | `new_hlp_2060` |
-| 0x14A5DE23 | 1168 | - | `new_hlp_2070` |
-| 0x933DC2EC | 1169 | - | `new_hlp_2080` |
-| 0x8A26F3AD | 1170 | - | `new_hlp_2090` |
-| 0x5A2622D3 | 1171 | - | `new_hlp_2100` |
-| 0x433D1392 | 1172 | - | `new_hlp_2110` |
-| 0xFA431EC0 | 1173 | - | `new_hlp_3010` |
-| 0xD16E4D03 | 1174 | - | `new_hlp_3020` |
-| 0xC8757C42 | 1175 | - | `new_hlp_3030` |
-| 0x8734EA85 | 1176 | - | `new_hlp_3040` |
-| 0x9E2FDBC4 | 1177 | - | `new_hlp_3050` |
-| 0xB5028807 | 1178 | - | `new_hlp_3060` |
-| 0xAC19B946 | 1179 | - | `new_hlp_3070` |
-| 0x2B81A589 | 1180 | - | `new_hlp_3080` |
-| 0x329A94C8 | 1181 | - | `new_hlp_3090` |
-| 0xE29A45B6 | 1182 | - | `new_hlp_3100` |
-| 0xFB8174F7 | 1183 | - | `new_hlp_3110` |
-| 0xD0AC2734 | 1184 | - | `new_hlp_3120` |
-| 0xC9B71675 | 1185 | - | `new_hlp_3130` |
-| 0x86F680B2 | 1186 | - | `new_hlp_3140` |
-| 0x9FEDB1F3 | 1187 | - | `new_hlp_3150` |
-| 0xB4C0E230 | 1188 | - | `new_hlp_3160` |
-| 0xADDBD371 | 1189 | - | `new_hlp_3170` |
-| 0x2A43CFBE | 1190 | - | `new_hlp_3180` |
-| 0x3358FEFF | 1191 | - | `new_hlp_3190` |
-| 0xE0DCFBEF | 1192 | - | `new_hlp_3200` |
-| 0x67942679 | 1193 | - | `new_hlp_4010` |
-| 0x4CB975BA | 1194 | - | `new_hlp_4020` |
-| 0x55A244FB | 1195 | - | `new_hlp_4030` |
-| 0x1AE3D23C | 1196 | - | `new_hlp_4040` |
-| 0x03F8E37D (0x3F8E37D) | 1197 | - | `new_hlp_4050` |
-| 0x28D5B0BE | 1198 | - | `new_hlp_4060` |
-| 0x68104051 | 1199 | - | `new_hlp_2120` |
+| 0xAF9F3D02 | 1001 | Checks if the tutorial "Basic Controls" has been unlocked. | `hlp_0010` |
+| 0xDFF5C98D | 1002 | Checks if the tutorial "BBQ Currency" has been unlocked. | `hlp_0015` |
+| 0x84B26EC1 | 1003 | Checks if the tutorial "Equip Your Yo-kai" has been unlocked. | `hlp_0020` |
+| 0x9DA95F80 | 1004 | Checks if the tutorial "About Soul Gems" has been unlocked. | `hlp_0030` |
+| 0xD2E8C947 | 1005 | Checks if the tutorial "Let's have a look!" has been unlocked. | `hlp_0040` |
+| 0xA2823DC8 | 1006 | Checks if the tutorial "Catching Bugs!" has been unlocked. | `hlp_0045` |
+| 0xCBF3F806 | 1007 | Checks if the tutorial "Let's go fishing!" has been unlocked. | `hlp_0050` |
+| 0xE0DEABC5 | 1008 | Checks if the tutorial "Reaching New Areas" has been unlocked. | `hlp_0060` |
+| 0xF9C59A84 | 1009 | Checks if the tutorial "Watch Locks" has been unlocked. | `hlp_0070` |
+| 0x7E5D864B | 1010 | Checks if the tutorial "Yo-kai Radar" has been unlocked. | `hlp_0080` |
+| 0x6746B70A | 1011 | Checks if the tutorial "Searching with the Yo-kai Watch" has been unlocked. | `hlp_0090` |
+| 0xB7466674 | 1012 | Checks if the tutorial "Take Aim!" has been unlocked. | `hlp_0100` |
+| 0xAE5D5735 | 1013 | Checks if the tutorial "Making Yo-kai Friends" has been unlocked. | `hlp_0110` |
+| 0x857004F6 | 1014 | Checks if the tutorial "Yo-kai Tribes" has been unlocked. | `hlp_0120` |
+| 0x9C6B35B7 | 1015 | Checks if the tutorial "Eight Yo-kai Tribes" has been unlocked. | `hlp_0130` |
+| 0xD32AA370 | 1016 | Checks if the tutorial "Evolving Yo-kai" has been unlocked. | `hlp_0140` |
+| 0xCA319231 | 1017 | Checks if the tutorial "Yo-kai Attitudes" has been unlocked. | `hlp_0150` |
+| 0xE11CC1F2 | 1018 | Checks if the tutorial "Dream Medals" has been unlocked. | `hlp_0160` |
+| 0xF807F0B3 | 1019 | Checks if the tutorial "Try a Dream Spin!" has been unlocked. | `hlp_0170` |
+| 0x7F9FEC7C | 1020 | Checks if the tutorial "Using Aura" has been unlocked. | `hlp_0180` |
+| 0x6684DD3D | 1021 | Checks if the tutorial "Yo-kai Watch Dream" has been unlocked. | `hlp_0190` |
+| 0xB500D82D | 1022 | Checks if the tutorial "Break Rocks with the Yo-kai Drill!" has been unlocked. | `hlp_0200` |
+| 0xAC1BE96C | 1023 | Checks if the tutorial "Yo-kai Vacuum Cleaner" has been unlocked. | `hlp_0210` |
+| 0x8736BAAF | 1024 | Checks if the tutorial "Teleport with Mirapo!" has been unlocked. | `hlp_0220` |
+| 0x9E2D8BEE | 1025 | Checks if the tutorial "Eyepo" has been unlocked. | `hlp_0230` |
+| 0xEE477F61 | 1026 | Checks if the tutorial "Watch out for the time difference!" has been unlocked. | `hlp_0235` |
+| 0xD16C1D29 | 1027 | Checks if the tutorial "Flying on the Spewcopter" has been unlocked. | `hlp_0240` |
+| 0xC8772C68 | 1028 | Checks if the tutorial "Race Through the Canyons!" has been unlocked. | `hlp_0250` |
+| 0xE35A7FAB | 1029 | Checks if the tutorial "Terror Time" has been unlocked. | `hlp_0260` |
+| 0x93308B24 | 1030 | Checks if the tutorial "Find the Key to Escape Terror Time!" has been unlocked. | `hlp_0265` |
+| 0xFA414EEA | 1031 | Checks if the tutorial "Through the Gates of Whimsy" has been unlocked. | `hlp_0270` |
+| 0x7DD95225 | 1032 | Checks if the tutorial "Fun with Bike Races!" has been unlocked. | `hlp_0280` |
+| 0x64C26364 | 1033 | Checks if the tutorial "Prepare Your Raft!" has been unlocked. | `hlp_0290` |
+| 0x14A897EB | 1034 | Checks if the tutorial "Raft Adventures!" has been unlocked. | `hlp_0295` |
+| 0xB4C2B21A | 1035 | Checks if the tutorial "Mysterious Yo-kai Hot Spots!" has been unlocked. | `hlp_0300` |
+| 0xADD9835B | 1036 | Checks if the tutorial "Playing with Friends" has been unlocked. | `hlp_0310` |
+| 0x86F4D098 | 1037 | Checks if the tutorial "Build Your Official Team!" has been unlocked. | `hlp_0320` |
+| 0x9FEFE1D9 | 1038 | Checks if the tutorial "Fun with Music Games!" has been unlocked. | `hlp_0330` |
+| 0xD0AE771E | 1039 | Checks if the tutorial "Finish Your Yummy Meals!" has been unlocked. | `hlp_0340` |
+| 0xC9B5465F | 1040 | Checks if the tutorial "Switch it up with Story Link!" has been unlocked. | `hlp_0350` |
+| 0xE298159C | 1041 | Checks if the tutorial "Shopping at Phantomart" has been unlocked. | `hlp_0360` |
+| 0xFB8324DD | 1042 | Checks if the tutorial "Using the Crane" has been unlocked. | `hlp_0370` |
+| 0x7C1B3812 | 1043 | Checks if the tutorial "Yo-kai Watch Final Check" has been unlocked. | `hlp_0380` |
+| 0x0E386B26 (0xE386B26) | 1044 | Checks if the tutorial "A Yo-kai Pad How-To!" has been unlocked. | `hlp_1000` |
+| 0x17235A67 | 1045 | Checks if the tutorial "Saving with the Diary" has been unlocked. | `hlp_1010` |
+| 0x3C0E09A4 | 1046 | Checks if the tutorial "The Yo-kai Medallium" has been unlocked. | `hlp_1020` |
+| 0x251538E5 | 1047 | Checks if the tutorial "Using Your Inventory" has been unlocked. | `hlp_1030` |
+| 0x6A54AE22 | 1048 | Checks if the tutorial "Starting a Quest" has been unlocked. | `hlp_1040` |
+| 0x734F9F63 | 1049 | Checks if the tutorial "Mystery Quests" has been unlocked. | `hlp_1050` |
+| 0x5862CCA0 | 1050 | Checks if the tutorial "Detective Quests!" has been unlocked. | `hlp_1060` |
+| 0x4179FDE1 | 1051 | Checks if the tutorial "Wanted Yo-kai! Grab 'em!" has been unlocked. | `hlp_1070` |
+| 0xC6E1E12E | 1052 | Checks if the tutorial "Using KaiNet!" has been unlocked. | `hlp_1080` |
+| 0xB68B15A1 | 1053 | Checks if the tutorial "Carry out KaiNet Favors!" has been unlocked. | `hlp_1085` |
+| 0xDFFAD06F | 1054 | Checks if the tutorial "Treasure Hunts!" has been unlocked. | `hlp_1090` |
+| 0x0FFA0111 (0xFFA0111) | 1055 | Checks if the tutorial "Build-a-Nyan" has been unlocked. | `hlp_1100` |
+| 0x16E13050 | 1056 | Checks if the tutorial "Power up with a trainer♪" has been unlocked. | `hlp_1110` |
+| 0x3DCC6393 | 1057 | Checks if the tutorial "How to use Contacts" has been unlocked. | `hlp_1120` |
+| 0x24D752D2 | 1058 | Checks if the tutorial "Yo-kai Circles" has been unlocked. | `hlp_1130` |
+| 0x6B96C415 | 1059 | Checks if the tutorial "Two Lives In One" has been unlocked. | `hlp_1140` |
+| 0x728DF554 | 1060 | Checks if the tutorial "Online Battles" has been unlocked. | `hlp_1150` |
+| 0x59A0A697 | 1061 | Checks if the tutorial "Trading Yo-kai Medals!" has been unlocked. | `hlp_1160` |
+| 0x0596F589 (0x596F589) | 1062 | Checks if the tutorial "Crank the Crank-a-Kai!" has been unlocked. | `hlp_2010` |
+| 0x2EBBA64A | 1063 | Checks if the tutorial "Spin the Dream Wheel!" has been unlocked. | `hlp_2020` |
+| 0x37A0970B | 1064 | Checks if the tutorial "A shot at the Dart Board!" has been unlocked. | `hlp_2030` |
+| 0x78E101CC | 1065 | Checks if the tutorial "Stores" has been unlocked. | `hlp_2040` |
+| 0x61FA308D | 1066 | Checks if the tutorial "Welcome to Jungle Hunter!" has been unlocked. | `hlp_2050` |
+| 0x4AD7634E | 1067 | Checks if the tutorial "Working Out at the Gym!" has been unlocked. | `hlp_2060` |
+| 0x53CC520F | 1068 | Checks if the tutorial "Fusing Yo-kai" has been unlocked. | `hlp_2070` |
+| 0xD4544EC0 | 1069 | Checks if the tutorial "Wandering Yo-kai" has been unlocked. | `hlp_2080` |
+| 0xCD4F7F81 | 1070 | Checks if the tutorial "Internet Downloads" has been unlocked. | `hlp_2090` |
+| 0x1D4FAEFF | 1071 | Checks if the tutorial "Entering Passwords" has been unlocked. | `hlp_2100` |
+| 0x04549FBE (0x4549FBE) | 1072 | Checks if the tutorial "Scanning QR Codes" has been unlocked. | `hlp_2110` |
+| 0xBD2A92EC | 1073 | Checks if the tutorial "Fighting with Yo-kai Friends" has been unlocked. | `hlp_3010` |
+| 0x9607C12F | 1074 | Checks if the tutorial "Moving Your Yo-kai" has been unlocked. | `hlp_3020` |
+| 0x8F1CF06E | 1075 | Checks if the tutorial "Swapping Yo-kai" has been unlocked. | `hlp_3030` |
+| 0xC05D66A9 | 1076 | Checks if the tutorial "Using Items" has been unlocked. | `hlp_3040` |
+| 0xD94657E8 | 1077 | Checks if the tutorial "Linking Yo-kai" has been unlocked. | `hlp_3050` |
+| 0xF26B042B | 1078 | Checks if the tutorial "Tribes and Battle Formation" has been unlocked. | `hlp_3060` |
+| 0xEB70356A | 1079 | Checks if the tutorial "Spirit Orbs and Life Orbs" has been unlocked. | `hlp_3070` |
+| 0x6CE829A5 | 1080 | Checks if the tutorial "Attacks and Techniques" has been unlocked. | `hlp_3080` |
+| 0x75F318E4 | 1081 | Checks if the tutorial "Elements" has been unlocked. | `hlp_3090` |
+| 0xA5F3C99A | 1082 | Checks if the tutorial "Don't Forget to Purify!" has been unlocked. | `hlp_3100` |
+| 0xBCE8F8DB | 1083 | Checks if the tutorial "Nice Plays Give Nice Boosts" has been unlocked. | `hlp_3110` |
+| 0x97C5AB18 | 1084 | Checks if the tutorial "Focus Your Attacks!" has been unlocked. | `hlp_3120` |
+| 0x8EDE9A59 | 1085 | Checks if the tutorial "Wisps" has been unlocked. | `hlp_3130` |
+| 0xC19F0C9E | 1086 | Checks if the tutorial "Soultimate Moves" has been unlocked. | `hlp_3140` |
+| 0xD8843DDF | 1087 | Checks if the tutorial "Level Up Your Skill" has been unlocked. | `hlp_3150` |
+| 0xF3A96E1C | 1088 | Checks if the tutorial "Unique Yo-kai Skills" has been unlocked. | `hlp_3160` |
+| 0xEAB25F5D | 1089 | Checks if the tutorial "Using the Mini-Map" has been unlocked. | `hlp_3170` |
+| 0x6D2A4392 | 1090 | Checks if the tutorial "Using the Yo-kai Blaster" has been unlocked. | `hlp_3180` |
+| 0x743172D3 | 1091 | Checks if the tutorial "Boss Yo-kai Battles" has been unlocked. | `hlp_3190` |
+| 0xA7B577C3 | 1092 | Checks if the tutorial "Blazikong T Operating Manual" has been unlocked. | `hlp_3200` |
+| 0x20FDAA55 | 1093 | Checks if the tutorial "Survive Zombie Night!" has been unlocked. | `hlp_4010` |
+| 0x0BD0F996 (0xBD0F996) | 1094 | Checks if the tutorial "Put Battle Items in Your Backpack!" has been unlocked. | `hlp_4020` |
+| 0x12CBC8D7 | 1095 | Checks if the tutorial "Store in the Item Box" has been unlocked. | `hlp_4030` |
+| 0x5D8A5E10 | 1096 | Checks if the tutorial "Using the Item Sensor" has been unlocked. | `hlp_4040` |
+| 0x44916F51 | 1097 | Checks if the tutorial "Upgrade Parts" has been unlocked. | `hlp_4050` |
+| 0x6FBC3C92 | 1098 | Checks if the tutorial "Endless Night" has been unlocked. | `hlp_4060` |
+| 0x2F79CC7D | 1099 | Checks if the tutorial "Ambrosia Pavilion" has been unlocked. | `hlp_2120` |
+| 0xE8F6B12E | 1101 | Checks if the tutorial "Basic Controls" has been read; this hides the NEW! icon. | `new_hlp_0010` |
+| 0x989C45A1 | 1102 | Checks if the tutorial "BBQ Currency" has been read; this hides the NEW! icon. | `new_hlp_0015` |
+| 0xC3DBE2ED | 1103 | Checks if the tutorial "Equip Your Yo-kai" has been read; this hides the NEW! icon. | `new_hlp_0020` |
+| 0xDAC0D3AC | 1104 | Checks if the tutorial "About Soul Gems" has been read; this hides the NEW! icon. | `new_hlp_0030` |
+| 0x9581456B | 1105 | Checks if the tutorial "Let's have a look!" has been read; this hides the NEW! icon. | `new_hlp_0040` |
+| 0xE5EBB1E4 | 1106 | Checks if the tutorial "Catching Bugs!" has been read; this hides the NEW! icon. | `new_hlp_0045` |
+| 0x8C9A742A | 1107 | Checks if the tutorial "Let's go fishing!" has been read; this hides the NEW! icon. | `new_hlp_0050` |
+| 0xA7B727E9 | 1108 | Checks if the tutorial "Reaching New Areas" has been read; this hides the NEW! icon. | `new_hlp_0060` |
+| 0xBEAC16A8 | 1109 | Checks if the tutorial "Watch Locks" has been read; this hides the NEW! icon. | `new_hlp_0070` |
+| 0x39340A67 | 1110 | Checks if the tutorial "Yo-kai Radar" has been read; this hides the NEW! icon. | `new_hlp_0080` |
+| 0x202F3B26 | 1111 | Checks if the tutorial "Searching with the Yo-kai Watch" has been read; this hides the NEW! icon. | `new_hlp_0090` |
+| 0xF02FEA58 | 1112 | Checks if the tutorial "Take Aim!" has been read; this hides the NEW! icon. | `new_hlp_0100` |
+| 0xE934DB19 | 1113 | Checks if the tutorial "Making Yo-kai Friends" has been read; this hides the NEW! icon. | `new_hlp_0110` |
+| 0xC21988DA | 1114 | Checks if the tutorial "Yo-kai Tribes" has been read; this hides the NEW! icon. | `new_hlp_0120` |
+| 0xDB02B99B | 1115 | Checks if the tutorial "Eight Yo-kai Tribes" has been read; this hides the NEW! icon. | `new_hlp_0130` |
+| 0x94432F5C | 1116 | Checks if the tutorial "Evolving Yo-kai" has been read; this hides the NEW! icon. | `new_hlp_0140` |
+| 0x8D581E1D | 1117 | Checks if the tutorial "Yo-kai Attitudes" has been read; this hides the NEW! icon. | `new_hlp_0150` |
+| 0xA6754DDE | 1118 | Checks if the tutorial "Dream Medals" has been read; this hides the NEW! icon. | `new_hlp_0160` |
+| 0xBF6E7C9F | 1119 | Checks if the tutorial "Try a Dream Spin!" has been read; this hides the NEW! icon. | `new_hlp_0170` |
+| 0x38F66050 | 1120 | Checks if the tutorial "Using Aura" has been read; this hides the NEW! icon. | `new_hlp_0180` |
+| 0x21ED5111 | 1121 | Checks if the tutorial "Yo-kai Watch Dream" has been read; this hides the NEW! icon. | `new_hlp_0190` |
+| 0xF2695401 | 1122 | Checks if the tutorial "Break Rocks with the Yo-kai Drill!" has been read; this hides the NEW! icon. | `new_hlp_0200` |
+| 0xEB726540 | 1123 | Checks if the tutorial "Yo-kai Vacuum Cleaner" has been read; this hides the NEW! icon. | `new_hlp_0210` |
+| 0xC05F3683 | 1124 | Checks if the tutorial "Teleport with Mirapo!" has been read; this hides the NEW! icon. | `new_hlp_0220` |
+| 0xD94407C2 | 1125 | Checks if the tutorial "Eyepo" has been read; this hides the NEW! icon. | `new_hlp_0230` |
+| 0xA92EF34D | 1126 | Checks if the tutorial "Watch out for the time difference!" has been read; this hides the NEW! icon. | `new_hlp_0235` |
+| 0x96059105 | 1127 | Checks if the tutorial "Flying on the Spewcopter" has been read; this hides the NEW! icon. | `new_hlp_0240` |
+| 0x8F1EA044 | 1128 | Checks if the tutorial "Race Through the Canyons!" has been read; this hides the NEW! icon. | `new_hlp_0250` |
+| 0xA433F387 | 1129 | Checks if the tutorial "Terror Time" has been read; this hides the NEW! icon. | `new_hlp_0260` |
+| 0xD4590708 | 1130 | Checks if the tutorial "Find the Key to Escape Terror Time!" has been read; this hides the NEW! icon. | `new_hlp_0265` |
+| 0xBD28C2C6 | 1131 | Checks if the tutorial "Through the Gates of Whimsy" has been read; this hides the NEW! icon. | `new_hlp_0270` |
+| 0x3AB0DE09 | 1132 | Checks if the tutorial "Fun with Bike Races!" has been read; this hides the NEW! icon. | `new_hlp_0280` |
+| 0x23ABEF48 | 1133 | Checks if the tutorial "Prepare Your Raft!" has been read; this hides the NEW! icon. | `new_hlp_0290` |
+| 0x53C11BC7 | 1134 | Checks if the tutorial "Raft Adventures!" has been read; this hides the NEW! icon. | `new_hlp_0295` |
+| 0xF3AB3E36 | 1135 | Checks if the tutorial "Mysterious Yo-kai Hot Spots!" has been read; this hides the NEW! icon. | `new_hlp_0300` |
+| 0xEAB00F77 | 1136 | Checks if the tutorial "Playing with Friends" has been read; this hides the NEW! icon. | `new_hlp_0310` |
+| 0xC19D5CB4 | 1137 | Checks if the tutorial "Build Your Official Team!" has been read; this hides the NEW! icon. | `new_hlp_0320` |
+| 0xD8866DF5 | 1138 | Checks if the tutorial "Fun with Music Games!" has been read; this hides the NEW! icon. | `new_hlp_0330` |
+| 0x97C7FB32 | 1139 | Checks if the tutorial "Finish Your Yummy Meals!" has been read; this hides the NEW! icon. | `new_hlp_0340` |
+| 0x8EDCCA73 | 1140 | Checks if the tutorial "Switch it up with Story Link!" has been read; this hides the NEW! icon. | `new_hlp_0350` |
+| 0xA5F199B0 | 1141 | Checks if the tutorial "Shopping at Phantomart" has been read; this hides the NEW! icon. | `new_hlp_0360` |
+| 0xBCEAA8F1 | 1142 | Checks if the tutorial "Using the Crane" has been read; this hides the NEW! icon. | `new_hlp_0370` |
+| 0x3B72B43E | 1143 | Checks if the tutorial "Yo-kai Watch Final Check" has been read; this hides the NEW! icon. | `new_hlp_0380` |
+| 0x4951E70A | 1144 | Checks if the tutorial "A Yo-kai Pad How-To!" has been read; this hides the NEW! icon. | `new_hlp_1000` |
+| 0x504AD64B | 1145 | Checks if the tutorial "Saving with the Diary" has been read; this hides the NEW! icon. | `new_hlp_1010` |
+| 0x7B678588 | 1146 | Checks if the tutorial "The Yo-kai Medallium" has been read; this hides the NEW! icon. | `new_hlp_1020` |
+| 0x627CB4C9 | 1147 | Checks if the tutorial "Using Your Inventory" has been read; this hides the NEW! icon. | `new_hlp_1030` |
+| 0x2D3D220E | 1148 | Checks if the tutorial "Starting a Quest" has been read; this hides the NEW! icon. | `new_hlp_1040` |
+| 0x3426134F | 1149 | Checks if the tutorial "Mystery Quests" has been read; this hides the NEW! icon. | `new_hlp_1050` |
+| 0x1F0B408C | 1150 | Checks if the tutorial "Detective Quests!" has been read; this hides the NEW! icon. | `new_hlp_1060` |
+| 0x061071CD (0x61071CD) | 1151 | Checks if the tutorial "Wanted Yo-kai! Grab 'em!" has been read; this hides the NEW! icon. | `new_hlp_1070` |
+| 0x81886D02 | 1152 | Checks if the tutorial "Using KaiNet!" has been read; this hides the NEW! icon. | `new_hlp_1080` |
+| 0xF1E2998D | 1153 | Checks if the tutorial "Carry out KaiNet Favors!" has been read; this hides the NEW! icon. | `new_hlp_1085` |
+| 0x98935C43 | 1154 | Checks if the tutorial "Treasure Hunts!" has been read; this hides the NEW! icon. | `new_hlp_1090` |
+| 0x48938D3D | 1155 | Checks if the tutorial "Build-a-Nyan" has been read; this hides the NEW! icon. | `new_hlp_1100` |
+| 0x5188BC7C | 1156 | Checks if the tutorial "Power up with a trainer♪" has been read; this hides the NEW! icon. | `new_hlp_1110` |
+| 0x7AA5EFBF | 1157 | Checks if the tutorial "How to use Contacts" has been read; this hides the NEW! icon. | `new_hlp_1120` |
+| 0x63BEDEFE | 1158 | Checks if the tutorial "Yo-kai Circles" has been read; this hides the NEW! icon. | `new_hlp_1130` |
+| 0x2CFF4839 | 1159 | Checks if the tutorial "Two Lives In One" has been read; this hides the NEW! icon. | `new_hlp_1140` |
+| 0x35E47978 | 1160 | Checks if the tutorial "Online Battles" has been read; this hides the NEW! icon. | `new_hlp_1150` |
+| 0x1EC92ABB | 1161 | Checks if the tutorial "Trading Yo-kai Medals!" has been read; this hides the NEW! icon. | `new_hlp_1160` |
+| 0x42FF79A5 | 1162 | Checks if the tutorial "Crank the Crank-a-Kai!" has been read; this hides the NEW! icon. | `new_hlp_2010` |
+| 0x69D22A66 | 1163 | Checks if the tutorial "Spin the Dream Wheel!" has been read; this hides the NEW! icon. | `new_hlp_2020` |
+| 0x70C91B27 | 1164 | Checks if the tutorial "A shot at the Dart Board!" has been read; this hides the NEW! icon. | `new_hlp_2030` |
+| 0x3F888DE0 | 1165 | Checks if the tutorial "Stores" has been read; this hides the NEW! icon. | `new_hlp_2040` |
+| 0x2693BCA1 | 1166 | Checks if the tutorial "Welcome to Jungle Hunter!" has been read; this hides the NEW! icon. | `new_hlp_2050` |
+| 0x0DBEEF62 (0xDBEEF62) | 1167 | Checks if the tutorial "Working Out at the Gym!" has been read; this hides the NEW! icon. | `new_hlp_2060` |
+| 0x14A5DE23 | 1168 | Checks if the tutorial "Fusing Yo-kai" has been read; this hides the NEW! icon. | `new_hlp_2070` |
+| 0x933DC2EC | 1169 | Checks if the tutorial "Wandering Yo-kai" has been read; this hides the NEW! icon. | `new_hlp_2080` |
+| 0x8A26F3AD | 1170 | Checks if the tutorial "Internet Downloads" has been read; this hides the NEW! icon. | `new_hlp_2090` |
+| 0x5A2622D3 | 1171 | Checks if the tutorial "Entering Passwords" has been read; this hides the NEW! icon. | `new_hlp_2100` |
+| 0x433D1392 | 1172 | Checks if the tutorial "Scanning QR Codes" has been read; this hides the NEW! icon. | `new_hlp_2110` |
+| 0xFA431EC0 | 1173 | Checks if the tutorial "Fighting with Yo-kai Friends" has been read; this hides the NEW! icon. | `new_hlp_3010` |
+| 0xD16E4D03 | 1174 | Checks if the tutorial "Moving Your Yo-kai" has been read; this hides the NEW! icon. | `new_hlp_3020` |
+| 0xC8757C42 | 1175 | Checks if the tutorial "Swapping Yo-kai" has been read; this hides the NEW! icon. | `new_hlp_3030` |
+| 0x8734EA85 | 1176 | Checks if the tutorial "Using Items" has been read; this hides the NEW! icon. | `new_hlp_3040` |
+| 0x9E2FDBC4 | 1177 | Checks if the tutorial "Linking Yo-kai" has been read; this hides the NEW! icon. | `new_hlp_3050` |
+| 0xB5028807 | 1178 | Checks if the tutorial "Tribes and Battle Formation" has been read; this hides the NEW! icon. | `new_hlp_3060` |
+| 0xAC19B946 | 1179 | Checks if the tutorial "Spirit Orbs and Life Orbs" has been read; this hides the NEW! icon. | `new_hlp_3070` |
+| 0x2B81A589 | 1180 | Checks if the tutorial "Attacks and Techniques" has been read; this hides the NEW! icon. | `new_hlp_3080` |
+| 0x329A94C8 | 1181 | Checks if the tutorial "Elements" has been read; this hides the NEW! icon. | `new_hlp_3090` |
+| 0xE29A45B6 | 1182 | Checks if the tutorial "Don't Forget to Purify!" has been read; this hides the NEW! icon. | `new_hlp_3100` |
+| 0xFB8174F7 | 1183 | Checks if the tutorial "Nice Plays Give Nice Boosts" has been read; this hides the NEW! icon. | `new_hlp_3110` |
+| 0xD0AC2734 | 1184 | Checks if the tutorial "Focus Your Attacks!" has been read; this hides the NEW! icon. | `new_hlp_3120` |
+| 0xC9B71675 | 1185 | Checks if the tutorial "Wisps" has been read; this hides the NEW! icon. | `new_hlp_3130` |
+| 0x86F680B2 | 1186 | Checks if the tutorial "Soultimate Moves" has been read; this hides the NEW! icon. | `new_hlp_3140` |
+| 0x9FEDB1F3 | 1187 | Checks if the tutorial "Level Up Your Skill" has been read; this hides the NEW! icon. | `new_hlp_3150` |
+| 0xB4C0E230 | 1188 | Checks if the tutorial "Unique Yo-kai Skills" has been read; this hides the NEW! icon. | `new_hlp_3160` |
+| 0xADDBD371 | 1189 | Checks if the tutorial "Using the Mini-Map" has been read; this hides the NEW! icon. | `new_hlp_3170` |
+| 0x2A43CFBE | 1190 | Checks if the tutorial "Using the Yo-kai Blaster" has been read; this hides the NEW! icon. | `new_hlp_3180` |
+| 0x3358FEFF | 1191 | Checks if the tutorial "Boss Yo-kai Battles" has been read; this hides the NEW! icon. | `new_hlp_3190` |
+| 0xE0DCFBEF | 1192 | Checks if the tutorial "Blazikong T Operating Manual" has been read; this hides the NEW! icon. | `new_hlp_3200` |
+| 0x67942679 | 1193 | Checks if the tutorial "Survive Zombie Night!" has been read; this hides the NEW! icon. | `new_hlp_4010` |
+| 0x4CB975BA | 1194 | Checks if the tutorial "Put Battle Items in Your Backpack!" has been read; this hides the NEW! icon. | `new_hlp_4020` |
+| 0x55A244FB | 1195 | Checks if the tutorial "Store in the Item Box" has been read; this hides the NEW! icon. | `new_hlp_4030` |
+| 0x1AE3D23C | 1196 | Checks if the tutorial "Using the Item Sensor" has been read; this hides the NEW! icon. | `new_hlp_4040` |
+| 0x03F8E37D (0x3F8E37D) | 1197 | Checks if the tutorial "Upgrade Parts" has been read; this hides the NEW! icon. | `new_hlp_4050` |
+| 0x28D5B0BE | 1198 | Checks if the tutorial "Endless Night" has been read; this hides the NEW! icon. | `new_hlp_4060` |
+| 0x68104051 | 1199 | Checks if the tutorial "Ambrosia Pavilion" has been read; this hides the NEW! icon. | `new_hlp_2120` |
 | 0x5CEE7F47 | 1201 | - | - |
 | 0xFFADF279 | 1202 | - | - |
 | 0x97B2ACE2 | 1203 | - | - |
@@ -1848,11 +1848,11 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x70A6C058 | 1936 | - | - |
 | 0x07A1F0CE (0x7A1F0CE) | 1937 | - | - |
 | 0x9EA8A174 | 1938 | - | - |
-| 0xAC38909C | 1939 | - | `ev71_0200` |
+| 0xAC38909C | 1939 | Checks if the story scene ev71_0200 has been seen. | `ev71_0200` |
 | 0xE95F44E0 | 1940 | - | - |
 | 0xC4814D12 | 1941 | - | - |
 | 0xBE52B515 | 1942 | - | - |
-| 0xD96B1578 | 1943 | - | `ev51_8930` |
+| 0xD96B1578 | 1943 | Checks if the story scene ev51_8930 has been seen. | `ev51_8930` |
 | 0x006A27DD (0x6A27DD) | 1944 | - | - |
 | 0xE90982E8 | 1945 | - | - |
 | 0x9E0EB27E | 1946 | - | - |
@@ -2073,7 +2073,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xEA1B3CBE | 2204 | - | - |
 | 0x23DD6425 | 2205 | - | `tournament08` |
 | 0x684BAB6F | 2206 | - | - |
-| 0x3EE89730 | 2220 | - | `ev51_0500` |
+| 0x3EE89730 | 2220 | Checks if the story scene ev51_0500 has been seen. | `ev51_0500` |
 | 0x6D4D7131 | 2221 | - | - |
 | 0xF444208B | 2222 | - | - |
 | 0x118239FA | 2224 | - | - |
@@ -2112,9 +2112,9 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xCEECDBA8 | 2257 | - | `appear_sasurai_npc06` |
 | 0xB9EBEB3E | 2258 | - | `appear_sasurai_npc07` |
 | 0x2954F6AF | 2259 | - | `appear_sasurai_npc08` |
-| 0xEB87E5AB | 2260 | - | `passcomm_regist` |
-| 0xC27065E9 | 2261 | - | `passcomm_ex_send` |
-| 0x3CDB0D89 | 2262 | - | `passcomm_ex_recv` |
+| 0xEB87E5AB | 2260 | Checks if you have registered for StreetPass. | `passcomm_regist` |
+| 0xC27065E9 | 2261 | Checks if Pandanoko has been sent to someone else via StreetPass. | `passcomm_ex_send` |
+| 0x3CDB0D89 | 2262 | Checks if Pandanoko has been received via StreetPass. | `passcomm_ex_recv` |
 | 0xC3C194B4 | 2263 | - | `passcomm_ex_send2` |
 | 0x8E8D5E84 | 2264 | - | `passcomm_ex_recv2` |
 | 0x7D24ED7D | 2271 | - | `territory_t101g00_01` |
@@ -2169,9 +2169,9 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xA02CB91B | 2320 | - | `territory_t403g00_01` |
 | 0x254F55E5 | 2332 | - | - |
 | 0x39BD8E63 | 2333 | - | - |
-| 0x34820EED | 2335 | - | `ev78_1600` |
+| 0x34820EED | 2335 | Checks if the story scene ev78_1600 has been seen. | `ev78_1600` |
 | 0xC6C88F13 | 2336 | - | - |
-| 0x354064DA | 2337 | - | `ev78_1700` |
+| 0x354064DA | 2337 | Checks if the story scene ev78_1700 has been seen. | `ev78_1700` |
 | 0x9EA44AED | 2338 | - | - |
 | 0x8D3F5613 | 2339 | - | - |
 | 0x84CA5086 | 2340 | - | - |
@@ -2227,7 +2227,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x5D0D9EB3 | 2407 | - | - |
 | 0x4712F0B9 | 2408 | - | - |
 | 0x09A4B1F4 (0x9A4B1F4) | 2409 | - | - |
-| 0x60BBEF7F | 2410 | - | `ev50_7800` |
+| 0x60BBEF7F | 2410 | Checks if the story scene ev50_7800 has been seen. | `ev50_7800` |
 | 0x6C260ECC | 2413 | - | - |
 | 0x12C511C4 | 2415 | - | `shpN006` |
 | 0x65C22152 | 2416 | - | `shpN007` |
@@ -2311,520 +2311,520 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xA86C872B | 2495 | - | - |
 | 0xDF6BB7BD | 2496 | - | - |
 | 0x4662E607 | 2497 | - | - |
-| 0x685DC425 | 2498 | - | `ev01_0300` |
-| 0xB81B1F7E | 2499 | - | `ev99_2100` |
-| 0xBA5DA127 | 2500 | - | `ev99_2200` |
-| 0x6BD9104B | 2501 | - | `ev01_0100` |
-| 0x64082BC4 | 2502 | - | `ev01_0800` |
-| 0x65CA41F3 | 2503 | - | `ev01_0900` |
-| 0x18BDB5B6 | 2504 | - | `ev01_0950` |
-| 0xD2A71D19 | 2505 | - | `ev01_1000` |
-| 0xAC543D32 | 2506 | - | `ev01_1250` |
-| 0xD0E1A340 | 2507 | - | `ev01_1300` |
-| 0xD46CDFF2 | 2508 | - | `ev01_1500` |
-| 0xD62A61AB | 2509 | - | `ev01_1600` |
-| 0xDCB44CA1 | 2510 | - | `ev01_1800` |
-| 0xDD762696 | 2511 | - | `ev01_1900` |
-| 0xC3966699 | 2512 | - | `ev01_2200` |
-| 0xC2540CAE | 2513 | - | `ev01_2300` |
-| 0xC6D9701C | 2514 | - | `ev01_2500` |
-| 0xC49FCE45 | 2515 | - | `ev01_2600` |
-| 0xCE01E34F | 2516 | - | `ev01_2800` |
-| 0xCFC38978 | 2517 | - | `ev01_2900` |
-| 0x796CBFA5 | 2518 | - | `ev01_3100` |
-| 0x7B2A01FC | 2519 | - | `ev01_3200` |
-| 0x7AE86BCB | 2520 | - | `ev01_3300` |
-| 0x7FA77D4E | 2521 | - | `ev01_3400` |
-| 0x7E651779 | 2522 | - | `ev01_3500` |
-| 0x7C23A920 | 2523 | - | `ev01_3600` |
-| 0x7DE1C317 | 2524 | - | `ev01_3700` |
-| 0xE579ED2B | 2525 | - | `ev01_4000` |
-| 0xE4BB871C | 2526 | - | `ev01_4100` |
-| 0xE6FD3945 | 2527 | - | `ev01_4200` |
-| 0xE73F5372 | 2528 | - | `ev01_4300` |
-| 0xE3B22FC0 | 2529 | - | `ev01_4500` |
-| 0xE1F49199 | 2530 | - | `ev01_4600` |
-| 0xE036FBAE | 2531 | - | `ev01_4700` |
-| 0xEB6ABC93 | 2532 | - | `ev01_4800` |
-| 0xEAA8D6A4 | 2533 | - | `ev01_4900` |
-| 0x5DC58A4E | 2534 | - | `ev01_5000` |
-| 0x5C07E079 | 2535 | - | `ev01_5100` |
-| 0x5E415E20 | 2536 | - | `ev01_5200` |
-| 0x5B0E48A5 | 2537 | - | `ev01_5500` |
-| 0x18C20E79 | 2538 | - | `ev01_9900` |
-| 0x57FC2371 | 2539 | - | `ev01_0920` |
-| 0xE27045F7 | 2540 | - | `ev01_4400` |
-| 0x01545D65 (0x1545D65) | 2541 | - | `ev01_3650` |
-| 0xEF0BDCBC | 2544 | - | `ev02_0200` |
-| 0x927C28F9 | 2545 | - | `ev02_0250` |
-| 0xEEC9B68B | 2546 | - | `ev02_0300` |
-| 0xEB86A00E | 2547 | - | `ev02_0400` |
-| 0xE8027460 | 2548 | - | `ev02_0600` |
-| 0xE9C01E57 | 2549 | - | `ev02_0700` |
-| 0xE29C596A | 2550 | - | `ev02_0800` |
-| 0xE35E335D | 2551 | - | `ev02_0900` |
-| 0x55F10580 | 2552 | - | `ev02_1100` |
-| 0x57B7BBD9 | 2553 | - | `ev02_1200` |
-| 0x5675D1EE | 2554 | - | `ev02_1300` |
-| 0x533AC76B | 2555 | - | `ev02_1400` |
-| 0x52F8AD5C | 2556 | - | `ev02_1500` |
-| 0x517C7932 | 2557 | - | `ev02_1700` |
-| 0x48674873 | 2558 | - | `ev02_1710` |
-| 0x420BBCEB | 2559 | - | `ev02_2600` |
-| 0x3F7C48AE | 2560 | - | `ev02_2650` |
-| 0x9E567CD7 | 2561 | - | `ev02_9900` |
-| 0xE8B5D423 | 2562 | - | `ev25_4100` |
-| 0x5009B346 | 2563 | - | `ev25_5100` |
-| 0x2E4D332E | 2564 | - | `ev02_1450` |
-| 0xD8D52C8E | 2567 | - | `ev02_5200` |
-| 0xEAE34E0C | 2568 | - | `ev02_5220` |
-| 0xA5A2D8CB | 2569 | - | `ev02_5250` |
-| 0xD91746B9 | 2570 | - | `ev02_5300` |
-| 0xDC58503C | 2571 | - | `ev02_5400` |
-| 0xDD9A3A0B | 2572 | - | `ev02_5500` |
-| 0xDFDC8452 | 2573 | - | `ev02_5600` |
-| 0xDE1EEE65 | 2574 | - | `ev02_5700` |
-| 0xA3691A20 | 2575 | - | `ev02_5750` |
-| 0xD542A958 | 2576 | - | `ev02_5800` |
-| 0xD480C36F | 2577 | - | `ev02_5900` |
-| 0xC9E4570E | 2578 | - | `ev02_6000` |
-| 0xC8263D39 | 2579 | - | `ev02_6100` |
-| 0xB551C97C | 2580 | - | `ev02_6150` |
-| 0xCA608360 | 2581 | - | `ev02_6200` |
-| 0xCBA2E957 | 2582 | - | `ev02_6300` |
-| 0xCEEDFFD2 | 2583 | - | `ev02_6400` |
-| 0xCF2F95E5 | 2584 | - | `ev02_6500` |
-| 0xCD692BBC | 2585 | - | `ev02_6600` |
-| 0xCCAB418B | 2586 | - | `ev02_6700` |
-| 0xC7F706B6 | 2587 | - | `ev02_6800` |
-| 0x7158306B | 2588 | - | `ev02_7000` |
-| 0x72DCE405 | 2589 | - | `ev02_7200` |
-| 0x765198B7 | 2590 | - | `ev02_7400` |
-| 0xE3218892 | 2591 | - | `ev02_9950` |
-| 0xB39A0B97 | 2592 | - | `ev02_6450` |
-| 0xA0EDCE4E | 2593 | - | `ev02_5550` |
-| 0x24570F19 | 2597 | - | `ev03_0200` |
-| 0x5920FB5C | 2598 | - | `ev03_0250` |
-| 0x2595652E | 2599 | - | `ev03_0300` |
-| 0x20DA73AB | 2600 | - | `ev03_0400` |
-| 0x2118199C | 2601 | - | `ev03_0500` |
-| 0x235EA7C5 | 2602 | - | `ev03_0600` |
-| 0x229CCDF2 | 2603 | - | `ev03_0700` |
-| 0x29C08ACF | 2604 | - | `ev03_0800` |
-| 0x2802E0F8 | 2605 | - | `ev03_0900` |
-| 0x9F6FBC12 | 2606 | - | `ev03_1000` |
-| 0x9CEB687C | 2607 | - | `ev03_1200` |
-| 0x9D29024B | 2608 | - | `ev03_1300` |
-| 0x986614CE | 2609 | - | `ev03_1400` |
-| 0x99A47EF9 | 2610 | - | `ev03_1500` |
-| 0x9BE2C0A0 | 2611 | - | `ev03_1600` |
-| 0x9A20AA97 | 2612 | - | `ev03_1700` |
-| 0x917CEDAA | 2613 | - | `ev03_1800` |
-| 0x90BE879D | 2614 | - | `ev03_1900` |
-| 0x8C1879CB | 2615 | - | `ev03_2100` |
-| 0x8E5EC792 | 2616 | - | `ev03_2200` |
-| 0x8F9CADA5 | 2617 | - | `ev03_2300` |
-| 0x8AD3BB20 | 2618 | - | `ev03_2400` |
-| 0x8B11D117 | 2619 | - | `ev03_2500` |
-| 0x89576F4E | 2620 | - | `ev03_2600` |
-| 0x820B2873 | 2621 | - | `ev03_2900` |
-| 0xFF7CDC36 | 2622 | - | `ev03_2950` |
-| 0xAAF7F279 | 2623 | - | `ev03_4300` |
-| 0xADFE5AA5 | 2624 | - | `ev03_4700` |
-| 0xA6A21D98 | 2625 | - | `ev03_4800` |
-| 0x550AAF72 | 2626 | - | `ev03_9900` |
-| 0x1389FF2B | 2632 | - | `ev03_5200` |
-| 0x124B951C | 2633 | - | `ev03_5300` |
-| 0x17048399 | 2634 | - | `ev03_5400` |
-| 0x16C6E9AE | 2635 | - | `ev03_5500` |
-| 0x148057F7 | 2636 | - | `ev03_5600` |
-| 0x15423DC0 | 2637 | - | `ev03_5700` |
-| 0x1E1E7AFD | 2638 | - | `ev03_5800` |
-| 0x1FDC10CA | 2639 | - | `ev03_5900` |
-| 0x02B884AB (0x2B884AB) | 2640 | - | `ev03_6000` |
-| 0x037AEE9C (0x37AEE9C) | 2641 | - | `ev03_6100` |
-| 0x013C50C5 (0x13C50C5) | 2642 | - | `ev03_6200` |
-| 0x00FE3AF2 (0xFE3AF2) | 2643 | - | `ev03_6300` |
-| 0x05B12C77 (0x5B12C77) | 2644 | - | `ev03_6400` |
-| 0x0635F819 (0x635F819) | 2645 | - | `ev03_6600` |
-| 0x0CABD513 (0xCABD513) | 2646 | - | `ev03_6800` |
-| 0x0D69BF24 (0xD69BF24) | 2647 | - | `ev03_6900` |
-| 0xBA04E3CE | 2648 | - | `ev03_7000` |
-| 0xBBC689F9 | 2649 | - | `ev03_7100` |
-| 0xB98037A0 | 2650 | - | `ev03_7200` |
-| 0xB8425D97 | 2651 | - | `ev03_7300` |
-| 0xBD0D4B12 | 2652 | - | `ev03_7400` |
-| 0xC1B8D560 | 2653 | - | `ev03_7550` |
-| 0x7416AB2D | 2654 | - | `ev03_7580` |
-| 0xBE899F7C | 2655 | - | `ev03_7600` |
-| 0xBF4BF54B | 2656 | - | `ev03_7700` |
-| 0xB417B276 | 2657 | - | `ev03_7800` |
-| 0xB5D5D841 | 2658 | - | `ev03_7900` |
-| 0xE267F398 | 2659 | - | `ev03_8000` |
-| 0xE3A599AF | 2660 | - | `ev03_8100` |
-| 0xE1E327F6 | 2661 | - | `ev03_8200` |
-| 0xE0214DC1 | 2662 | - | `ev03_8300` |
-| 0xE56E5B44 | 2663 | - | `ev03_8400` |
-| 0xE6EA8F2A | 2664 | - | `ev03_8600` |
-| 0xE728E51D | 2665 | - | `ev03_8700` |
-| 0xEC74A220 | 2666 | - | `ev03_8800` |
-| 0x5ADB94FD | 2667 | - | `ev03_9000` |
-| 0x287D5B37 | 2668 | - | `ev03_9950` |
-| 0x63698EB8 | 2669 | - | `ev03_5850` |
-| 0x39523FA1 | 2674 | - | `ev04_0200` |
-| 0x38905596 | 2675 | - | `ev04_0300` |
-| 0x3DDF4313 | 2676 | - | `ev04_0400` |
-| 0x3E5B977D | 2677 | - | `ev04_0600` |
-| 0x0C6DF5FF (0xC6DF5FF) | 2678 | - | `ev04_0620` |
-| 0x432C6338 | 2679 | - | `ev04_0650` |
-| 0xF6821D75 | 2680 | - | `ev04_0680` |
-| 0x3F99FD4A | 2681 | - | `ev04_0700` |
-| 0x34C5BA77 | 2682 | - | `ev04_0800` |
-| 0x3507D040 | 2683 | - | `ev04_0900` |
-| 0x826A8CAA | 2684 | - | `ev04_1000` |
-| 0x81EE58C4 | 2685 | - | `ev04_1200` |
-| 0x802C32F3 | 2686 | - | `ev04_1300` |
-| 0x85632476 | 2687 | - | `ev04_1400` |
-| 0x9C781537 | 2688 | - | `ev04_1410` |
-| 0xB75546F4 | 2689 | - | `ev04_1420` |
-| 0xAE4E77B5 | 2690 | - | `ev04_1430` |
-| 0x84A14E41 | 2691 | - | `ev04_1500` |
-| 0x86E7F018 | 2692 | - | `ev04_1600` |
-| 0x90DF2344 | 2693 | - | `ev04_2000` |
-| 0x911D4973 | 2694 | - | `ev04_2100` |
-| 0x92999D1D | 2695 | - | `ev04_2300` |
-| 0xEFEE6958 | 2696 | - | `ev04_2350` |
-| 0x97D68B98 | 2697 | - | `ev04_2400` |
-| 0xEAA17FDD | 2698 | - | `ev04_2450` |
-| 0x2EA886CA | 2699 | - | `ev04_3500` |
-| 0x480F9FCA | 2700 | - | `ev04_9900` |
-| 0x87259A2F | 2701 | - | `ev04_1700` |
-| 0x0E8CCF93 (0xE8CCF93) | 2704 | - | `ev04_5200` |
-| 0x0F4EA5A4 (0xF4EA5A4) | 2705 | - | `ev04_5300` |
-| 0x031B4A45 (0x31B4A45) | 2706 | - | `ev04_5800` |
-| 0x1E7FDE24 | 2707 | - | `ev04_6100` |
-| 0x1C39607D | 2708 | - | `ev04_6200` |
-| 0x1DFB0A4A | 2709 | - | `ev04_6300` |
-| 0x18B41CCF | 2710 | - | `ev04_6400` |
-| 0x197676F8 | 2711 | - | `ev04_6500` |
-| 0x640182BD | 2712 | - | `ev04_6550` |
-| 0x1B30C8A1 | 2713 | - | `ev04_6600` |
-| 0x1AF2A296 | 2714 | - | `ev04_6700` |
-| 0x11AEE5AB | 2715 | - | `ev04_6800` |
-| 0xA6C3B941 | 2716 | - | `ev04_7100` |
-| 0xA4850718 | 2717 | - | `ev04_7200` |
-| 0xA5476D2F | 2718 | - | `ev04_7300` |
-| 0xD830996A | 2719 | - | `ev04_7350` |
-| 0xA0087BAA | 2720 | - | `ev04_7400` |
-| 0xA1CA119D | 2721 | - | `ev04_7500` |
-| 0xA38CAFC4 | 2722 | - | `ev04_7600` |
-| 0xA24EC5F3 | 2723 | - | `ev04_7700` |
-| 0x83D75D52 | 2724 | - | `ev04_8150` |
-| 0x8191E30B | 2725 | - | `ev04_8250` |
-| 0x8053893C | 2726 | - | `ev04_8350` |
-| 0x851C9FB9 | 2727 | - | `ev04_8450` |
-| 0x84DEF58E | 2728 | - | `ev04_8550` |
-| 0x86984BD7 | 2729 | - | `ev04_8650` |
-| 0x35786B8F | 2730 | - | `ev04_9950` |
-| 0x3CBAAD11 | 2731 | - | `ev04_5220` |
-| 0x73FB3BD6 | 2732 | - | `ev04_5250` |
-| 0xEF98A1F7 | 2733 | - | `ev05_0410` |
-| 0xC4B5F234 | 2734 | - | `ev05_0420` |
-| 0xF20EEC04 | 2735 | - | `ev05_0200` |
-| 0xE2FDFDB3 | 2736 | - | `ev05_3100` |
-| 0xE0BB43EA | 2737 | - | `ev05_3200` |
-| 0xE17929DD | 2738 | - | `ev05_3300` |
-| 0xE4363F58 | 2739 | - | `ev05_3400` |
-| 0x70FBFE85 | 2740 | - | `ev05_4800` |
-| 0x42CD9C07 | 2741 | - | `ev05_4820` |
-| 0x0D8C0AC0 (0xD8C0AC0) | 2742 | - | `ev05_4850` |
-| 0x713994B2 | 2743 | - | `ev05_4900` |
-| 0x83534C6F | 2744 | - | `ev05_9900` |
-| 0x4B8AC667 | 2745 | - | `ev05_9980` |
-| 0x9941CB1D | 2746 | - | `ev05_3450` |
-| 0x5C8A583D | 2747 | - | `ev05_2400` |
-| 0x5D48320A | 2748 | - | `ev05_2500` |
-| 0x5F0E8C53 | 2749 | - | `ev05_2600` |
-| 0xC5D01C36 | 2751 | - | `ev05_5200` |
-| 0x6FD9D4BD | 2752 | - | `ev05_7200` |
-| 0x6E1BBE8A | 2753 | - | `ev05_7300` |
-| 0x6B54A80F | 2754 | - | `ev05_7400` |
-| 0x343E1085 | 2755 | - | `ev05_8000` |
-| 0x06087207 (0x6087207) | 2756 | - | `ev05_8020` |
-| 0x5052D581 | 2757 | - | `ev05_8040` |
-| 0x6264B703 | 2758 | - | `ev05_8060` |
-| 0x35FC7AB2 | 2759 | - | `ev05_8100` |
-| 0x37BAC4EB | 2760 | - | `ev05_8200` |
-| 0x3678AEDC | 2761 | - | `ev05_8300` |
-| 0x3337B859 | 2762 | - | `ev05_8400` |
-| 0x32F5D26E | 2763 | - | `ev05_8500` |
-| 0x31710600 | 2764 | - | `ev05_8700` |
-| 0x3A2D413D | 2765 | - | `ev05_8800` |
-| 0x3BEF2B0A | 2766 | - | `ev05_8900` |
-| 0x8D401DD7 | 2767 | - | `ev05_9100` |
-| 0x8F06A38E | 2768 | - | `ev05_9200` |
-| 0x8EC4C9B9 | 2769 | - | `ev05_9300` |
-| 0x8A49B50B | 2770 | - | `ev05_9500` |
-| 0x82912658 | 2771 | - | `ev05_9800` |
-| 0xFE24B82A | 2772 | - | `ev05_9950` |
-| 0x5291F726 | 2773 | - | `ev05_9990` |
-| 0x1EFBCF19 | 2774 | - | `ev05_7950` |
-| 0x8B8BDF3C | 2775 | - | `ev05_9400` |
-| 0x749A9EAA | 2779 | - | `ev06_0200` |
-| 0x7558F49D | 2780 | - | `ev06_0300` |
-| 0x7017E218 | 2781 | - | `ev06_0400` |
-| 0x73933676 | 2782 | - | `ev06_0600` |
-| 0x6A880737 | 2783 | - | `ev06_0610` |
-| 0x41A554F4 | 2784 | - | `ev06_0620` |
-| 0x58BE65B5 | 2785 | - | `ev06_0630` |
-| 0x17FFF372 | 2786 | - | `ev06_0640` |
-| 0x0EE4C233 (0xEE4C233) | 2787 | - | `ev06_0650` |
-| 0x25C991F0 | 2788 | - | `ev06_0660` |
-| 0x72515C41 | 2789 | - | `ev06_0700` |
-| 0x790D1B7C | 2790 | - | `ev06_0800` |
-| 0x78CF714B | 2791 | - | `ev06_0900` |
-| 0xCE604796 | 2792 | - | `ev06_1100` |
-| 0xCDE493F8 | 2793 | - | `ev06_1300` |
-| 0xC8AB857D | 2794 | - | `ev06_1400` |
-| 0xCB2F5113 | 2795 | - | `ev06_1600` |
-| 0xCAED3B24 | 2796 | - | `ev06_1700` |
-| 0xC073162E | 2797 | - | `ev06_1900` |
-| 0xDD17824F | 2798 | - | `ev06_2000` |
-| 0xDF513C16 | 2799 | - | `ev06_2300` |
-| 0xDA1E2A93 | 2800 | - | `ev06_2400` |
-| 0xDBDC40A4 | 2801 | - | `ev06_2500` |
-| 0xD99AFEFD | 2802 | - | `ev06_2600` |
-| 0xD85894CA | 2803 | - | `ev06_2700` |
-| 0xD304D3F7 | 2804 | - | `ev06_2800` |
-| 0x65ABE52A | 2805 | - | `ev06_3000` |
-| 0x05C73EC1 (0x5C73EC1) | 2806 | - | `ev06_9900` |
-| 0xBFC64D0F | 2812 | - | `ev07_0200` |
-| 0xBE042738 | 2813 | - | `ev07_0300` |
-| 0xBB4B31BD | 2814 | - | `ev07_0400` |
-| 0xBA895B8A | 2815 | - | `ev07_0500` |
-| 0xB8CFE5D3 | 2816 | - | `ev07_0600` |
-| 0xB90D8FE4 | 2817 | - | `ev07_0700` |
-| 0xB251C8D9 | 2818 | - | `ev07_0800` |
-| 0xB393A2EE | 2819 | - | `ev07_0900` |
-| 0x04FEFE04 (0x4FEFE04) | 2820 | - | `ev07_1000` |
-| 0x053C9433 (0x53C9433) | 2821 | - | `ev07_1100` |
-| 0x077A2A6A (0x77A2A6A) | 2822 | - | `ev07_1200` |
-| 0x03F756D8 (0x3F756D8) | 2823 | - | `ev07_1400` |
-| 0x02353CEF (0x2353CEF) | 2824 | - | `ev07_1500` |
-| 0x7F42C8AA | 2825 | - | `ev07_1550` |
-| 0x007382B6 (0x7382B6) | 2826 | - | `ev07_1600` |
-| 0x01B1E881 (0x1B1E881) | 2827 | - | `ev07_1700` |
-| 0x164B51EA | 2828 | - | `ev07_2000` |
-| 0x17893BDD | 2829 | - | `ev07_2100` |
-| 0x140DEFB3 | 2830 | - | `ev07_2300` |
-| 0x10809301 | 2831 | - | `ev07_2500` |
-| 0x12C62D58 | 2832 | - | `ev07_2600` |
-| 0x1304476F | 2833 | - | `ev07_2700` |
-| 0x18580052 | 2834 | - | `ev07_2800` |
-| 0x199A6A65 | 2835 | - | `ev07_2900` |
-| 0xAEF7368F | 2836 | - | `ev07_3000` |
-| 0xAF355CB8 | 2837 | - | `ev07_3100` |
-| 0xD242A8FD | 2838 | - | `ev07_3150` |
-| 0xAD73E2E1 | 2839 | - | `ev07_3200` |
-| 0xD00416A4 | 2840 | - | `ev07_3250` |
-| 0xACB188D6 | 2841 | - | `ev07_3300` |
-| 0xA9FE9E53 | 2842 | - | `ev07_3400` |
-| 0x32E26401 | 2843 | - | `ev07_4100` |
-| 0x8B9C6953 | 2844 | - | `ev07_5000` |
-| 0x8A5E0364 | 2845 | - | `ev07_5100` |
-| 0x8818BD3D | 2846 | - | `ev07_5200` |
-| 0x89DAD70A | 2847 | - | `ev07_5300` |
-| 0x8C95C18F | 2848 | - | `ev07_5400` |
-| 0x8D57ABB8 | 2849 | - | `ev07_5500` |
-| 0x9929C6BD | 2850 | - | `ev07_6000` |
-| 0x98EBAC8A | 2851 | - | `ev07_6100` |
-| 0x9AAD12D3 | 2852 | - | `ev07_6200` |
-| 0x9B6F78E4 | 2853 | - | `ev07_6300` |
-| 0x9E206E61 | 2854 | - | `ev07_6400` |
-| 0xCE9BED64 | 2855 | - | `ev07_9900` |
-| 0x4E90FFDA | 2861 | - | `ev08_0200` |
-| 0x4F5295ED | 2862 | - | `ev08_0300` |
-| 0x4A1D8368 | 2863 | - | `ev08_0400` |
-| 0x376A772D | 2864 | - | `ev08_0450` |
-| 0x4BDFE95F | 2865 | - | `ev08_0500` |
-| 0x49995706 | 2866 | - | `ev08_0600` |
-| 0xF46A26E6 | 2867 | - | `ev08_1100` |
-| 0xF62C98BF | 2868 | - | `ev08_1200` |
-| 0xF7EEF288 | 2869 | - | `ev08_1300` |
-| 0xF2A1E40D | 2870 | - | `ev08_1400` |
-| 0xF3638E3A | 2871 | - | `ev08_1500` |
-| 0xF1253063 | 2872 | - | `ev08_1600` |
-| 0xF0E75A54 | 2873 | - | `ev08_1700` |
-| 0xFBBB1D69 | 2874 | - | `ev08_1800` |
-| 0xFA79775E | 2875 | - | `ev08_1900` |
-| 0x7ACADB86 | 2876 | - | `ev08_5000` |
-| 0x7B08B1B1 | 2877 | - | `ev08_5100` |
-| 0x794E0FE8 | 2878 | - | `ev08_5200` |
-| 0x788C65DF | 2879 | - | `ev08_5300` |
-| 0x7DC3735A | 2880 | - | `ev08_5400` |
-| 0x7E47A734 | 2881 | - | `ev08_5600` |
-| 0x7F85CD03 | 2882 | - | `ev08_5700` |
-| 0x74D98A3E | 2883 | - | `ev08_5800` |
-| 0x751BE009 | 2884 | - | `ev08_5900` |
-| 0x69BD1E5F | 2885 | - | `ev08_6100` |
-| 0x3FCD5FB1 | 2886 | - | `ev08_9900` |
-| 0xE90EB287 | 2887 | - | `ev08_2800` |
-| 0x5AEE92DF | 2888 | - | `ev08_3700` |
-| 0xC739AA66 | 2889 | - | `ev08_4700` |
-| 0x85CC2C7F | 2891 | - | `ev09_0200` |
-| 0x840E4648 | 2892 | - | `ev09_0300` |
-| 0x814150CD | 2893 | - | `ev09_0400` |
-| 0x80833AFA | 2894 | - | `ev09_0500` |
-| 0x885BA9A9 | 2895 | - | `ev09_0800` |
-| 0x3F36F543 | 2896 | - | `ev09_1100` |
-| 0x3D704B1A | 2897 | - | `ev09_1200` |
-| 0x3CB2212D | 2898 | - | `ev09_1300` |
-| 0x39FD37A8 | 2899 | - | `ev09_1400` |
-| 0x383F5D9F | 2900 | - | `ev09_1500` |
-| 0x3BBB89F1 | 2901 | - | `ev09_1700` |
-| 0x3125A4FB | 2902 | - | `ev09_1900` |
-| 0x1B9FC0A8 | 2903 | - | `ev09_7000` |
-| 0x181B14C6 | 2904 | - | `ev09_7200` |
-| 0x1C966874 | 2905 | - | `ev09_7400` |
-| 0x1D540243 | 2906 | - | `ev09_7500` |
-| 0x158C9110 | 2907 | - | `ev09_7800` |
-| 0xF4918C14 | 2908 | - | `ev09_9900` |
-| 0x05761C34 (0x5761C34) | 2914 | - | `ev10_0300` |
-| 0x00390AB1 (0x390AB1) | 2915 | - | `ev10_0400` |
-| 0x01FB6086 (0x1FB6086) | 2916 | - | `ev10_0500` |
-| 0x03BDDEDF (0x3BDDEDF) | 2917 | - | `ev10_0600` |
-| 0x027FB4E8 (0x27FB4E8) | 2918 | - | `ev10_0700` |
-| 0x0923F3D5 (0x923F3D5) | 2919 | - | `ev10_0800` |
-| 0x08E199E2 (0x8E199E2) | 2920 | - | `ev10_0900` |
-| 0xBF8CC508 | 2921 | - | `ev10_1000` |
-| 0xBE4EAF3F | 2922 | - | `ev10_1100` |
-| 0xBC081166 | 2923 | - | `ev10_1200` |
-| 0xBDCA7B51 | 2924 | - | `ev10_1300` |
-| 0xB8856DD4 | 2925 | - | `ev10_1400` |
-| 0xB94707E3 | 2926 | - | `ev10_1500` |
-| 0xBAC3D38D | 2927 | - | `ev10_1700` |
-| 0x225BFDB1 | 2928 | - | `ev10_6000` |
-| 0x5F2C09F4 | 2929 | - | `ev10_6050` |
-| 0x21DF29DF | 2930 | - | `ev10_6200` |
-| 0x2552556D | 2931 | - | `ev10_6400` |
-| 0x24903F5A | 2932 | - | `ev10_6500` |
-| 0x26D68103 | 2933 | - | `ev10_6600` |
-| 0x2714EB34 | 2934 | - | `ev10_6700` |
-| 0x9AE79AD4 | 2935 | - | `ev10_7000` |
-| 0x75E9D668 | 2936 | - | `ev10_9900` |
-| 0x34632EED | 2937 | - | `ev10_5600` |
-| 0x35A144DA | 2938 | - | `ev10_5700` |
-| 0x3EFD03E7 | 2939 | - | `ev10_5800` |
-| 0xCE2ACF91 | 2941 | - | `ev11_0300` |
-| 0xCB65D914 | 2942 | - | `ev11_0400` |
-| 0xFBB281FA | 2943 | - | `ev11_5000` |
-| 0xC923674D | 2944 | - | `ev11_0700` |
-| 0xC27F2070 | 2945 | - | `ev11_0800` |
-| 0x75127C9A | 2946 | - | `ev11_1100` |
-| 0x086588DF (0x86588DF) | 2947 | - | `ev11_1150` |
-| 0xFA70EBCD | 2948 | - | `ev11_5100` |
-| 0xBDCBF692 | 2949 | - | `ev11_1180` |
-| 0x7754C2C3 | 2950 | - | `ev11_1200` |
-| 0x0A233686 (0xA233686) | 2951 | - | `ev11_1250` |
-| 0xF8365594 | 2952 | - | `ev11_5200` |
-| 0x7696A8F4 | 2953 | - | `ev11_1300` |
-| 0x0BE15CB1 (0xBE15CB1) | 2954 | - | `ev11_1350` |
-| 0xF9F43FA3 | 2955 | - | `ev11_5300` |
-| 0x73D9BE71 | 2956 | - | `ev11_1400` |
-| 0x0EAE4A34 (0xEAE4A34) | 2957 | - | `ev11_1450` |
-| 0xFCBB2926 | 2958 | - | `ev11_5400` |
-| 0x721BD446 | 2959 | - | `ev11_1500` |
-| 0x0F6C2003 (0xF6C2003) | 2960 | - | `ev11_1550` |
-| 0xFD794311 | 2961 | - | `ev11_5500` |
-| 0x705D6A1F | 2962 | - | `ev11_1600` |
-| 0x0D2A9E5A (0xD2A9E5A) | 2963 | - | `ev11_1650` |
-| 0xFF3FFD48 | 2964 | - | `ev11_5600` |
-| 0x719F0028 | 2965 | - | `ev11_1700` |
-| 0x0CE8F46D (0xCE8F46D) | 2966 | - | `ev11_1750` |
-| 0xFEFD977F | 2967 | - | `ev11_5700` |
-| 0x7AC34715 | 2968 | - | `ev11_1800` |
-| 0x07B4B350 (0x7B4B350) | 2969 | - | `ev11_1850` |
-| 0xF5A1D042 | 2970 | - | `ev11_5800` |
-| 0x7B012D22 | 2971 | - | `ev11_1900` |
-| 0x0676D967 (0x676D967) | 2972 | - | `ev11_1950` |
-| 0xF463BA75 | 2973 | - | `ev11_5900` |
-| 0x6665B943 | 2974 | - | `ev11_2000` |
-| 0x67A7D374 | 2975 | - | `ev11_2100` |
-| 0xE9072E14 | 2976 | - | `ev11_6000` |
-| 0x616C119F | 2977 | - | `ev11_2400` |
-| 0x18969968 | 2978 | - | `ev11_2250` |
-| 0x60AE7BA8 | 2979 | - | `ev11_2500` |
-| 0x1C1BE5DA | 2980 | - | `ev11_2450` |
-| 0x6423071A | 2981 | - | `ev11_2300` |
-| 0x4B3A6951 | 2987 | - | `ev12_0100` |
-| 0x497CD708 | 2988 | - | `ev12_0200` |
-| 0xE0F1CBED | 2989 | - | `ev12_2000` |
-| 0x9FC081F1 | 2990 | - | `ev12_2350` |
-| 0x9A8F9774 | 2991 | - | `ev12_2450` |
-| 0x9B4DFD43 | 2992 | - | `ev12_2550` |
-| 0x598FC6BF | 2993 | - | `ev12_3100` |
-| 0x8DDEB3F2 | 3081 | - | `ev71_6400` |
-| 0x8C1CD9C5 | 3082 | - | `ev71_6500` |
-| 0x8E5A679C | 3083 | - | `ev71_6600` |
-| 0xDA9732D9 | 3084 | - | `ev70_1500` |
-| 0xD8D18C80 | 3085 | - | `ev70_1600` |
-| 0xD913E6B7 | 3086 | - | `ev70_1700` |
-| 0x50BB3EC8 | 3087 | - | `ev71_5080` |
-| 0x49A00F89 | 3088 | - | `ev71_5090` |
-| 0xADFAFAAB | 3089 | - | `ev71_0300` |
-| 0x9862B4C0 | 3090 | - | `ev71_5000` |
-| 0x81798581 | 3091 | - | `ev71_5010` |
-| 0xAA54D642 | 3092 | - | `ev71_5020` |
-| 0xB34FE703 | 3093 | - | `ev71_5030` |
-| 0xFC0E71C4 | 3094 | - | `ev71_5040` |
-| 0xE5154085 | 3095 | - | `ev71_5050` |
-| 0x8AD71B2E | 3096 | - | `ev71_6000` |
-| 0x8B157119 | 3097 | - | `ev71_6100` |
-| 0x8953CF40 | 3098 | - | `ev71_6200` |
-| 0x8891A577 | 3099 | - | `ev71_6300` |
-| 0x565EFD30 | 3100 | - | `ev12_3800` |
-| 0x9DA3F20F | 3101 | - | `ev26_6860` |
-| 0x2AB47F92 | 3102 | - | `ev44_7650` |
-| 0x7797528E | 3103 | - | `ev70_3100` |
-| 0x75D1ECD7 | 3104 | - | `ev70_3200` |
-| 0x741386E0 | 3105 | - | `ev70_3300` |
-| 0x715C9065 | 3106 | - | `ev70_3400` |
-| 0x709EFA52 | 3107 | - | `ev70_3500` |
-| 0xF48B06E6 | 3108 | - | `ev60_5100` |
-| 0xF6CDB8BF | 3109 | - | `ev60_5200` |
-| 0xF70FD288 | 3110 | - | `ev60_5300` |
-| 0xF240C40D | 3111 | - | `ev60_5400` |
-| 0xF382AE3A | 3112 | - | `ev60_5500` |
-| 0xF1C41063 | 3113 | - | `ev60_5600` |
-| 0xF0067A54 | 3114 | - | `ev60_5700` |
-| 0xFB5A3D69 | 3115 | - | `ev60_5800` |
-| 0xE63EA908 | 3116 | - | `ev60_6100` |
-| 0xE13701D4 | 3117 | - | `ev60_6500` |
-| 0xE371BF8D | 3118 | - | `ev60_6600` |
-| 0xE2B3D5BA | 3119 | - | `ev60_6700` |
-| 0xE9EF9287 | 3120 | - | `ev60_6800` |
-| 0xE82DF8B0 | 3121 | - | `ev60_6900` |
-| 0x5F40A45A | 3122 | - | `ev60_7000` |
-| 0x5E82CE6D | 3123 | - | `ev60_7100` |
-| 0x5CC47034 | 3124 | - | `ev60_7200` |
-| 0x21B38471 | 3125 | - | `ev60_7250` |
-| 0x5D061A03 | 3126 | - | `ev60_7300` |
-| 0x58490C86 | 3127 | - | `ev60_7400` |
-| 0x598B66B1 | 3128 | - | `ev60_7500` |
-| 0x5BCDD8E8 | 3129 | - | `ev60_7600` |
-| 0xDD9E9A05 | 3130 | - | `ev70_1100` |
-| 0xDFD8245C | 3131 | - | `ev70_1200` |
-| 0xDE1A4E6B | 3132 | - | `ev70_1300` |
-| 0xDB5558EE | 3133 | - | `ev70_1400` |
-| 0x5A0FB2DF | 3134 | - | `ev60_7700` |
-| 0x5153F5E2 | 3135 | - | `ev60_7800` |
-| 0x06E1DE3B (0x6E1DE3B) | 3136 | - | `ev60_8100` |
-| 0x04A76062 (0x4A76062) | 3137 | - | `ev60_8200` |
-| 0x05650A55 (0x5650A55) | 3138 | - | `ev60_8300` |
-| 0x0F1CB003 (0xF1CB003) | 3139 | - | `ev25_3550` |
-| 0x4D65AB1B | 3140 | - | `ev28_2920` |
-| 0xF3860E34 | 3141 | - | `ev12_1100` |
-| 0x44EB52DE | 3142 | - | `ev12_0800` |
+| 0x685DC425 | 2498 | Checks if the story scene ev01_0300 has been seen. | `ev01_0300` |
+| 0xB81B1F7E | 2499 | Checks if the story scene ev99_2100 has been seen. | `ev99_2100` |
+| 0xBA5DA127 | 2500 | Checks if the story scene ev99_2200 has been seen. | `ev99_2200` |
+| 0x6BD9104B | 2501 | Checks if the story scene ev01_0100 has been seen. | `ev01_0100` |
+| 0x64082BC4 | 2502 | Checks if the story scene ev01_0800 has been seen. | `ev01_0800` |
+| 0x65CA41F3 | 2503 | Checks if the story scene ev01_0900 has been seen. | `ev01_0900` |
+| 0x18BDB5B6 | 2504 | Checks if the story scene ev01_0950 has been seen. | `ev01_0950` |
+| 0xD2A71D19 | 2505 | Checks if the story scene ev01_1000 has been seen. | `ev01_1000` |
+| 0xAC543D32 | 2506 | Checks if the story scene ev01_1250 has been seen. | `ev01_1250` |
+| 0xD0E1A340 | 2507 | Checks if the story scene ev01_1300 has been seen. | `ev01_1300` |
+| 0xD46CDFF2 | 2508 | Checks if the story scene ev01_1500 has been seen. | `ev01_1500` |
+| 0xD62A61AB | 2509 | Checks if the story scene ev01_1600 has been seen. | `ev01_1600` |
+| 0xDCB44CA1 | 2510 | Checks if the story scene ev01_1800 has been seen. | `ev01_1800` |
+| 0xDD762696 | 2511 | Checks if the story scene ev01_1900 has been seen. | `ev01_1900` |
+| 0xC3966699 | 2512 | Checks if the story scene ev01_2200 has been seen. | `ev01_2200` |
+| 0xC2540CAE | 2513 | Checks if the story scene ev01_2300 has been seen. | `ev01_2300` |
+| 0xC6D9701C | 2514 | Checks if the story scene ev01_2500 has been seen. | `ev01_2500` |
+| 0xC49FCE45 | 2515 | Checks if the story scene ev01_2600 has been seen. | `ev01_2600` |
+| 0xCE01E34F | 2516 | Checks if the story scene ev01_2800 has been seen. | `ev01_2800` |
+| 0xCFC38978 | 2517 | Checks if the story scene ev01_2900 has been seen. | `ev01_2900` |
+| 0x796CBFA5 | 2518 | Checks if the story scene ev01_3100 has been seen. | `ev01_3100` |
+| 0x7B2A01FC | 2519 | Checks if the story scene ev01_3200 has been seen. | `ev01_3200` |
+| 0x7AE86BCB | 2520 | Checks if the story scene ev01_3300 has been seen. | `ev01_3300` |
+| 0x7FA77D4E | 2521 | Checks if the story scene ev01_3400 has been seen. | `ev01_3400` |
+| 0x7E651779 | 2522 | Checks if the story scene ev01_3500 has been seen. | `ev01_3500` |
+| 0x7C23A920 | 2523 | Checks if the story scene ev01_3600 has been seen. | `ev01_3600` |
+| 0x7DE1C317 | 2524 | Checks if the story scene ev01_3700 has been seen. | `ev01_3700` |
+| 0xE579ED2B | 2525 | Checks if the story scene ev01_4000 has been seen. | `ev01_4000` |
+| 0xE4BB871C | 2526 | Checks if the story scene ev01_4100 has been seen. | `ev01_4100` |
+| 0xE6FD3945 | 2527 | Checks if the story scene ev01_4200 has been seen. | `ev01_4200` |
+| 0xE73F5372 | 2528 | Checks if the story scene ev01_4300 has been seen. | `ev01_4300` |
+| 0xE3B22FC0 | 2529 | Checks if the story scene ev01_4500 has been seen. | `ev01_4500` |
+| 0xE1F49199 | 2530 | Checks if the story scene ev01_4600 has been seen. | `ev01_4600` |
+| 0xE036FBAE | 2531 | Checks if the story scene ev01_4700 has been seen. | `ev01_4700` |
+| 0xEB6ABC93 | 2532 | Checks if the story scene ev01_4800 has been seen. | `ev01_4800` |
+| 0xEAA8D6A4 | 2533 | Checks if the story scene ev01_4900 has been seen. | `ev01_4900` |
+| 0x5DC58A4E | 2534 | Checks if the story scene ev01_5000 has been seen. | `ev01_5000` |
+| 0x5C07E079 | 2535 | Checks if the story scene ev01_5100 has been seen. | `ev01_5100` |
+| 0x5E415E20 | 2536 | Checks if the story scene ev01_5200 has been seen. | `ev01_5200` |
+| 0x5B0E48A5 | 2537 | Checks if the story scene ev01_5500 has been seen. | `ev01_5500` |
+| 0x18C20E79 | 2538 | Checks if the story scene ev01_9900 has been seen. | `ev01_9900` |
+| 0x57FC2371 | 2539 | Checks if the story scene ev01_0920 has been seen. | `ev01_0920` |
+| 0xE27045F7 | 2540 | Checks if the story scene ev01_4400 has been seen. | `ev01_4400` |
+| 0x01545D65 (0x1545D65) | 2541 | Checks if the story scene ev01_3650 has been seen. | `ev01_3650` |
+| 0xEF0BDCBC | 2544 | Checks if the story scene ev02_0200 has been seen. | `ev02_0200` |
+| 0x927C28F9 | 2545 | Checks if the story scene ev02_0250 has been seen. | `ev02_0250` |
+| 0xEEC9B68B | 2546 | Checks if the story scene ev02_0300 has been seen. | `ev02_0300` |
+| 0xEB86A00E | 2547 | Checks if the story scene ev02_0400 has been seen. | `ev02_0400` |
+| 0xE8027460 | 2548 | Checks if the story scene ev02_0600 has been seen. | `ev02_0600` |
+| 0xE9C01E57 | 2549 | Checks if the story scene ev02_0700 has been seen. | `ev02_0700` |
+| 0xE29C596A | 2550 | Checks if the story scene ev02_0800 has been seen. | `ev02_0800` |
+| 0xE35E335D | 2551 | Checks if the story scene ev02_0900 has been seen. | `ev02_0900` |
+| 0x55F10580 | 2552 | Checks if the story scene ev02_1100 has been seen. | `ev02_1100` |
+| 0x57B7BBD9 | 2553 | Checks if the story scene ev02_1200 has been seen. | `ev02_1200` |
+| 0x5675D1EE | 2554 | Checks if the story scene ev02_1300 has been seen. | `ev02_1300` |
+| 0x533AC76B | 2555 | Checks if the story scene ev02_1400 has been seen. | `ev02_1400` |
+| 0x52F8AD5C | 2556 | Checks if the story scene ev02_1500 has been seen. | `ev02_1500` |
+| 0x517C7932 | 2557 | Checks if the story scene ev02_1700 has been seen. | `ev02_1700` |
+| 0x48674873 | 2558 | Checks if the story scene ev02_1710 has been seen. | `ev02_1710` |
+| 0x420BBCEB | 2559 | Checks if the story scene ev02_2600 has been seen. | `ev02_2600` |
+| 0x3F7C48AE | 2560 | Checks if the story scene ev02_2650 has been seen. | `ev02_2650` |
+| 0x9E567CD7 | 2561 | Checks if the story scene ev02_9900 has been seen. | `ev02_9900` |
+| 0xE8B5D423 | 2562 | Checks if the story scene ev25_4100 has been seen. | `ev25_4100` |
+| 0x5009B346 | 2563 | Checks if the story scene ev25_5100 has been seen. | `ev25_5100` |
+| 0x2E4D332E | 2564 | Checks if the story scene ev02_1450 has been seen. | `ev02_1450` |
+| 0xD8D52C8E | 2567 | Checks if the story scene ev02_5200 has been seen. | `ev02_5200` |
+| 0xEAE34E0C | 2568 | Checks if the story scene ev02_5220 has been seen. | `ev02_5220` |
+| 0xA5A2D8CB | 2569 | Checks if the story scene ev02_5250 has been seen. | `ev02_5250` |
+| 0xD91746B9 | 2570 | Checks if the story scene ev02_5300 has been seen. | `ev02_5300` |
+| 0xDC58503C | 2571 | Checks if the story scene ev02_5400 has been seen. | `ev02_5400` |
+| 0xDD9A3A0B | 2572 | Checks if the story scene ev02_5500 has been seen. | `ev02_5500` |
+| 0xDFDC8452 | 2573 | Checks if the story scene ev02_5600 has been seen. | `ev02_5600` |
+| 0xDE1EEE65 | 2574 | Checks if the story scene ev02_5700 has been seen. | `ev02_5700` |
+| 0xA3691A20 | 2575 | Checks if the story scene ev02_5750 has been seen. | `ev02_5750` |
+| 0xD542A958 | 2576 | Checks if the story scene ev02_5800 has been seen. | `ev02_5800` |
+| 0xD480C36F | 2577 | Checks if the story scene ev02_5900 has been seen. | `ev02_5900` |
+| 0xC9E4570E | 2578 | Checks if the story scene ev02_6000 has been seen. | `ev02_6000` |
+| 0xC8263D39 | 2579 | Checks if the story scene ev02_6100 has been seen. | `ev02_6100` |
+| 0xB551C97C | 2580 | Checks if the story scene ev02_6150 has been seen. | `ev02_6150` |
+| 0xCA608360 | 2581 | Checks if the story scene ev02_6200 has been seen. | `ev02_6200` |
+| 0xCBA2E957 | 2582 | Checks if the story scene ev02_6300 has been seen. | `ev02_6300` |
+| 0xCEEDFFD2 | 2583 | Checks if the story scene ev02_6400 has been seen. | `ev02_6400` |
+| 0xCF2F95E5 | 2584 | Checks if the story scene ev02_6500 has been seen. | `ev02_6500` |
+| 0xCD692BBC | 2585 | Checks if the story scene ev02_6600 has been seen. | `ev02_6600` |
+| 0xCCAB418B | 2586 | Checks if the story scene ev02_6700 has been seen. | `ev02_6700` |
+| 0xC7F706B6 | 2587 | Checks if the story scene ev02_6800 has been seen. | `ev02_6800` |
+| 0x7158306B | 2588 | Checks if the story scene ev02_7000 has been seen. | `ev02_7000` |
+| 0x72DCE405 | 2589 | Checks if the story scene ev02_7200 has been seen. | `ev02_7200` |
+| 0x765198B7 | 2590 | Checks if the story scene ev02_7400 has been seen. | `ev02_7400` |
+| 0xE3218892 | 2591 | Checks if the story scene ev02_9950 has been seen. | `ev02_9950` |
+| 0xB39A0B97 | 2592 | Checks if the story scene ev02_6450 has been seen. | `ev02_6450` |
+| 0xA0EDCE4E | 2593 | Checks if the story scene ev02_5550 has been seen. | `ev02_5550` |
+| 0x24570F19 | 2597 | Checks if the story scene ev03_0200 has been seen. | `ev03_0200` |
+| 0x5920FB5C | 2598 | Checks if the story scene ev03_0250 has been seen. | `ev03_0250` |
+| 0x2595652E | 2599 | Checks if the story scene ev03_0300 has been seen. | `ev03_0300` |
+| 0x20DA73AB | 2600 | Checks if the story scene ev03_0400 has been seen. | `ev03_0400` |
+| 0x2118199C | 2601 | Checks if the story scene ev03_0500 has been seen. | `ev03_0500` |
+| 0x235EA7C5 | 2602 | Checks if the story scene ev03_0600 has been seen. | `ev03_0600` |
+| 0x229CCDF2 | 2603 | Checks if the story scene ev03_0700 has been seen. | `ev03_0700` |
+| 0x29C08ACF | 2604 | Checks if the story scene ev03_0800 has been seen. | `ev03_0800` |
+| 0x2802E0F8 | 2605 | Checks if the story scene ev03_0900 has been seen. | `ev03_0900` |
+| 0x9F6FBC12 | 2606 | Checks if the story scene ev03_1000 has been seen. | `ev03_1000` |
+| 0x9CEB687C | 2607 | Checks if the story scene ev03_1200 has been seen. | `ev03_1200` |
+| 0x9D29024B | 2608 | Checks if the story scene ev03_1300 has been seen. | `ev03_1300` |
+| 0x986614CE | 2609 | Checks if the story scene ev03_1400 has been seen. | `ev03_1400` |
+| 0x99A47EF9 | 2610 | Checks if the story scene ev03_1500 has been seen. | `ev03_1500` |
+| 0x9BE2C0A0 | 2611 | Checks if the story scene ev03_1600 has been seen. | `ev03_1600` |
+| 0x9A20AA97 | 2612 | Checks if the story scene ev03_1700 has been seen. | `ev03_1700` |
+| 0x917CEDAA | 2613 | Checks if the story scene ev03_1800 has been seen. | `ev03_1800` |
+| 0x90BE879D | 2614 | Checks if the story scene ev03_1900 has been seen. | `ev03_1900` |
+| 0x8C1879CB | 2615 | Checks if the story scene ev03_2100 has been seen. | `ev03_2100` |
+| 0x8E5EC792 | 2616 | Checks if the story scene ev03_2200 has been seen. | `ev03_2200` |
+| 0x8F9CADA5 | 2617 | Checks if the story scene ev03_2300 has been seen. | `ev03_2300` |
+| 0x8AD3BB20 | 2618 | Checks if the story scene ev03_2400 has been seen. | `ev03_2400` |
+| 0x8B11D117 | 2619 | Checks if the story scene ev03_2500 has been seen. | `ev03_2500` |
+| 0x89576F4E | 2620 | Checks if the story scene ev03_2600 has been seen. | `ev03_2600` |
+| 0x820B2873 | 2621 | Checks if the story scene ev03_2900 has been seen. | `ev03_2900` |
+| 0xFF7CDC36 | 2622 | Checks if the story scene ev03_2950 has been seen. | `ev03_2950` |
+| 0xAAF7F279 | 2623 | Checks if the story scene ev03_4300 has been seen. | `ev03_4300` |
+| 0xADFE5AA5 | 2624 | Checks if the story scene ev03_4700 has been seen. | `ev03_4700` |
+| 0xA6A21D98 | 2625 | Checks if the story scene ev03_4800 has been seen. | `ev03_4800` |
+| 0x550AAF72 | 2626 | Checks if the story scene ev03_9900 has been seen. | `ev03_9900` |
+| 0x1389FF2B | 2632 | Checks if the story scene ev03_5200 has been seen. | `ev03_5200` |
+| 0x124B951C | 2633 | Checks if the story scene ev03_5300 has been seen. | `ev03_5300` |
+| 0x17048399 | 2634 | Checks if the story scene ev03_5400 has been seen. | `ev03_5400` |
+| 0x16C6E9AE | 2635 | Checks if the story scene ev03_5500 has been seen. | `ev03_5500` |
+| 0x148057F7 | 2636 | Checks if the story scene ev03_5600 has been seen. | `ev03_5600` |
+| 0x15423DC0 | 2637 | Checks if the story scene ev03_5700 has been seen. | `ev03_5700` |
+| 0x1E1E7AFD | 2638 | Checks if the story scene ev03_5800 has been seen. | `ev03_5800` |
+| 0x1FDC10CA | 2639 | Checks if the story scene ev03_5900 has been seen. | `ev03_5900` |
+| 0x02B884AB (0x2B884AB) | 2640 | Checks if the story scene ev03_6000 has been seen. | `ev03_6000` |
+| 0x037AEE9C (0x37AEE9C) | 2641 | Checks if the story scene ev03_6100 has been seen. | `ev03_6100` |
+| 0x013C50C5 (0x13C50C5) | 2642 | Checks if the story scene ev03_6200 has been seen. | `ev03_6200` |
+| 0x00FE3AF2 (0xFE3AF2) | 2643 | Checks if the story scene ev03_6300 has been seen. | `ev03_6300` |
+| 0x05B12C77 (0x5B12C77) | 2644 | Checks if the story scene ev03_6400 has been seen. | `ev03_6400` |
+| 0x0635F819 (0x635F819) | 2645 | Checks if the story scene ev03_6600 has been seen. | `ev03_6600` |
+| 0x0CABD513 (0xCABD513) | 2646 | Checks if the story scene ev03_6800 has been seen. | `ev03_6800` |
+| 0x0D69BF24 (0xD69BF24) | 2647 | Checks if the story scene ev03_6900 has been seen. | `ev03_6900` |
+| 0xBA04E3CE | 2648 | Checks if the story scene ev03_7000 has been seen. | `ev03_7000` |
+| 0xBBC689F9 | 2649 | Checks if the story scene ev03_7100 has been seen. | `ev03_7100` |
+| 0xB98037A0 | 2650 | Checks if the story scene ev03_7200 has been seen. | `ev03_7200` |
+| 0xB8425D97 | 2651 | Checks if the story scene ev03_7300 has been seen. | `ev03_7300` |
+| 0xBD0D4B12 | 2652 | Checks if the story scene ev03_7400 has been seen. | `ev03_7400` |
+| 0xC1B8D560 | 2653 | Checks if the story scene ev03_7550 has been seen. | `ev03_7550` |
+| 0x7416AB2D | 2654 | Checks if the story scene ev03_7580 has been seen. | `ev03_7580` |
+| 0xBE899F7C | 2655 | Checks if the story scene ev03_7600 has been seen. | `ev03_7600` |
+| 0xBF4BF54B | 2656 | Checks if the story scene ev03_7700 has been seen. | `ev03_7700` |
+| 0xB417B276 | 2657 | Checks if the story scene ev03_7800 has been seen. | `ev03_7800` |
+| 0xB5D5D841 | 2658 | Checks if the story scene ev03_7900 has been seen. | `ev03_7900` |
+| 0xE267F398 | 2659 | Checks if the story scene ev03_8000 has been seen. | `ev03_8000` |
+| 0xE3A599AF | 2660 | Checks if the story scene ev03_8100 has been seen. | `ev03_8100` |
+| 0xE1E327F6 | 2661 | Checks if the story scene ev03_8200 has been seen. | `ev03_8200` |
+| 0xE0214DC1 | 2662 | Checks if the story scene ev03_8300 has been seen. | `ev03_8300` |
+| 0xE56E5B44 | 2663 | Checks if the story scene ev03_8400 has been seen. | `ev03_8400` |
+| 0xE6EA8F2A | 2664 | Checks if the story scene ev03_8600 has been seen. | `ev03_8600` |
+| 0xE728E51D | 2665 | Checks if the story scene ev03_8700 has been seen. | `ev03_8700` |
+| 0xEC74A220 | 2666 | Checks if the story scene ev03_8800 has been seen. | `ev03_8800` |
+| 0x5ADB94FD | 2667 | Checks if the story scene ev03_9000 has been seen. | `ev03_9000` |
+| 0x287D5B37 | 2668 | Checks if the story scene ev03_9950 has been seen. | `ev03_9950` |
+| 0x63698EB8 | 2669 | Checks if the story scene ev03_5850 has been seen. | `ev03_5850` |
+| 0x39523FA1 | 2674 | Checks if the story scene ev04_0200 has been seen. | `ev04_0200` |
+| 0x38905596 | 2675 | Checks if the story scene ev04_0300 has been seen. | `ev04_0300` |
+| 0x3DDF4313 | 2676 | Checks if the story scene ev04_0400 has been seen. | `ev04_0400` |
+| 0x3E5B977D | 2677 | Checks if the story scene ev04_0600 has been seen. | `ev04_0600` |
+| 0x0C6DF5FF (0xC6DF5FF) | 2678 | Checks if the story scene ev04_0620 has been seen. | `ev04_0620` |
+| 0x432C6338 | 2679 | Checks if the story scene ev04_0650 has been seen. | `ev04_0650` |
+| 0xF6821D75 | 2680 | Checks if the story scene ev04_0680 has been seen. | `ev04_0680` |
+| 0x3F99FD4A | 2681 | Checks if the story scene ev04_0700 has been seen. | `ev04_0700` |
+| 0x34C5BA77 | 2682 | Checks if the story scene ev04_0800 has been seen. | `ev04_0800` |
+| 0x3507D040 | 2683 | Checks if the story scene ev04_0900 has been seen. | `ev04_0900` |
+| 0x826A8CAA | 2684 | Checks if the story scene ev04_1000 has been seen. | `ev04_1000` |
+| 0x81EE58C4 | 2685 | Checks if the story scene ev04_1200 has been seen. | `ev04_1200` |
+| 0x802C32F3 | 2686 | Checks if the story scene ev04_1300 has been seen. | `ev04_1300` |
+| 0x85632476 | 2687 | Checks if the story scene ev04_1400 has been seen. | `ev04_1400` |
+| 0x9C781537 | 2688 | Checks if the story scene ev04_1410 has been seen. | `ev04_1410` |
+| 0xB75546F4 | 2689 | Checks if the story scene ev04_1420 has been seen. | `ev04_1420` |
+| 0xAE4E77B5 | 2690 | Checks if the story scene ev04_1430 has been seen. | `ev04_1430` |
+| 0x84A14E41 | 2691 | Checks if the story scene ev04_1500 has been seen. | `ev04_1500` |
+| 0x86E7F018 | 2692 | Checks if the story scene ev04_1600 has been seen. | `ev04_1600` |
+| 0x90DF2344 | 2693 | Checks if the story scene ev04_2000 has been seen. | `ev04_2000` |
+| 0x911D4973 | 2694 | Checks if the story scene ev04_2100 has been seen. | `ev04_2100` |
+| 0x92999D1D | 2695 | Checks if the story scene ev04_2300 has been seen. | `ev04_2300` |
+| 0xEFEE6958 | 2696 | Checks if the story scene ev04_2350 has been seen. | `ev04_2350` |
+| 0x97D68B98 | 2697 | Checks if the story scene ev04_2400 has been seen. | `ev04_2400` |
+| 0xEAA17FDD | 2698 | Checks if the story scene ev04_2450 has been seen. | `ev04_2450` |
+| 0x2EA886CA | 2699 | Checks if the story scene ev04_3500 has been seen. | `ev04_3500` |
+| 0x480F9FCA | 2700 | Checks if the story scene ev04_9900 has been seen. | `ev04_9900` |
+| 0x87259A2F | 2701 | Checks if the story scene ev04_1700 has been seen. | `ev04_1700` |
+| 0x0E8CCF93 (0xE8CCF93) | 2704 | Checks if the story scene ev04_5200 has been seen. | `ev04_5200` |
+| 0x0F4EA5A4 (0xF4EA5A4) | 2705 | Checks if the story scene ev04_5300 has been seen. | `ev04_5300` |
+| 0x031B4A45 (0x31B4A45) | 2706 | Checks if the story scene ev04_5800 has been seen. | `ev04_5800` |
+| 0x1E7FDE24 | 2707 | Checks if the story scene ev04_6100 has been seen. | `ev04_6100` |
+| 0x1C39607D | 2708 | Checks if the story scene ev04_6200 has been seen. | `ev04_6200` |
+| 0x1DFB0A4A | 2709 | Checks if the story scene ev04_6300 has been seen. | `ev04_6300` |
+| 0x18B41CCF | 2710 | Checks if the story scene ev04_6400 has been seen. | `ev04_6400` |
+| 0x197676F8 | 2711 | Checks if the story scene ev04_6500 has been seen. | `ev04_6500` |
+| 0x640182BD | 2712 | Checks if the story scene ev04_6550 has been seen. | `ev04_6550` |
+| 0x1B30C8A1 | 2713 | Checks if the story scene ev04_6600 has been seen. | `ev04_6600` |
+| 0x1AF2A296 | 2714 | Checks if the story scene ev04_6700 has been seen. | `ev04_6700` |
+| 0x11AEE5AB | 2715 | Checks if the story scene ev04_6800 has been seen. | `ev04_6800` |
+| 0xA6C3B941 | 2716 | Checks if the story scene ev04_7100 has been seen. | `ev04_7100` |
+| 0xA4850718 | 2717 | Checks if the story scene ev04_7200 has been seen. | `ev04_7200` |
+| 0xA5476D2F | 2718 | Checks if the story scene ev04_7300 has been seen. | `ev04_7300` |
+| 0xD830996A | 2719 | Checks if the story scene ev04_7350 has been seen. | `ev04_7350` |
+| 0xA0087BAA | 2720 | Checks if the story scene ev04_7400 has been seen. | `ev04_7400` |
+| 0xA1CA119D | 2721 | Checks if the story scene ev04_7500 has been seen. | `ev04_7500` |
+| 0xA38CAFC4 | 2722 | Checks if the story scene ev04_7600 has been seen. | `ev04_7600` |
+| 0xA24EC5F3 | 2723 | Checks if the story scene ev04_7700 has been seen. | `ev04_7700` |
+| 0x83D75D52 | 2724 | Checks if the story scene ev04_8150 has been seen. | `ev04_8150` |
+| 0x8191E30B | 2725 | Checks if the story scene ev04_8250 has been seen. | `ev04_8250` |
+| 0x8053893C | 2726 | Checks if the story scene ev04_8350 has been seen. | `ev04_8350` |
+| 0x851C9FB9 | 2727 | Checks if the story scene ev04_8450 has been seen. | `ev04_8450` |
+| 0x84DEF58E | 2728 | Checks if the story scene ev04_8550 has been seen. | `ev04_8550` |
+| 0x86984BD7 | 2729 | Checks if the story scene ev04_8650 has been seen. | `ev04_8650` |
+| 0x35786B8F | 2730 | Checks if the story scene ev04_9950 has been seen. | `ev04_9950` |
+| 0x3CBAAD11 | 2731 | Checks if the story scene ev04_5220 has been seen. | `ev04_5220` |
+| 0x73FB3BD6 | 2732 | Checks if the story scene ev04_5250 has been seen. | `ev04_5250` |
+| 0xEF98A1F7 | 2733 | Checks if the story scene ev05_0410 has been seen. | `ev05_0410` |
+| 0xC4B5F234 | 2734 | Checks if the story scene ev05_0420 has been seen. | `ev05_0420` |
+| 0xF20EEC04 | 2735 | Checks if the story scene ev05_0200 has been seen. | `ev05_0200` |
+| 0xE2FDFDB3 | 2736 | Checks if the story scene ev05_3100 has been seen. | `ev05_3100` |
+| 0xE0BB43EA | 2737 | Checks if the story scene ev05_3200 has been seen. | `ev05_3200` |
+| 0xE17929DD | 2738 | Checks if the story scene ev05_3300 has been seen. | `ev05_3300` |
+| 0xE4363F58 | 2739 | Checks if the story scene ev05_3400 has been seen. | `ev05_3400` |
+| 0x70FBFE85 | 2740 | Checks if the story scene ev05_4800 has been seen. | `ev05_4800` |
+| 0x42CD9C07 | 2741 | Checks if the story scene ev05_4820 has been seen. | `ev05_4820` |
+| 0x0D8C0AC0 (0xD8C0AC0) | 2742 | Checks if the story scene ev05_4850 has been seen. | `ev05_4850` |
+| 0x713994B2 | 2743 | Checks if the story scene ev05_4900 has been seen. | `ev05_4900` |
+| 0x83534C6F | 2744 | Checks if the story scene ev05_9900 has been seen. | `ev05_9900` |
+| 0x4B8AC667 | 2745 | Checks if the story scene ev05_9980 has been seen. | `ev05_9980` |
+| 0x9941CB1D | 2746 | Checks if the story scene ev05_3450 has been seen. | `ev05_3450` |
+| 0x5C8A583D | 2747 | Checks if the story scene ev05_2400 has been seen. | `ev05_2400` |
+| 0x5D48320A | 2748 | Checks if the story scene ev05_2500 has been seen. | `ev05_2500` |
+| 0x5F0E8C53 | 2749 | Checks if the story scene ev05_2600 has been seen. | `ev05_2600` |
+| 0xC5D01C36 | 2751 | Checks if the story scene ev05_5200 has been seen. | `ev05_5200` |
+| 0x6FD9D4BD | 2752 | Checks if the story scene ev05_7200 has been seen. | `ev05_7200` |
+| 0x6E1BBE8A | 2753 | Checks if the story scene ev05_7300 has been seen. | `ev05_7300` |
+| 0x6B54A80F | 2754 | Checks if the story scene ev05_7400 has been seen. | `ev05_7400` |
+| 0x343E1085 | 2755 | Checks if the story scene ev05_8000 has been seen. | `ev05_8000` |
+| 0x06087207 (0x6087207) | 2756 | Checks if the story scene ev05_8020 has been seen. | `ev05_8020` |
+| 0x5052D581 | 2757 | Checks if the story scene ev05_8040 has been seen. | `ev05_8040` |
+| 0x6264B703 | 2758 | Checks if the story scene ev05_8060 has been seen. | `ev05_8060` |
+| 0x35FC7AB2 | 2759 | Checks if the story scene ev05_8100 has been seen. | `ev05_8100` |
+| 0x37BAC4EB | 2760 | Checks if the story scene ev05_8200 has been seen. | `ev05_8200` |
+| 0x3678AEDC | 2761 | Checks if the story scene ev05_8300 has been seen. | `ev05_8300` |
+| 0x3337B859 | 2762 | Checks if the story scene ev05_8400 has been seen. | `ev05_8400` |
+| 0x32F5D26E | 2763 | Checks if the story scene ev05_8500 has been seen. | `ev05_8500` |
+| 0x31710600 | 2764 | Checks if the story scene ev05_8700 has been seen. | `ev05_8700` |
+| 0x3A2D413D | 2765 | Checks if the story scene ev05_8800 has been seen. | `ev05_8800` |
+| 0x3BEF2B0A | 2766 | Checks if the story scene ev05_8900 has been seen. | `ev05_8900` |
+| 0x8D401DD7 | 2767 | Checks if the story scene ev05_9100 has been seen. | `ev05_9100` |
+| 0x8F06A38E | 2768 | Checks if the story scene ev05_9200 has been seen. | `ev05_9200` |
+| 0x8EC4C9B9 | 2769 | Checks if the story scene ev05_9300 has been seen. | `ev05_9300` |
+| 0x8A49B50B | 2770 | Checks if the story scene ev05_9500 has been seen. | `ev05_9500` |
+| 0x82912658 | 2771 | Checks if the story scene ev05_9800 has been seen. | `ev05_9800` |
+| 0xFE24B82A | 2772 | Checks if the story scene ev05_9950 has been seen. | `ev05_9950` |
+| 0x5291F726 | 2773 | Checks if the story scene ev05_9990 has been seen. | `ev05_9990` |
+| 0x1EFBCF19 | 2774 | Checks if the story scene ev05_7950 has been seen. | `ev05_7950` |
+| 0x8B8BDF3C | 2775 | Checks if the story scene ev05_9400 has been seen. | `ev05_9400` |
+| 0x749A9EAA | 2779 | Checks if the story scene ev06_0200 has been seen. | `ev06_0200` |
+| 0x7558F49D | 2780 | Checks if the story scene ev06_0300 has been seen. | `ev06_0300` |
+| 0x7017E218 | 2781 | Checks if the story scene ev06_0400 has been seen. | `ev06_0400` |
+| 0x73933676 | 2782 | Checks if the story scene ev06_0600 has been seen. | `ev06_0600` |
+| 0x6A880737 | 2783 | Checks if the story scene ev06_0610 has been seen. | `ev06_0610` |
+| 0x41A554F4 | 2784 | Checks if the story scene ev06_0620 has been seen. | `ev06_0620` |
+| 0x58BE65B5 | 2785 | Checks if the story scene ev06_0630 has been seen. | `ev06_0630` |
+| 0x17FFF372 | 2786 | Checks if the story scene ev06_0640 has been seen. | `ev06_0640` |
+| 0x0EE4C233 (0xEE4C233) | 2787 | Checks if the story scene ev06_0650 has been seen. | `ev06_0650` |
+| 0x25C991F0 | 2788 | Checks if the story scene ev06_0660 has been seen. | `ev06_0660` |
+| 0x72515C41 | 2789 | Checks if the story scene ev06_0700 has been seen. | `ev06_0700` |
+| 0x790D1B7C | 2790 | Checks if the story scene ev06_0800 has been seen. | `ev06_0800` |
+| 0x78CF714B | 2791 | Checks if the story scene ev06_0900 has been seen. | `ev06_0900` |
+| 0xCE604796 | 2792 | Checks if the story scene ev06_1100 has been seen. | `ev06_1100` |
+| 0xCDE493F8 | 2793 | Checks if the story scene ev06_1300 has been seen. | `ev06_1300` |
+| 0xC8AB857D | 2794 | Checks if the story scene ev06_1400 has been seen. | `ev06_1400` |
+| 0xCB2F5113 | 2795 | Checks if the story scene ev06_1600 has been seen. | `ev06_1600` |
+| 0xCAED3B24 | 2796 | Checks if the story scene ev06_1700 has been seen. | `ev06_1700` |
+| 0xC073162E | 2797 | Checks if the story scene ev06_1900 has been seen. | `ev06_1900` |
+| 0xDD17824F | 2798 | Checks if the story scene ev06_2000 has been seen. | `ev06_2000` |
+| 0xDF513C16 | 2799 | Checks if the story scene ev06_2300 has been seen. | `ev06_2300` |
+| 0xDA1E2A93 | 2800 | Checks if the story scene ev06_2400 has been seen. | `ev06_2400` |
+| 0xDBDC40A4 | 2801 | Checks if the story scene ev06_2500 has been seen. | `ev06_2500` |
+| 0xD99AFEFD | 2802 | Checks if the story scene ev06_2600 has been seen. | `ev06_2600` |
+| 0xD85894CA | 2803 | Checks if the story scene ev06_2700 has been seen. | `ev06_2700` |
+| 0xD304D3F7 | 2804 | Checks if the story scene ev06_2800 has been seen. | `ev06_2800` |
+| 0x65ABE52A | 2805 | Checks if the story scene ev06_3000 has been seen. | `ev06_3000` |
+| 0x05C73EC1 (0x5C73EC1) | 2806 | Checks if the story scene ev06_9900 has been seen. | `ev06_9900` |
+| 0xBFC64D0F | 2812 | Checks if the story scene ev07_0200 has been seen. | `ev07_0200` |
+| 0xBE042738 | 2813 | Checks if the story scene ev07_0300 has been seen. | `ev07_0300` |
+| 0xBB4B31BD | 2814 | Checks if the story scene ev07_0400 has been seen. | `ev07_0400` |
+| 0xBA895B8A | 2815 | Checks if the story scene ev07_0500 has been seen. | `ev07_0500` |
+| 0xB8CFE5D3 | 2816 | Checks if the story scene ev07_0600 has been seen. | `ev07_0600` |
+| 0xB90D8FE4 | 2817 | Checks if the story scene ev07_0700 has been seen. | `ev07_0700` |
+| 0xB251C8D9 | 2818 | Checks if the story scene ev07_0800 has been seen. | `ev07_0800` |
+| 0xB393A2EE | 2819 | Checks if the story scene ev07_0900 has been seen. | `ev07_0900` |
+| 0x04FEFE04 (0x4FEFE04) | 2820 | Checks if the story scene ev07_1000 has been seen. | `ev07_1000` |
+| 0x053C9433 (0x53C9433) | 2821 | Checks if the story scene ev07_1100 has been seen. | `ev07_1100` |
+| 0x077A2A6A (0x77A2A6A) | 2822 | Checks if the story scene ev07_1200 has been seen. | `ev07_1200` |
+| 0x03F756D8 (0x3F756D8) | 2823 | Checks if the story scene ev07_1400 has been seen. | `ev07_1400` |
+| 0x02353CEF (0x2353CEF) | 2824 | Checks if the story scene ev07_1500 has been seen. | `ev07_1500` |
+| 0x7F42C8AA | 2825 | Checks if the story scene ev07_1550 has been seen. | `ev07_1550` |
+| 0x007382B6 (0x7382B6) | 2826 | Checks if the story scene ev07_1600 has been seen. | `ev07_1600` |
+| 0x01B1E881 (0x1B1E881) | 2827 | Checks if the story scene ev07_1700 has been seen. | `ev07_1700` |
+| 0x164B51EA | 2828 | Checks if the story scene ev07_2000 has been seen. | `ev07_2000` |
+| 0x17893BDD | 2829 | Checks if the story scene ev07_2100 has been seen. | `ev07_2100` |
+| 0x140DEFB3 | 2830 | Checks if the story scene ev07_2300 has been seen. | `ev07_2300` |
+| 0x10809301 | 2831 | Checks if the story scene ev07_2500 has been seen. | `ev07_2500` |
+| 0x12C62D58 | 2832 | Checks if the story scene ev07_2600 has been seen. | `ev07_2600` |
+| 0x1304476F | 2833 | Checks if the story scene ev07_2700 has been seen. | `ev07_2700` |
+| 0x18580052 | 2834 | Checks if the story scene ev07_2800 has been seen. | `ev07_2800` |
+| 0x199A6A65 | 2835 | Checks if the story scene ev07_2900 has been seen. | `ev07_2900` |
+| 0xAEF7368F | 2836 | Checks if the story scene ev07_3000 has been seen. | `ev07_3000` |
+| 0xAF355CB8 | 2837 | Checks if the story scene ev07_3100 has been seen. | `ev07_3100` |
+| 0xD242A8FD | 2838 | Checks if the story scene ev07_3150 has been seen. | `ev07_3150` |
+| 0xAD73E2E1 | 2839 | Checks if the story scene ev07_3200 has been seen. | `ev07_3200` |
+| 0xD00416A4 | 2840 | Checks if the story scene ev07_3250 has been seen. | `ev07_3250` |
+| 0xACB188D6 | 2841 | Checks if the story scene ev07_3300 has been seen. | `ev07_3300` |
+| 0xA9FE9E53 | 2842 | Checks if the story scene ev07_3400 has been seen. | `ev07_3400` |
+| 0x32E26401 | 2843 | Checks if the story scene ev07_4100 has been seen. | `ev07_4100` |
+| 0x8B9C6953 | 2844 | Checks if the story scene ev07_5000 has been seen. | `ev07_5000` |
+| 0x8A5E0364 | 2845 | Checks if the story scene ev07_5100 has been seen. | `ev07_5100` |
+| 0x8818BD3D | 2846 | Checks if the story scene ev07_5200 has been seen. | `ev07_5200` |
+| 0x89DAD70A | 2847 | Checks if the story scene ev07_5300 has been seen. | `ev07_5300` |
+| 0x8C95C18F | 2848 | Checks if the story scene ev07_5400 has been seen. | `ev07_5400` |
+| 0x8D57ABB8 | 2849 | Checks if the story scene ev07_5500 has been seen. | `ev07_5500` |
+| 0x9929C6BD | 2850 | Checks if the story scene ev07_6000 has been seen. | `ev07_6000` |
+| 0x98EBAC8A | 2851 | Checks if the story scene ev07_6100 has been seen. | `ev07_6100` |
+| 0x9AAD12D3 | 2852 | Checks if the story scene ev07_6200 has been seen. | `ev07_6200` |
+| 0x9B6F78E4 | 2853 | Checks if the story scene ev07_6300 has been seen. | `ev07_6300` |
+| 0x9E206E61 | 2854 | Checks if the story scene ev07_6400 has been seen. | `ev07_6400` |
+| 0xCE9BED64 | 2855 | Checks if the story scene ev07_9900 has been seen. | `ev07_9900` |
+| 0x4E90FFDA | 2861 | Checks if the story scene ev08_0200 has been seen. | `ev08_0200` |
+| 0x4F5295ED | 2862 | Checks if the story scene ev08_0300 has been seen. | `ev08_0300` |
+| 0x4A1D8368 | 2863 | Checks if the story scene ev08_0400 has been seen. | `ev08_0400` |
+| 0x376A772D | 2864 | Checks if the story scene ev08_0450 has been seen. | `ev08_0450` |
+| 0x4BDFE95F | 2865 | Checks if the story scene ev08_0500 has been seen. | `ev08_0500` |
+| 0x49995706 | 2866 | Checks if the story scene ev08_0600 has been seen. | `ev08_0600` |
+| 0xF46A26E6 | 2867 | Checks if the story scene ev08_1100 has been seen. | `ev08_1100` |
+| 0xF62C98BF | 2868 | Checks if the story scene ev08_1200 has been seen. | `ev08_1200` |
+| 0xF7EEF288 | 2869 | Checks if the story scene ev08_1300 has been seen. | `ev08_1300` |
+| 0xF2A1E40D | 2870 | Checks if the story scene ev08_1400 has been seen. | `ev08_1400` |
+| 0xF3638E3A | 2871 | Checks if the story scene ev08_1500 has been seen. | `ev08_1500` |
+| 0xF1253063 | 2872 | Checks if the story scene ev08_1600 has been seen. | `ev08_1600` |
+| 0xF0E75A54 | 2873 | Checks if the story scene ev08_1700 has been seen. | `ev08_1700` |
+| 0xFBBB1D69 | 2874 | Checks if the story scene ev08_1800 has been seen. | `ev08_1800` |
+| 0xFA79775E | 2875 | Checks if the story scene ev08_1900 has been seen. | `ev08_1900` |
+| 0x7ACADB86 | 2876 | Checks if the story scene ev08_5000 has been seen. | `ev08_5000` |
+| 0x7B08B1B1 | 2877 | Checks if the story scene ev08_5100 has been seen. | `ev08_5100` |
+| 0x794E0FE8 | 2878 | Checks if the story scene ev08_5200 has been seen. | `ev08_5200` |
+| 0x788C65DF | 2879 | Checks if the story scene ev08_5300 has been seen. | `ev08_5300` |
+| 0x7DC3735A | 2880 | Checks if the story scene ev08_5400 has been seen. | `ev08_5400` |
+| 0x7E47A734 | 2881 | Checks if the story scene ev08_5600 has been seen. | `ev08_5600` |
+| 0x7F85CD03 | 2882 | Checks if the story scene ev08_5700 has been seen. | `ev08_5700` |
+| 0x74D98A3E | 2883 | Checks if the story scene ev08_5800 has been seen. | `ev08_5800` |
+| 0x751BE009 | 2884 | Checks if the story scene ev08_5900 has been seen. | `ev08_5900` |
+| 0x69BD1E5F | 2885 | Checks if the story scene ev08_6100 has been seen. | `ev08_6100` |
+| 0x3FCD5FB1 | 2886 | Checks if the story scene ev08_9900 has been seen. | `ev08_9900` |
+| 0xE90EB287 | 2887 | Checks if the story scene ev08_2800 has been seen. | `ev08_2800` |
+| 0x5AEE92DF | 2888 | Checks if the story scene ev08_3700 has been seen. | `ev08_3700` |
+| 0xC739AA66 | 2889 | Checks if the story scene ev08_4700 has been seen. | `ev08_4700` |
+| 0x85CC2C7F | 2891 | Checks if the story scene ev09_0200 has been seen. | `ev09_0200` |
+| 0x840E4648 | 2892 | Checks if the story scene ev09_0300 has been seen. | `ev09_0300` |
+| 0x814150CD | 2893 | Checks if the story scene ev09_0400 has been seen. | `ev09_0400` |
+| 0x80833AFA | 2894 | Checks if the story scene ev09_0500 has been seen. | `ev09_0500` |
+| 0x885BA9A9 | 2895 | Checks if the story scene ev09_0800 has been seen. | `ev09_0800` |
+| 0x3F36F543 | 2896 | Checks if the story scene ev09_1100 has been seen. | `ev09_1100` |
+| 0x3D704B1A | 2897 | Checks if the story scene ev09_1200 has been seen. | `ev09_1200` |
+| 0x3CB2212D | 2898 | Checks if the story scene ev09_1300 has been seen. | `ev09_1300` |
+| 0x39FD37A8 | 2899 | Checks if the story scene ev09_1400 has been seen. | `ev09_1400` |
+| 0x383F5D9F | 2900 | Checks if the story scene ev09_1500 has been seen. | `ev09_1500` |
+| 0x3BBB89F1 | 2901 | Checks if the story scene ev09_1700 has been seen. | `ev09_1700` |
+| 0x3125A4FB | 2902 | Checks if the story scene ev09_1900 has been seen. | `ev09_1900` |
+| 0x1B9FC0A8 | 2903 | Checks if the story scene ev09_7000 has been seen. | `ev09_7000` |
+| 0x181B14C6 | 2904 | Checks if the story scene ev09_7200 has been seen. | `ev09_7200` |
+| 0x1C966874 | 2905 | Checks if the story scene ev09_7400 has been seen. | `ev09_7400` |
+| 0x1D540243 | 2906 | Checks if the story scene ev09_7500 has been seen. | `ev09_7500` |
+| 0x158C9110 | 2907 | Checks if the story scene ev09_7800 has been seen. | `ev09_7800` |
+| 0xF4918C14 | 2908 | Checks if the story scene ev09_9900 has been seen. | `ev09_9900` |
+| 0x05761C34 (0x5761C34) | 2914 | Checks if the story scene ev10_0300 has been seen. | `ev10_0300` |
+| 0x00390AB1 (0x390AB1) | 2915 | Checks if the story scene ev10_0400 has been seen. | `ev10_0400` |
+| 0x01FB6086 (0x1FB6086) | 2916 | Checks if the story scene ev10_0500 has been seen. | `ev10_0500` |
+| 0x03BDDEDF (0x3BDDEDF) | 2917 | Checks if the story scene ev10_0600 has been seen. | `ev10_0600` |
+| 0x027FB4E8 (0x27FB4E8) | 2918 | Checks if the story scene ev10_0700 has been seen. | `ev10_0700` |
+| 0x0923F3D5 (0x923F3D5) | 2919 | Checks if the story scene ev10_0800 has been seen. | `ev10_0800` |
+| 0x08E199E2 (0x8E199E2) | 2920 | Checks if the story scene ev10_0900 has been seen. | `ev10_0900` |
+| 0xBF8CC508 | 2921 | Checks if the story scene ev10_1000 has been seen. | `ev10_1000` |
+| 0xBE4EAF3F | 2922 | Checks if the story scene ev10_1100 has been seen. | `ev10_1100` |
+| 0xBC081166 | 2923 | Checks if the story scene ev10_1200 has been seen. | `ev10_1200` |
+| 0xBDCA7B51 | 2924 | Checks if the story scene ev10_1300 has been seen. | `ev10_1300` |
+| 0xB8856DD4 | 2925 | Checks if the story scene ev10_1400 has been seen. | `ev10_1400` |
+| 0xB94707E3 | 2926 | Checks if the story scene ev10_1500 has been seen. | `ev10_1500` |
+| 0xBAC3D38D | 2927 | Checks if the story scene ev10_1700 has been seen. | `ev10_1700` |
+| 0x225BFDB1 | 2928 | Checks if the story scene ev10_6000 has been seen. | `ev10_6000` |
+| 0x5F2C09F4 | 2929 | Checks if the story scene ev10_6050 has been seen. | `ev10_6050` |
+| 0x21DF29DF | 2930 | Checks if the story scene ev10_6200 has been seen. | `ev10_6200` |
+| 0x2552556D | 2931 | Checks if the story scene ev10_6400 has been seen. | `ev10_6400` |
+| 0x24903F5A | 2932 | Checks if the story scene ev10_6500 has been seen. | `ev10_6500` |
+| 0x26D68103 | 2933 | Checks if the story scene ev10_6600 has been seen. | `ev10_6600` |
+| 0x2714EB34 | 2934 | Checks if the story scene ev10_6700 has been seen. | `ev10_6700` |
+| 0x9AE79AD4 | 2935 | Checks if the story scene ev10_7000 has been seen. | `ev10_7000` |
+| 0x75E9D668 | 2936 | Checks if the story scene ev10_9900 has been seen. | `ev10_9900` |
+| 0x34632EED | 2937 | Checks if the story scene ev10_5600 has been seen. | `ev10_5600` |
+| 0x35A144DA | 2938 | Checks if the story scene ev10_5700 has been seen. | `ev10_5700` |
+| 0x3EFD03E7 | 2939 | Checks if the story scene ev10_5800 has been seen. | `ev10_5800` |
+| 0xCE2ACF91 | 2941 | Checks if the story scene ev11_0300 has been seen. | `ev11_0300` |
+| 0xCB65D914 | 2942 | Checks if the story scene ev11_0400 has been seen. | `ev11_0400` |
+| 0xFBB281FA | 2943 | Checks if the story scene ev11_5000 has been seen. | `ev11_5000` |
+| 0xC923674D | 2944 | Checks if the story scene ev11_0700 has been seen. | `ev11_0700` |
+| 0xC27F2070 | 2945 | Checks if the story scene ev11_0800 has been seen. | `ev11_0800` |
+| 0x75127C9A | 2946 | Checks if the story scene ev11_1100 has been seen. | `ev11_1100` |
+| 0x086588DF (0x86588DF) | 2947 | Checks if the story scene ev11_1150 has been seen. | `ev11_1150` |
+| 0xFA70EBCD | 2948 | Checks if the story scene ev11_5100 has been seen. | `ev11_5100` |
+| 0xBDCBF692 | 2949 | Checks if the story scene ev11_1180 has been seen. | `ev11_1180` |
+| 0x7754C2C3 | 2950 | Checks if the story scene ev11_1200 has been seen. | `ev11_1200` |
+| 0x0A233686 (0xA233686) | 2951 | Checks if the story scene ev11_1250 has been seen. | `ev11_1250` |
+| 0xF8365594 | 2952 | Checks if the story scene ev11_5200 has been seen. | `ev11_5200` |
+| 0x7696A8F4 | 2953 | Checks if the story scene ev11_1300 has been seen. | `ev11_1300` |
+| 0x0BE15CB1 (0xBE15CB1) | 2954 | Checks if the story scene ev11_1350 has been seen. | `ev11_1350` |
+| 0xF9F43FA3 | 2955 | Checks if the story scene ev11_5300 has been seen. | `ev11_5300` |
+| 0x73D9BE71 | 2956 | Checks if the story scene ev11_1400 has been seen. | `ev11_1400` |
+| 0x0EAE4A34 (0xEAE4A34) | 2957 | Checks if the story scene ev11_1450 has been seen. | `ev11_1450` |
+| 0xFCBB2926 | 2958 | Checks if the story scene ev11_5400 has been seen. | `ev11_5400` |
+| 0x721BD446 | 2959 | Checks if the story scene ev11_1500 has been seen. | `ev11_1500` |
+| 0x0F6C2003 (0xF6C2003) | 2960 | Checks if the story scene ev11_1550 has been seen. | `ev11_1550` |
+| 0xFD794311 | 2961 | Checks if the story scene ev11_5500 has been seen. | `ev11_5500` |
+| 0x705D6A1F | 2962 | Checks if the story scene ev11_1600 has been seen. | `ev11_1600` |
+| 0x0D2A9E5A (0xD2A9E5A) | 2963 | Checks if the story scene ev11_1650 has been seen. | `ev11_1650` |
+| 0xFF3FFD48 | 2964 | Checks if the story scene ev11_5600 has been seen. | `ev11_5600` |
+| 0x719F0028 | 2965 | Checks if the story scene ev11_1700 has been seen. | `ev11_1700` |
+| 0x0CE8F46D (0xCE8F46D) | 2966 | Checks if the story scene ev11_1750 has been seen. | `ev11_1750` |
+| 0xFEFD977F | 2967 | Checks if the story scene ev11_5700 has been seen. | `ev11_5700` |
+| 0x7AC34715 | 2968 | Checks if the story scene ev11_1800 has been seen. | `ev11_1800` |
+| 0x07B4B350 (0x7B4B350) | 2969 | Checks if the story scene ev11_1850 has been seen. | `ev11_1850` |
+| 0xF5A1D042 | 2970 | Checks if the story scene ev11_5800 has been seen. | `ev11_5800` |
+| 0x7B012D22 | 2971 | Checks if the story scene ev11_1900 has been seen. | `ev11_1900` |
+| 0x0676D967 (0x676D967) | 2972 | Checks if the story scene ev11_1950 has been seen. | `ev11_1950` |
+| 0xF463BA75 | 2973 | Checks if the story scene ev11_5900 has been seen. | `ev11_5900` |
+| 0x6665B943 | 2974 | Checks if the story scene ev11_2000 has been seen. | `ev11_2000` |
+| 0x67A7D374 | 2975 | Checks if the story scene ev11_2100 has been seen. | `ev11_2100` |
+| 0xE9072E14 | 2976 | Checks if the story scene ev11_6000 has been seen. | `ev11_6000` |
+| 0x616C119F | 2977 | Checks if the story scene ev11_2400 has been seen. | `ev11_2400` |
+| 0x18969968 | 2978 | Checks if the story scene ev11_2250 has been seen. | `ev11_2250` |
+| 0x60AE7BA8 | 2979 | Checks if the story scene ev11_2500 has been seen. | `ev11_2500` |
+| 0x1C1BE5DA | 2980 | Checks if the story scene ev11_2450 has been seen. | `ev11_2450` |
+| 0x6423071A | 2981 | Checks if the story scene ev11_2300 has been seen. | `ev11_2300` |
+| 0x4B3A6951 | 2987 | Checks if the story scene ev12_0100 has been seen. | `ev12_0100` |
+| 0x497CD708 | 2988 | Checks if the story scene ev12_0200 has been seen. | `ev12_0200` |
+| 0xE0F1CBED | 2989 | Checks if the story scene ev12_2000 has been seen. | `ev12_2000` |
+| 0x9FC081F1 | 2990 | Checks if the story scene ev12_2350 has been seen. | `ev12_2350` |
+| 0x9A8F9774 | 2991 | Checks if the story scene ev12_2450 has been seen. | `ev12_2450` |
+| 0x9B4DFD43 | 2992 | Checks if the story scene ev12_2550 has been seen. | `ev12_2550` |
+| 0x598FC6BF | 2993 | Checks if the story scene ev12_3100 has been seen. | `ev12_3100` |
+| 0x8DDEB3F2 | 3081 | Checks if the story scene ev71_6400 has been seen. | `ev71_6400` |
+| 0x8C1CD9C5 | 3082 | Checks if the story scene ev71_6500 has been seen. | `ev71_6500` |
+| 0x8E5A679C | 3083 | Checks if the story scene ev71_6600 has been seen. | `ev71_6600` |
+| 0xDA9732D9 | 3084 | Checks if the story scene ev70_1500 has been seen. | `ev70_1500` |
+| 0xD8D18C80 | 3085 | Checks if the story scene ev70_1600 has been seen. | `ev70_1600` |
+| 0xD913E6B7 | 3086 | Checks if the story scene ev70_1700 has been seen. | `ev70_1700` |
+| 0x50BB3EC8 | 3087 | Checks if the story scene ev71_5080 has been seen. | `ev71_5080` |
+| 0x49A00F89 | 3088 | Checks if the story scene ev71_5090 has been seen. | `ev71_5090` |
+| 0xADFAFAAB | 3089 | Checks if the story scene ev71_0300 has been seen. | `ev71_0300` |
+| 0x9862B4C0 | 3090 | Checks if the story scene ev71_5000 has been seen. | `ev71_5000` |
+| 0x81798581 | 3091 | Checks if the story scene ev71_5010 has been seen. | `ev71_5010` |
+| 0xAA54D642 | 3092 | Checks if the story scene ev71_5020 has been seen. | `ev71_5020` |
+| 0xB34FE703 | 3093 | Checks if the story scene ev71_5030 has been seen. | `ev71_5030` |
+| 0xFC0E71C4 | 3094 | Checks if the story scene ev71_5040 has been seen. | `ev71_5040` |
+| 0xE5154085 | 3095 | Checks if the story scene ev71_5050 has been seen. | `ev71_5050` |
+| 0x8AD71B2E | 3096 | Checks if the story scene ev71_6000 has been seen. | `ev71_6000` |
+| 0x8B157119 | 3097 | Checks if the story scene ev71_6100 has been seen. | `ev71_6100` |
+| 0x8953CF40 | 3098 | Checks if the story scene ev71_6200 has been seen. | `ev71_6200` |
+| 0x8891A577 | 3099 | Checks if the story scene ev71_6300 has been seen. | `ev71_6300` |
+| 0x565EFD30 | 3100 | Checks if the story scene ev12_3800 has been seen. | `ev12_3800` |
+| 0x9DA3F20F | 3101 | Checks if the story scene ev26_6860 has been seen. | `ev26_6860` |
+| 0x2AB47F92 | 3102 | Checks if the story scene ev44_7650 has been seen. | `ev44_7650` |
+| 0x7797528E | 3103 | Checks if the story scene ev70_3100 has been seen. | `ev70_3100` |
+| 0x75D1ECD7 | 3104 | Checks if the story scene ev70_3200 has been seen. | `ev70_3200` |
+| 0x741386E0 | 3105 | Checks if the story scene ev70_3300 has been seen. | `ev70_3300` |
+| 0x715C9065 | 3106 | Checks if the story scene ev70_3400 has been seen. | `ev70_3400` |
+| 0x709EFA52 | 3107 | Checks if the story scene ev70_3500 has been seen. | `ev70_3500` |
+| 0xF48B06E6 | 3108 | Checks if the story scene ev60_5100 has been seen. | `ev60_5100` |
+| 0xF6CDB8BF | 3109 | Checks if the story scene ev60_5200 has been seen. | `ev60_5200` |
+| 0xF70FD288 | 3110 | Checks if the story scene ev60_5300 has been seen. | `ev60_5300` |
+| 0xF240C40D | 3111 | Checks if the story scene ev60_5400 has been seen. | `ev60_5400` |
+| 0xF382AE3A | 3112 | Checks if the story scene ev60_5500 has been seen. | `ev60_5500` |
+| 0xF1C41063 | 3113 | Checks if the story scene ev60_5600 has been seen. | `ev60_5600` |
+| 0xF0067A54 | 3114 | Checks if the story scene ev60_5700 has been seen. | `ev60_5700` |
+| 0xFB5A3D69 | 3115 | Checks if the story scene ev60_5800 has been seen. | `ev60_5800` |
+| 0xE63EA908 | 3116 | Checks if the story scene ev60_6100 has been seen. | `ev60_6100` |
+| 0xE13701D4 | 3117 | Checks if the story scene ev60_6500 has been seen. | `ev60_6500` |
+| 0xE371BF8D | 3118 | Checks if the story scene ev60_6600 has been seen. | `ev60_6600` |
+| 0xE2B3D5BA | 3119 | Checks if the story scene ev60_6700 has been seen. | `ev60_6700` |
+| 0xE9EF9287 | 3120 | Checks if the story scene ev60_6800 has been seen. | `ev60_6800` |
+| 0xE82DF8B0 | 3121 | Checks if the story scene ev60_6900 has been seen. | `ev60_6900` |
+| 0x5F40A45A | 3122 | Checks if the story scene ev60_7000 has been seen. | `ev60_7000` |
+| 0x5E82CE6D | 3123 | Checks if the story scene ev60_7100 has been seen. | `ev60_7100` |
+| 0x5CC47034 | 3124 | Checks if the story scene ev60_7200 has been seen. | `ev60_7200` |
+| 0x21B38471 | 3125 | Checks if the story scene ev60_7250 has been seen. | `ev60_7250` |
+| 0x5D061A03 | 3126 | Checks if the story scene ev60_7300 has been seen. | `ev60_7300` |
+| 0x58490C86 | 3127 | Checks if the story scene ev60_7400 has been seen. | `ev60_7400` |
+| 0x598B66B1 | 3128 | Checks if the story scene ev60_7500 has been seen. | `ev60_7500` |
+| 0x5BCDD8E8 | 3129 | Checks if the story scene ev60_7600 has been seen. | `ev60_7600` |
+| 0xDD9E9A05 | 3130 | Checks if the story scene ev70_1100 has been seen. | `ev70_1100` |
+| 0xDFD8245C | 3131 | Checks if the story scene ev70_1200 has been seen. | `ev70_1200` |
+| 0xDE1A4E6B | 3132 | Checks if the story scene ev70_1300 has been seen. | `ev70_1300` |
+| 0xDB5558EE | 3133 | Checks if the story scene ev70_1400 has been seen. | `ev70_1400` |
+| 0x5A0FB2DF | 3134 | Checks if the story scene ev60_7700 has been seen. | `ev60_7700` |
+| 0x5153F5E2 | 3135 | Checks if the story scene ev60_7800 has been seen. | `ev60_7800` |
+| 0x06E1DE3B (0x6E1DE3B) | 3136 | Checks if the story scene ev60_8100 has been seen. | `ev60_8100` |
+| 0x04A76062 (0x4A76062) | 3137 | Checks if the story scene ev60_8200 has been seen. | `ev60_8200` |
+| 0x05650A55 (0x5650A55) | 3138 | Checks if the story scene ev60_8300 has been seen. | `ev60_8300` |
+| 0x0F1CB003 (0xF1CB003) | 3139 | Checks if the story scene ev25_3550 has been seen. | `ev25_3550` |
+| 0x4D65AB1B | 3140 | Checks if the story scene ev28_2920 has been seen. | `ev28_2920` |
+| 0xF3860E34 | 3141 | Checks if the story scene ev12_1100 has been seen. | `ev12_1100` |
+| 0x44EB52DE | 3142 | Checks if the story scene ev12_0800 has been seen. | `ev12_0800` |
 | 0xC88EE0ED | 3143 | - | `medal_utakichi_01` |
 | 0x5187B157 | 3144 | - | `medal_utakichi_02` |
 | 0x268081C1 | 3145 | - | `medal_utakichi_03` |
@@ -2981,13 +2981,13 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x8E03FB8B | 3296 | - | - |
 | 0x5F4D2E4D | 3297 | - | - |
 | 0xCA819305 | 3298 | - | - |
-| 0x6EA8BEC7 | 3299 | - | `ev50_7000` |
-| 0x81A6F27B | 3300 | - | `ev50_9900` |
-| 0x98BDC33A | 3301 | - | `ev50_9910` |
-| 0xB39090F9 | 3302 | - | `ev50_9920` |
-| 0xD1E0593A | 3303 | - | `ev60_3100` |
-| 0xD4AF4FBF | 3304 | - | `ev60_3600` |
-| 0xF73E414E | 3305 | - | `ev05_9550` |
+| 0x6EA8BEC7 | 3299 | Checks if the story scene ev50_7000 has been seen. | `ev50_7000` |
+| 0x81A6F27B | 3300 | Checks if the story scene ev50_9900 has been seen. | `ev50_9900` |
+| 0x98BDC33A | 3301 | Checks if the story scene ev50_9910 has been seen. | `ev50_9910` |
+| 0xB39090F9 | 3302 | Checks if the story scene ev50_9920 has been seen. | `ev50_9920` |
+| 0xD1E0593A | 3303 | Checks if the story scene ev60_3100 has been seen. | `ev60_3100` |
+| 0xD4AF4FBF | 3304 | Checks if the story scene ev60_3600 has been seen. | `ev60_3600` |
+| 0xF73E414E | 3305 | Checks if the story scene ev05_9550 has been seen. | `ev05_9550` |
 | 0x5AFEB63E | 3306 | - | `flg_y647000_01_first` |
 | 0x5A4C3D10 | 3307 | - | `flg_y701000_01_first` |
 | 0x582F0393 | 3308 | - | - |
@@ -3011,16 +3011,16 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xC112A280 | 3327 | - | - |
 | 0xB6159216 | 3328 | - | - |
 | 0x287107B5 | 3329 | - | - |
-| 0xEDC47AAF | 3330 | - | `ev74_3000` |
-| 0xEC061098 | 3331 | - | `ev74_3100` |
-| 0xDE3162B5 | 3332 | - | `ev60_3800` |
+| 0xEDC47AAF | 3330 | Checks if the story scene ev74_3000 has been seen. | `ev74_3000` |
+| 0xEC061098 | 3331 | Checks if the story scene ev74_3100 has been seen. | `ev74_3100` |
+| 0xDE3162B5 | 3332 | Checks if the story scene ev60_3800 has been seen. | `ev60_3800` |
 | 0xA5563E73 | 3333 | - | - |
 | 0xB8111DB1 | 3334 | - | - |
-| 0x904C5E0F | 3335 | - | `ev03_2610` |
-| 0xBB610DCC | 3336 | - | `ev03_2620` |
-| 0xA27A3C8D | 3337 | - | `ev03_2630` |
-| 0x771AEACA | 3338 | - | `ev74_4400` |
-| 0x76D880FD | 3339 | - | `ev74_4500` |
+| 0x904C5E0F | 3335 | Checks if the story scene ev03_2610 has been seen. | `ev03_2610` |
+| 0xBB610DCC | 3336 | Checks if the story scene ev03_2620 has been seen. | `ev03_2620` |
+| 0xA27A3C8D | 3337 | Checks if the story scene ev03_2630 has been seen. | `ev03_2630` |
+| 0x771AEACA | 3338 | Checks if the story scene ev74_4400 has been seen. | `ev74_4400` |
+| 0x76D880FD | 3339 | Checks if the story scene ev74_4500 has been seen. | `ev74_4500` |
 | 0x13EDA145 | 3340 | - | - |
 | 0x9B55FF2B | 3343 | - | `flg_y674000_01_first` |
 | 0x46C326AE | 3344 | - | `flg_y675000_01_first` |
@@ -3029,30 +3029,30 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xE1896D92 | 3347 | - | - |
 | 0x3CB7F355 | 3348 | - | `flg_y728000_01_first` |
 | 0x686CA92E | 3349 | - | - |
-| 0x1C8A6030 | 3350 | - | `ev51_6100` |
-| 0x1ECCDE69 | 3351 | - | `ev51_6200` |
-| 0x1F0EB45E | 3352 | - | `ev51_6300` |
-| 0x1A41A2DB | 3353 | - | `ev51_6400` |
+| 0x1C8A6030 | 3350 | Checks if the story scene ev51_6100 has been seen. | `ev51_6100` |
+| 0x1ECCDE69 | 3351 | Checks if the story scene ev51_6200 has been seen. | `ev51_6200` |
+| 0x1F0EB45E | 3352 | Checks if the story scene ev51_6300 has been seen. | `ev51_6300` |
+| 0x1A41A2DB | 3353 | Checks if the story scene ev51_6400 has been seen. | `ev51_6400` |
 | 0xF7C8AD0F | 3354 | - | - |
 | 0x76D8034F | 3355 | - | - |
 | 0x5BEE1906 | 3356 | - | - |
 | 0x56711C4E | 3357 | - | - |
-| 0x40382213 | 3360 | - | `ev50_4820` |
+| 0x40382213 | 3360 | Checks if the story scene ev50_4820 has been seen. | `ev50_4820` |
 | 0xF6083C8D | 3362 | - | - |
 | 0x810F0C1B | 3363 | - | - |
 | 0x18065DA1 | 3364 | - | - |
 | 0x9D38C1D5 | 3366 | - | - |
 | 0x00667E08 (0x667E08) | 3367 | - | `t401d21` |
-| 0xD72B9BD1 | 3368 | - | `ev60_3400` |
+| 0xD72B9BD1 | 3368 | Checks if the story scene ev60_3400 has been seen. | `ev60_3400` |
 | 0x68A1A498 | 3370 | - | - |
 | 0xFF737D10 | 3371 | - | - |
-| 0xF4D6388E | 3373 | - | `ev75_8700` |
-| 0xF05B443C | 3374 | - | `ev75_8100` |
-| 0xF21DFA65 | 3375 | - | `ev75_8200` |
-| 0xF3DF9052 | 3376 | - | `ev75_8300` |
-| 0xF69086D7 | 3377 | - | `ev75_8400` |
-| 0xF752ECE0 | 3378 | - | `ev75_8500` |
-| 0xF51452B9 | 3379 | - | `ev75_8600` |
+| 0xF4D6388E | 3373 | Checks if the story scene ev75_8700 has been seen. | `ev75_8700` |
+| 0xF05B443C | 3374 | Checks if the story scene ev75_8100 has been seen. | `ev75_8100` |
+| 0xF21DFA65 | 3375 | Checks if the story scene ev75_8200 has been seen. | `ev75_8200` |
+| 0xF3DF9052 | 3376 | Checks if the story scene ev75_8300 has been seen. | `ev75_8300` |
+| 0xF69086D7 | 3377 | Checks if the story scene ev75_8400 has been seen. | `ev75_8400` |
+| 0xF752ECE0 | 3378 | Checks if the story scene ev75_8500 has been seen. | `ev75_8500` |
+| 0xF51452B9 | 3379 | Checks if the story scene ev75_8600 has been seen. | `ev75_8600` |
 | 0x3A2E7767 | 3381 | - | - |
 | 0x837B91C0 | 3382 | - | - |
 | 0x1A72C07A | 3383 | - | - |
@@ -3166,7 +3166,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x3058186A | 3491 | - | - |
 | 0x7868495F | 3492 | - | `flg_y481000_01_first` |
 | 0xEE45973F | 3493 | - | `flg_y475000_01_first` |
-| 0x82799ACB | 3494 | - | `ev74_9000` |
+| 0x82799ACB | 3494 | Checks if the story scene ev74_9000 has been seen. | `ev74_9000` |
 | 0xC61BB38F | 3495 | - | - |
 | 0xF5709A89 | 3496 | - | `flg_y236900_01_first` |
 | 0xCA741350 | 3497 | - | `flg_y698000_01_first` |
@@ -3437,9 +3437,9 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xE8151E38 | 3896 | - | - |
 | 0xAC7A1F21 | 3897 | - | `wl_t121g00_01` |
 | 0x60D01FBF | 3898 | - | `wl_t131g00_01` |
-| 0x5DF24127 | 3899 | - | `ev51_9110` |
+| 0x5DF24127 | 3899 | Checks if the story scene ev51_9110 has been seen. | `ev51_9110` |
 | 0xFB24CBF6 | 3900 | - | `wanted_complete` |
-| 0x63036BF8 | 3901 | - | `week_get_wanted_reward` |
+| 0x63036BF8 | 3901 | Checks if you've gotten the reward for that week's Yo-criminal. | `week_get_wanted_reward` |
 | 0xD929B64E | 3902 | - | - |
 | 0x9E89CC9E | 3903 | - | - |
 | 0xE8C1ACD3 | 3904 | - | - |
@@ -3527,66 +3527,66 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x0656A903 (0x656A903) | 3986 | - | - |
 | 0xAF32A1FE | 3988 | - | - |
 | 0x178A66F7 | 3989 | - | - |
-| 0x002A1CD0 (0x2A1CD0) | 3990 | - | `ev60_8400` |
-| 0x01E876E7 (0x1E876E7) | 3991 | - | `ev60_8500` |
-| 0x03AEC8BE (0x3AEC8BE) | 3992 | - | `ev60_8600` |
-| 0x026CA289 (0x26CA289) | 3993 | - | `ev60_8700` |
-| 0x0930E5B4 (0x930E5B4) | 3994 | - | `ev60_8800` |
+| 0x002A1CD0 (0x2A1CD0) | 3990 | Checks if the story scene ev60_8400 has been seen. | `ev60_8400` |
+| 0x01E876E7 (0x1E876E7) | 3991 | Checks if the story scene ev60_8500 has been seen. | `ev60_8500` |
+| 0x03AEC8BE (0x3AEC8BE) | 3992 | Checks if the story scene ev60_8600 has been seen. | `ev60_8600` |
+| 0x026CA289 (0x26CA289) | 3993 | Checks if the story scene ev60_8700 has been seen. | `ev60_8700` |
+| 0x0930E5B4 (0x930E5B4) | 3994 | Checks if the story scene ev60_8800 has been seen. | `ev60_8800` |
 | 0x2E3EB9D8 | 3995 | - | - |
 | 0xF50F1B53 | 3996 | - | - |
 | 0xBA401561 | 3997 | - | - |
 | 0x33F2A9D3 | 3998 | - | - |
 | 0x805525CE | 3999 | - | - |
-| 0xA04E068D | 4000 | - | `hlp_0910` |
-| 0xE7278AA1 | 4001 | - | `new_hlp_0910` |
-| 0x8B63554E | 4002 | - | `hlp_0920` |
-| 0xCC0AD962 | 4003 | - | `new_hlp_0920` |
-| 0x9841CD30 | 4004 | - | `hlp_5010` |
-| 0xDF28411C | 4005 | - | `new_hlp_5010` |
-| 0xB36C9EF3 | 4006 | - | `hlp_5020` |
-| 0xF40512DF | 4007 | - | `new_hlp_5020` |
-| 0xAA77AFB2 | 4008 | - | `hlp_5030` |
-| 0xED1E239E | 4009 | - | `new_hlp_5030` |
-| 0xE5363975 | 4010 | - | `hlp_5040` |
-| 0xA25FB559 | 4011 | - | `new_hlp_5040` |
-| 0xFC2D0834 | 4012 | - | `hlp_5050` |
-| 0xBB448418 | 4013 | - | `new_hlp_5050` |
-| 0xD7005BF7 | 4014 | - | `hlp_5060` |
-| 0x9069D7DB | 4015 | - | `new_hlp_5060` |
-| 0xCE1B6AB6 | 4016 | - | `hlp_5070` |
-| 0x8972E69A | 4017 | - | `new_hlp_5070` |
-| 0x49837679 | 4018 | - | `hlp_5080` |
-| 0x0EEAFA55 (0xEEAFA55) | 4019 | - | `new_hlp_5080` |
-| 0x50984738 | 4020 | - | `hlp_5090` |
-| 0x17F1CB14 | 4021 | - | `new_hlp_5090` |
-| 0x80989646 | 4022 | - | `hlp_5100` |
-| 0xC7F11A6A | 4023 | - | `new_hlp_5100` |
-| 0x9983A707 | 4024 | - | `hlp_5110` |
-| 0xDEEA2B2B | 4025 | - | `new_hlp_5110` |
-| 0xB2AEF4C4 | 4026 | - | `hlp_5120` |
-| 0xF5C778E8 | 4027 | - | `new_hlp_5120` |
-| 0xABB5C585 | 4028 | - | `hlp_5130` |
-| 0xECDC49A9 | 4029 | - | `new_hlp_5130` |
-| 0xE4F45342 | 4030 | - | `hlp_5140` |
-| 0xA39DDF6E | 4031 | - | `new_hlp_5140` |
-| 0xFDEF6203 | 4032 | - | `hlp_5150` |
-| 0xBA86EE2F | 4033 | - | `new_hlp_5150` |
-| 0xD6C231C0 | 4034 | - | `hlp_5160` |
-| 0x91ABBDEC | 4035 | - | `new_hlp_5160` |
-| 0xCFD90081 | 4036 | - | `hlp_5170` |
-| 0x88B08CAD | 4037 | - | `new_hlp_5170` |
-| 0x48411C4E | 4038 | - | `hlp_5180` |
-| 0x0F289062 (0xF289062) | 4039 | - | `new_hlp_5180` |
-| 0x515A2D0F | 4040 | - | `hlp_5190` |
-| 0x1633A123 | 4041 | - | `new_hlp_5190` |
-| 0x82DE281F | 4042 | - | `hlp_5200` |
-| 0xC5B7A433 | 4043 | - | `new_hlp_5200` |
-| 0x9BC5195E | 4044 | - | `hlp_5210` |
-| 0xDCAC9572 | 4045 | - | `new_hlp_5210` |
-| 0x9278640F | 4046 | - | `hlp_0930` |
-| 0xD511E823 | 4047 | - | `new_hlp_0930` |
-| 0xDD39F2C8 | 4048 | - | `hlp_0940` |
-| 0x9A507EE4 | 4049 | - | `new_hlp_0940` |
+| 0xA04E068D | 4000 | Checks if the tutorial "The Great T Update!" has been unlocked. | `hlp_0910` |
+| 0xE7278AA1 | 4001 | Checks if the tutorial "The Great T Update!" has been read; this hides the NEW! icon. | `new_hlp_0910` |
+| 0x8B63554E | 4002 | Checks if the tutorial "Behold! This is Sukiyaki!" has been unlocked. | `hlp_0920` |
+| 0xCC0AD962 | 4003 | Checks if the tutorial "Behold! This is Sukiyaki!" has been read; this hides the NEW! icon. | `new_hlp_0920` |
+| 0x9841CD30 | 4004 | Checks if the tutorial "Conquer Dungeons with Yo-kai!" has been unlocked. | `hlp_5010` |
+| 0xDF28411C | 4005 | Checks if the tutorial "Conquer Dungeons with Yo-kai!" has been read; this hides the NEW! icon. | `new_hlp_5010` |
+| 0xB36C9EF3 | 4006 | Checks if the tutorial "Head Out on Expeditions!" has been unlocked. | `hlp_5020` |
+| 0xF40512DF | 4007 | Checks if the tutorial "Head Out on Expeditions!" has been read; this hides the NEW! icon. | `new_hlp_5020` |
+| 0xAA77AFB2 | 4008 | Checks if the tutorial "Blasters T Item Box" has been unlocked. | `hlp_5030` |
+| 0xED1E239E | 4009 | Checks if the tutorial "Blasters T Item Box" has been read; this hides the NEW! icon. | `new_hlp_5030` |
+| 0xE5363975 | 4010 | Checks if the tutorial "Join Other Players" has been unlocked. | `hlp_5040` |
+| 0xA25FB559 | 4011 | Checks if the tutorial "Join Other Players" has been read; this hides the NEW! icon. | `new_hlp_5040` |
+| 0xFC2D0834 | 4012 | Checks if the tutorial "Challenge the Tower of Clu" has been unlocked. | `hlp_5050` |
+| 0xBB448418 | 4013 | Checks if the tutorial "Challenge the Tower of Clu" has been read; this hides the NEW! icon. | `new_hlp_5050` |
+| 0xD7005BF7 | 4014 | Checks if the tutorial "Using Chat and Stickers" has been unlocked. | `hlp_5060` |
+| 0x9069D7DB | 4015 | Checks if the tutorial "Using Chat and Stickers" has been read; this hides the NEW! icon. | `new_hlp_5060` |
+| 0xCE1B6AB6 | 4016 | Checks if the tutorial "Check Your Team Level!" has been unlocked. | `hlp_5070` |
+| 0x8972E69A | 4017 | Checks if the tutorial "Check Your Team Level!" has been read; this hides the NEW! icon. | `new_hlp_5070` |
+| 0x49837679 | 4018 | Checks if the tutorial "Finding New Areas" has been unlocked. | `hlp_5080` |
+| 0x0EEAFA55 (0xEEAFA55) | 4019 | Checks if the tutorial "Finding New Areas" has been read; this hides the NEW! icon. | `new_hlp_5080` |
+| 0x50984738 | 4020 | Checks if the tutorial "Raid Basics" has been unlocked. | `hlp_5090` |
+| 0x17F1CB14 | 4021 | Checks if the tutorial "Raid Basics" has been read; this hides the NEW! icon. | `new_hlp_5090` |
+| 0x80989646 | 4022 | Checks if the tutorial "Raid Battle Basics" has been unlocked. | `hlp_5100` |
+| 0xC7F11A6A | 4023 | Checks if the tutorial "Raid Battle Basics" has been read; this hides the NEW! icon. | `new_hlp_5100` |
+| 0x9983A707 | 4024 | Checks if the tutorial "Finding and Using Items" has been unlocked. | `hlp_5110` |
+| 0xDEEA2B2B | 4025 | Checks if the tutorial "Finding and Using Items" has been read; this hides the NEW! icon. | `new_hlp_5110` |
+| 0xB2AEF4C4 | 4026 | Checks if the tutorial "Finding Friends in Dungeons!" has been unlocked. | `hlp_5120` |
+| 0xF5C778E8 | 4027 | Checks if the tutorial "Finding Friends in Dungeons!" has been read; this hides the NEW! icon. | `new_hlp_5120` |
+| 0xABB5C585 | 4028 | Checks if the tutorial "Legendary Clu-T-facts!" has been unlocked. | `hlp_5130` |
+| 0xECDC49A9 | 4029 | Checks if the tutorial "Legendary Clu-T-facts!" has been read; this hides the NEW! icon. | `new_hlp_5130` |
+| 0xE4F45342 | 4030 | Checks if the tutorial "Feast With Cluvian Gold" has been unlocked. | `hlp_5140` |
+| 0xA39DDF6E | 4031 | Checks if the tutorial "Feast With Cluvian Gold" has been read; this hides the NEW! icon. | `new_hlp_5140` |
+| 0xFDEF6203 | 4032 | Checks if the tutorial "Inspiriting on Raids" has been unlocked. | `hlp_5150` |
+| 0xBA86EE2F | 4033 | Checks if the tutorial "Inspiriting on Raids" has been read; this hides the NEW! icon. | `new_hlp_5150` |
+| 0xD6C231C0 | 4034 | Checks if the tutorial "Watch Out for Traps!" has been unlocked. | `hlp_5160` |
+| 0x91ABBDEC | 4035 | Checks if the tutorial "Watch Out for Traps!" has been read; this hides the NEW! icon. | `new_hlp_5160` |
+| 0xCFD90081 | 4036 | Checks if the tutorial "Power Up Equipment" has been unlocked. | `hlp_5170` |
+| 0x88B08CAD | 4037 | Checks if the tutorial "Power Up Equipment" has been read; this hides the NEW! icon. | `new_hlp_5170` |
+| 0x48411C4E | 4038 | Checks if the tutorial "Aim for Rare Equipment!" has been unlocked. | `hlp_5180` |
+| 0x0F289062 (0xF289062) | 4039 | Checks if the tutorial "Aim for Rare Equipment!" has been read; this hides the NEW! icon. | `new_hlp_5180` |
+| 0x515A2D0F | 4040 | Checks if the tutorial "Raid The Dastardly Dungeon!" has been unlocked. | `hlp_5190` |
+| 0x1633A123 | 4041 | Checks if the tutorial "Raid The Dastardly Dungeon!" has been read; this hides the NEW! icon. | `new_hlp_5190` |
+| 0x82DE281F | 4042 | Checks if the tutorial "Using Treasure Aura on Raids!" has been unlocked. | `hlp_5200` |
+| 0xC5B7A433 | 4043 | Checks if the tutorial "Using Treasure Aura on Raids!" has been read; this hides the NEW! icon. | `new_hlp_5200` |
+| 0x9BC5195E | 4044 | Checks if the tutorial "The Forbidden T Trove App" has been unlocked. | `hlp_5210` |
+| 0xDCAC9572 | 4045 | Checks if the tutorial "The Forbidden T Trove App" has been read; this hides the NEW! icon. | `new_hlp_5210` |
+| 0x9278640F | 4046 | Checks if the tutorial "YO-KAI WATCH 3 Update!" has been unlocked. | `hlp_0930` |
+| 0xD511E823 | 4047 | Checks if the tutorial "YO-KAI WATCH 3 Update!" has been read; this hides the NEW! icon. | `new_hlp_0930` |
+| 0xDD39F2C8 | 4048 | Checks if the tutorial "YO-KAI WATCH 3 Awesome Update!" has been unlocked. | `hlp_0940` |
+| 0x9A507EE4 | 4049 | Checks if the tutorial "YO-KAI WATCH 3 Awesome Update!" has been read; this hides the NEW! icon. | `new_hlp_0940` |
 | 0x9130835D | 4050 | - | - |
 
 ## FLAG_INFO_1 (6, 533) - GlobalByteFlag
@@ -3595,24 +3595,24 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 |---------|------|------- |------|
 | 0x4FF4F23F | 0 | Dummy flag. Should be zero. | `dummy` |
 | 0x1827540E | 1 | - | `current_area` |
-| 0x97580970 | 2 | - | `weather_condition` |
-| 0xC629E7F8 | 3 | - | `watch_mode` |
-| 0xEE5E8CA9 | 4 | - | `count_died` |
+| 0x97580970 | 2 | 0 = Auto, 1 = Force Sunny, 2 = Force Rainy | `weather_condition` |
+| 0xC629E7F8 | 3 | 0 = Not unlocked, 1 = Radar only, 2 = Clock only, 3 = Radar & clock | `watch_mode` |
+| 0xEE5E8CA9 | 4 | Counts the amount of death. After reaching 255 it caps out instead of overflowing. | `count_died` |
 | 0x43E0B1FC | 5 | - | `count_died_f` |
 | 0xB3E9494F | 7 | - | - |
 | 0x78002D2E | 8 | - | `count_offertory box` |
 | 0x74CAA867 | 9 | - | `count_gold_egg` |
 | 0xDE415994 | 10 | - | - |
-| 0x169C1EA3 | 11 | - | `menu_release` |
+| 0x169C1EA3 | 11 | Checks if the Yo-kai Pad menu has been unlocked. | `menu_release` |
 | 0xA70E53DC | 12 | - | - |
 | 0x99EF4DEE | 13 | - | - |
 | 0x5CAB924C | 14 | - | `passcomm_num` |
 | 0x3ABC5212 | 15 | - | `scratch_count` |
-| 0xA45A65EC | 16 | - | `gacha_use_count` |
+| 0xA45A65EC | 16 | Stores how many Crank-a-kai attempts are left. | `gacha_use_count` |
 | 0x191A188B | 17 | - | - |
 | 0x8EC8C103 | 18 | - | - |
-| 0x497DA933 | 19 | - | `count_tumble` |
-| 0x0646F45E (0x646F45E) | 20 | - | `story_chara_num` |
+| 0x497DA933 | 19 | Counts the amount of times the player has tripped. | `count_tumble` |
+| 0x0646F45E (0x646F45E) | 20 | Yo-kai Cap reduction, Yo-kai Cap = MaxCap - ThisFlag. | `story_chara_num` |
 | 0x81B5A9FC | 21 | - | `wanted_no` |
 | 0xB5891C2B | 22 | - | `wanted_phase` |
 | 0xA938C2D5 | 23 | - | `wanted_act_no` |
@@ -3624,7 +3624,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x42A66AF6 | 29 | - | - |
 | 0xE4ED480E | 30 | - | - |
 | 0xEC5A92F8 | 31 | - | `wanted_continuum_clear` |
-| 0xDE3AEC45 | 32 | - | `bad_time_change` |
+| 0xDE3AEC45 | 32 | Checks how many times the player has changed the system time. | `bad_time_change` |
 | 0x2F508D80 | 33 | - | - |
 | 0x870695F5 | 35 | - | `best_record_rank` |
 | 0x18CACF54 | 36 | - | - |
@@ -4559,11 +4559,11 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x0646643E (0x646643E) | 6 | - | `tmp_to_eyshower` |
 | 0xA50927A3 | 7 | - | `tmp_pass_idx` |
 | 0x88B8AF7B | 8 | - | `tmp_seek_type` |
-| 0x619DE8E8 | 9 | - | `tmp_seek_num` |
-| 0x20F64979 | 10 | - | `tmp_seek_get_num` |
+| 0x619DE8E8 | 9 | Total Amount of NPCs hiding in the current Hide & Seek match. | `tmp_seek_num` |
+| 0x20F64979 | 10 | Total Amount of NPCs found in the current Hide & Seek match. | `tmp_seek_get_num` |
 | 0x26BF0B6E | 11 | - | `tmp_quest_time` |
 | 0x8D489757 | 12 | - | `tmp_seek_rest_num` |
-| 0x4833746A | 13 | - | `tmp_seek_music` |
+| 0x4833746A | 13 | Hide & Seek Music? | `tmp_seek_music` |
 | 0x8B83BF48 | 14 | - | - |
 | 0x7FBDDA81 | 15 | - | - |
 | 0x90F2EA2A | 18 | - | `orgeTimeDoorAppear_minite` |
@@ -4596,16 +4596,16 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xC4F36BD5 | 57 | - | - |
 | 0xD3C595A5 | 59 | Hour set when the player uses the alarm clock. | `tmp_alarm_time_hour` |
 | 0x8AD93348 | 64 | - | `force_win_type` |
-| 0xB9F63984 | 65 | - | `tmp_gacha_coin_1` |
-| 0x20FF683E | 66 | - | `tmp_gacha_coin_2` |
-| 0x57F858A8 | 67 | - | `tmp_gacha_coin_3` |
-| 0xC99CCD0B | 68 | - | `tmp_gacha_coin_4` |
-| 0xD797E46B | 69 | - | `tmp_gacha_game_coin_num` |
+| 0xB9F63984 | 65 | Crank-a-kai Coin ItemID byte #1. | `tmp_gacha_coin_1` |
+| 0x20FF683E | 66 | Crank-a-kai Coin ItemID byte #2. | `tmp_gacha_coin_2` |
+| 0x57F858A8 | 67 | Crank-a-kai Coin ItemID byte #3. | `tmp_gacha_coin_3` |
+| 0xC99CCD0B | 68 | Crank-a-kai Coin ItemID byte #4. | `tmp_gacha_coin_4` |
+| 0xD797E46B | 69 | Temp Playcoin spent counter | `tmp_gacha_game_coin_num` |
 | 0x8D372F06 | 70 | - | `tmp_gacha_prize_1` |
 | 0x143E7EBC | 71 | - | `tmp_gacha_prize_2` |
 | 0x63394E2A | 72 | - | `tmp_gacha_prize_3` |
 | 0xFD5DDB89 | 73 | - | `tmp_gacha_prize_4` |
-| 0xEEC4744B | 74 | - | `tmp_gacha_type` |
+| 0xEEC4744B | 74 | Capsule Data: 0 = Success, 1 = Oni Crank-a-kai? 2 = Noko? 254 = Out of capsules? 255 = Reset/Reroll? | `tmp_gacha_type` |
 | 0xB8C58433 | 75 | - | `tmp_quest_rslt_update` |
 | 0xA3BEB26B | 76 | - | `tmp_quest_tlk_cnt` |
 | 0x294D7F32 | 77 | - | - |
