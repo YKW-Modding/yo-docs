@@ -2608,7 +2608,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x2B660368 | 29 | - | - |
 | 0xEC5A92F8 | 30 | - | `wanted_continuum_clear` |
 | 0x0D6B2DF9 (0xD6B2DF9) | 31 | - | - |
-| 0xDE3AEC45 | 32 | - | `bad_time_change` |
+| 0xDE3AEC45 | 32 | Checks how many times the player has changed the system time. | `bad_time_change` |
 | 0x2F508D80 | 33 | - | - |
 | 0xC86C09D6 | 34 | - | `quest_t106d45` |
 | 0x870695F5 | 35 | - | `best_record_rank` |
@@ -2616,7 +2616,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xF19E0A16 | 37 | - | - |
 | 0x8064E85B | 38 | Checks which Cycle the player has. | `bicycle_color_num` |
 | 0xEC346E56 | 39 | Checks which bicycle bell the player has. | `bicycle_bell_num` |
-| 0x3238D758 | 40 | - | `climb_pole_lv` |
+| 0x3238D758 | 40 | Checks how many times the player has climbed the school pole. | `climb_pole_lv` |
 | 0x0CC76FEE (0xCC76FEE) | 41 | - | - |
 | 0x95CE3E54 | 42 | - | - |
 | 0xE2C90EC2 | 43 | - | - |
@@ -3131,7 +3131,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xDA9B8A74 | 589 | - | - |
 | 0xF4204FA3 | 590 | - | `cnt_diary` |
 | 0x4C79CA23 | 591 | - | - |
-| 0x3AE69C16 | 592 | - | `dinner_rotation` |
+| 0x3AE69C16 | 592 | Holds the dinner rotation. | `dinner_rotation` |
 | 0x18801635 | 593 | - | `flg_byte_y211010_item` |
 | 0x01055280 (0x1055280) | 594 | - | - |
 | 0xE92B41BB | 595 | Travelling Komasan Steps; `08` is at San Fantastico where he gives you the Oh My Swirls! Yo-kai Pad Wallpaper. | - |
@@ -3932,10 +3932,10 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x08BAAEBB (0x8BAAEBB) | 51 | - | - |
 | 0x91B3FF01 | 52 | - | - |
 | 0x7D260B33 | 55 | - | - |
-| 0xB9F63984 | 64 | - | `tmp_gacha_coin_1` |
-| 0x20FF683E | 65 | - | `tmp_gacha_coin_2` |
-| 0x57F858A8 | 66 | - | `tmp_gacha_coin_3` |
-| 0xC99CCD0B | 67 | - | `tmp_gacha_coin_4` |
+| 0xB9F63984 | 64 | Crank-a-kai Coin ItemID byte #1. | `tmp_gacha_coin_1` |
+| 0x20FF683E | 65 | Crank-a-kai Coin ItemID byte #2. | `tmp_gacha_coin_2` |
+| 0x57F858A8 | 66 | Crank-a-kai Coin ItemID byte #3. | `tmp_gacha_coin_3` |
+| 0xC99CCD0B | 67 | Crank-a-kai Coin ItemID byte #4. | `tmp_gacha_coin_4` |
 | 0xD797E46B | 68 | Temp Playcoin spent counter | `tmp_gacha_game_coin_num` |
 | 0xEEC4744B | 69 | Capsule Data: 0 = Success, 1 = Oni Crank-a-kai? 2 = Noko? 254 = Out of capsules? 255 = Reset/Reroll? | `tmp_gacha_type` |
 | 0xA3BEB26B | 70 | - | `tmp_quest_tlk_cnt` |
