@@ -80,7 +80,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x72A20DD2             | 104  | - | - |
 | 0x40558F58             | 105  | Checks if you can access the Secret Closet? | `open_secret_closet` |
 | 0x29CB76D7             | 106  | - | - |
-| 0xAAE71453             | 107  | Checks if you have beaten Super Red Paws/Swirlious Omai once. | - |
+| 0xAAE71453             | 107  | Checks if you have beaten Super Red Paws/Swirlious Omai once. | `YBK_gateopen_goku` |
 | 0x90D6104C             | 108  | - | - |
 | 0x4631101A             | 109  | - | - |
 | 0x99FAD5EA             | 110  | Checks if you can do VIP Links. | - |
@@ -169,10 +169,10 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x65CA41F3             | 218  | Checks if the story scene ev01_0900 has been seen. (The scene where Sgt. Burly says to get four Move-Out Members) | `ev01_0900` |
 | 0x18BDB5B6             | 219  | Checks if the story scene ev01_0950 has been seen. (The scene where you return after running away from Gargaros | `ev01_0950` |
 | 0xD3DAEACA             | 220  | Checks if you have seen the end of Chapter 1. | `c01_end` |
-| 0x69EA8073             | 221  | Checks if you have befriended Squeeky in "Scout! Friend Chance!" when first clearing it. | - |
-| 0x9602FD68             | 222  | Checks if you have befriended Hungramps in "Scout! Friend Chance!" when first clearing it. | - |
-| 0x571497E1             | 223  | Checks if you have befriended Hissfit in "Scout! Friend Chance!" when first clearing it. | - |
-| 0xA1DC0D5A             | 224  | Checks if you have befriended Pupsicle in "Scout! Friend Chance!" when first clearing it. | - |
+| 0x69EA8073             | 221  | Checks if you befriended Squeeky in "Scout! Friend Chance!" when first clearing it. | `join_in_y317000` |
+| 0x9602FD68             | 222  | Checks if you befriended Hungramps in "Scout! Friend Chance!" when first clearing it. | `join_in_y167000` |
+| 0x571497E1             | 223  | Checks if you befriended Hissfit in "Scout! Friend Chance!" when first clearing it. | `join_in_y233000` |
+| 0xA1DC0D5A             | 224  | Checks if you befriended Pupsicle in "Scout! Friend Chance!" when first clearing it. | `join_in_y162000` |
 | 0xED4D62E5             | 226  | Checks if the story scene ev02_0100 has been seen. | `ev02_0100` |
 | 0xEF0BDCBC             | 227  | Checks if the story scene ev02_0200 has been seen. | `ev02_0200` |
 | 0x927C28F9             | 228  | Checks if the story scene ev02_0250 has been seen. | `ev02_0250` |
@@ -1468,7 +1468,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xA2829D2B             | 24   | - | - |
 | 0x2E89CCA2             | 25   | - | - |
 | 0x29D73FD6             | 27   | - | - |
-| 0xB2F37C93             | 29   | Checks how many Insignias you can place on the statues. | - |
+| 0xB2F37C93             | 29   | Checks how many Insignias you can place on the statues. | `badge_count_day` |
 | 0x742405E9             | 30   | - | `badge_count_100` |
 | 0xD57270E7             | 31   | - | - |
 | 0x22A41C38             | 32   | - | `yokaicircle_release` |
