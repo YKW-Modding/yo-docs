@@ -1632,11 +1632,11 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xFE5C6631 | 1617 | Checks if the password O4O2L9L8 has been used. | `flg_password_1143` |
 | 0x6038F392 | 1618 | Checks if the password O0V3U7U5 has been used. | `flg_password_1144` |
 | 0x8E75EB4C | 1619 | Checks if the story scene ev13_0900 has been seen. | `ev13_0900` |
-| 0x59010A18 | 1620 | - | `day_flg_qs0091` |
-| 0xC0085BA2 | 1621 | - | `day_flg_qs0092` |
-| 0xB70F6B34 | 1622 | - | `day_flg_qs0093` |
-| 0x296BFE97 | 1623 | - | `day_flg_qs0094` |
-| 0x5E6CCE01 | 1624 | - | `day_flg_qs0095` |
+| 0x59010A18 | 1620 | Checks if you have fought Unfairy today. | `day_flg_qs0091` |
+| 0xC0085BA2 | 1621 | Checks if you have fought Unkaind today. | `day_flg_qs0092` |
+| 0xB70F6B34 | 1622 | Checks if you have fought Untidy today. | `day_flg_qs0093` |
+| 0x296BFE97 | 1623 | Checks if you have fought Unpleasant today. | `day_flg_qs0094` |
+| 0x5E6CCE01 | 1624 | Checks if you have fought Unkeen today. | `day_flg_qs0095` |
 | 0x4539B4E4 | 1625 | Checks if you can buy the Cirrus Cycle. | `flg_race_01_01` |
 | 0xDC30E55E | 1626 | Checks if you can buy the Door Bell. | `flg_race_01_02` |
 | 0x578C1B0A | 1627 | Checks if you can buy the Seaside Cycle. | `flg_race_02_01` |
@@ -2147,7 +2147,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xFFFB704E | 2132 | - | `nazonazo_t106g00_02` |
 | 0x88FC40D8 | 2133 | - | `nazonazo_t106g00_03` |
 | 0x1698D57B | 2134 | - | `nazonazo_t106g00_04` |
-| 0x6871A0EB | 2135 | - | `day_flg_qs0123_end` |
+| 0x6871A0EB | 2135 | The difference between this and `day_flg_x461000` is unclear. This daily flag is linked to the end of the Quest Gera Gera Good-Byes. | `day_flg_qs0123_end` |
 | 0x411DA171 | 2136 | Checks if you have fought Kabuking today. | `day_flg_x461000` |
 | 0x31DF2538 | 2137 | Checks if you have met Kabuking. | `flg_x461000_first` |
 | 0x1EF4D847 | 2138 | - | `territory_t107g00_01` |
