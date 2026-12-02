@@ -2599,7 +2599,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x0646F45E (0x646F45E) | 20 | Yo-kai Cap reduction, Yo-kai Cap = MaxCap - ThisFlag. | `story_chara_num` |
 | 0x81B5A9FC | 21 | - | `wanted_no` |
 | 0xB5891C2B | 22 | - | `wanted_phase` |
-| 0xA938C2D5 | 23 | Wanted Yo-criminal Data. Set it to 19-24 to make a Yo-criminal appear in Shopper's Row, 1-6 for Uptown Springdale, etc and 0 for None. The specific number changes which Yo-criminal spawns. | `wanted_act_no` |
+| 0xA938C2D5 | 23 | The specific number changes which Yo-criminal spawns and where. For example 1-6 makes an Uptown Springdale Yo-criminal appear, 0 makes None. | `wanted_act_no` |
 | 0x9076E662 | 24 | - | - |
 | 0xAB951AD4 | 25 | First 2 digits of the year section of the Date where the Wanted Yo-criminal leaves. | `wanted_limit_year1` |
 | 0x329C4B6E | 26 | Last 2 digits of the year section of the Date where the Wanted Yo-criminal leaves. | `wanted_limit_year2` |
