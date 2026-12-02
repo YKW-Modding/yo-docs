@@ -27,10 +27,10 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x04FA47F4 (0x4FA47F4) | 36   | Checks if you have completed your Movie Collection. | `event_comp_notice` |
 | 0x40BA71A2             | 37   | - | - |
 | 0x7FA66054             | 38   | Checks if you have completed your Music Collection. | `sound_comp_notice` |
-| 0xAB5B9E4E             | 39   | - | `new_trophy_notice` |
+| 0xAB5B9E4E             | 39   | Checks if you have gotten a new trophy. | `new_trophy_notice` |
 | 0xAFF78D0C             | 40   | - | - |
 | 0x0030A6B0 (0x30A6B0)  | 41   | Checks if you have unlocked the Crank-a-kai. | `gacha_release` |
-| 0xD09164E7             | 42   | - | `gacha_valid` |
+| 0xD09164E7             | 42   | Checks if you can use the Crank-a-kai. | `gacha_valid` |
 | 0x23129852             | 49   | Checks if you can use Soulcery. | `kon_release` |
 | 0x26E38A5C             | 52   | - | - |
 | 0x51E4BACA             | 53   | - | - |
@@ -1449,9 +1449,9 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xA45A65EC             | 2    | Checks how many Crank-a-kai pulls you have. | `gacha_use_count` |
 | 0x9076E662             | 3    | - | - |
 | 0x2F508D80             | 4    | - | - |
-| 0xDE3AEC45             | 5    | Checks if you have manually altered the time on the console. | `bad_time_change` |
+| 0xDE3AEC45             | 5    | Checks how many times you have changed the system time. | `bad_time_change` |
 | 0x5CAB924C             | 6    | Checks how many Wandering Yo-kai you have. | `passcomm_num` |
-| 0xAFD49481             | 7    | - | `trade_count` |
+| 0xAFD49481             | 7    | Checks how many times you have traded? | `trade_count` |
 | 0xC7AC3064             | 8    | - | - |
 | 0xB004D541             | 9    | - | - |
 | 0x3E80ECFC             | 11   | - | `soul_create_count` |
