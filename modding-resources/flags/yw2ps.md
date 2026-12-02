@@ -3936,7 +3936,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x20FF683E | 65 | Crank-a-kai Coin ItemID byte #2. | `tmp_gacha_coin_2` |
 | 0x57F858A8 | 66 | Crank-a-kai Coin ItemID byte #3. | `tmp_gacha_coin_3` |
 | 0xC99CCD0B | 67 | Crank-a-kai Coin ItemID byte #4. | `tmp_gacha_coin_4` |
-| 0xD797E46B | 68 | Temp Playcoin spent counter | `tmp_gacha_game_coin_num` |
+| 0xD797E46B | 68 | Temporary Playcoin spent counter. | `tmp_gacha_game_coin_num` |
 | 0xEEC4744B | 69 | Capsule Data: 0 = Success, 1 = Oni Crank-a-kai? 2 = Noko? 254 = Out of capsules? 255 = Reset/Reroll? | `tmp_gacha_type` |
 | 0xA3BEB26B | 70 | - | `tmp_quest_tlk_cnt` |
 | 0xB8C58433 | 72 | - | `tmp_quest_rslt_update` |
