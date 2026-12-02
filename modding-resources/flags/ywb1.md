@@ -1118,139 +1118,139 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x60E3A2C8             | 1990 | Checks if the Swirlious Amulet has been made. | `cmb_ep_0131` |
 | 0xF9EAF372             | 1991 | Checks if the Red Paws Amulet has been made. | `cmb_ep_0132` |
 | 0x8EEDC3E4             | 1992 | Checks if the Vampbloom Bauble has been made. | `cmb_ep_0133` |
-| 0xD8032A44             | 1993 | - | `new_cmb_ep_0001` |
-| 0x410A7BFE             | 1994 | - | `new_cmb_ep_0002` |
-| 0x360D4B68             | 1995 | - | `new_cmb_ep_0003` |
-| 0xA869DECB             | 1996 | - | `new_cmb_ep_0004` |
-| 0xDF6EEE5D             | 1997 | - | `new_cmb_ep_0005` |
-| 0x4667BFE7             | 1998 | - | `new_cmb_ep_0006` |
-| 0x31608F71             | 1999 | - | `new_cmb_ep_0007` |
-| 0xA1DF92E0             | 2000 | - | `new_cmb_ep_0008` |
-| 0xD6D8A276             | 2001 | - | `new_cmb_ep_0009` |
-| 0xB61F2B93             | 2002 | - | `new_cmb_ep_0010` |
-| 0xC1181B05             | 2003 | - | `new_cmb_ep_0011` |
-| 0x58114ABF             | 2004 | - | `new_cmb_ep_0012` |
-| 0x2F167A29             | 2005 | - | `new_cmb_ep_0013` |
-| 0xB172EF8A             | 2006 | - | `new_cmb_ep_0014` |
-| 0xC675DF1C             | 2007 | - | `new_cmb_ep_0015` |
-| 0x5F7C8EA6             | 2008 | - | `new_cmb_ep_0016` |
-| 0x287BBE30             | 2009 | - | `new_cmb_ep_0017` |
-| 0xB8C4A3A1             | 2010 | - | `new_cmb_ep_0018` |
-| 0xCFC39337             | 2011 | - | `new_cmb_ep_0019` |
-| 0x9D327850             | 2012 | - | `new_cmb_ep_0020` |
-| 0xEA3548C6             | 2013 | - | `new_cmb_ep_0021` |
-| 0x733C197C             | 2014 | - | `new_cmb_ep_0022` |
-| 0x043B29EA (0x43B29EA) | 2015 | - | `new_cmb_ep_0023` |
-| 0x9A5FBC49             | 2016 | - | `new_cmb_ep_0024` |
-| 0xED588CDF             | 2017 | - | `new_cmb_ep_0025` |
-| 0x7451DD65             | 2018 | - | `new_cmb_ep_0026` |
-| 0x0356EDF3 (0x356EDF3) | 2019 | - | `new_cmb_ep_0027` |
-| 0x93E9F062             | 2020 | - | `new_cmb_ep_0028` |
-| 0xE4EEC0F4             | 2021 | - | `new_cmb_ep_0029` |
-| 0x84294911             | 2022 | - | `new_cmb_ep_0030` |
-| 0xF32E7987             | 2023 | - | `new_cmb_ep_0031` |
-| 0x6A27283D             | 2024 | - | `new_cmb_ep_0032` |
-| 0x1D2018AB             | 2025 | - | `new_cmb_ep_0033` |
-| 0x83448D08             | 2026 | - | `new_cmb_ep_0034` |
-| 0xF443BD9E             | 2027 | - | `new_cmb_ep_0035` |
-| 0x6D4AEC24             | 2028 | - | `new_cmb_ep_0036` |
-| 0x1A4DDCB2             | 2029 | - | `new_cmb_ep_0037` |
-| 0x8AF2C123             | 2030 | - | `new_cmb_ep_0038` |
-| 0xFDF5F1B5             | 2031 | - | `new_cmb_ep_0039` |
-| 0xCB68DFD6             | 2032 | - | `new_cmb_ep_0040` |
-| 0xBC6FEF40             | 2033 | - | `new_cmb_ep_0041` |
-| 0x2566BEFA             | 2034 | - | `new_cmb_ep_0042` |
-| 0x52618E6C             | 2035 | - | `new_cmb_ep_0043` |
-| 0xCC051BCF             | 2036 | - | `new_cmb_ep_0044` |
-| 0xBB022B59             | 2037 | - | `new_cmb_ep_0045` |
-| 0x220B7AE3             | 2038 | - | `new_cmb_ep_0046` |
-| 0x550C4A75             | 2039 | - | `new_cmb_ep_0047` |
-| 0xC5B357E4             | 2040 | - | `new_cmb_ep_0048` |
-| 0xB2B46772             | 2041 | - | `new_cmb_ep_0049` |
-| 0xD273EE97             | 2042 | - | `new_cmb_ep_0050` |
-| 0xA574DE01             | 2043 | - | `new_cmb_ep_0051` |
-| 0x3C7D8FBB             | 2044 | - | `new_cmb_ep_0052` |
-| 0x4B7ABF2D             | 2045 | - | `new_cmb_ep_0053` |
-| 0xD51E2A8E             | 2046 | - | `new_cmb_ep_0054` |
-| 0xA2191A18             | 2047 | - | `new_cmb_ep_0055` |
-| 0x3B104BA2             | 2048 | - | `new_cmb_ep_0056` |
-| 0x4C177B34             | 2049 | - | `new_cmb_ep_0057` |
-| 0xDCA866A5             | 2050 | - | `new_cmb_ep_0058` |
-| 0xABAF5633             | 2051 | - | `new_cmb_ep_0059` |
-| 0xF95EBD54             | 2052 | - | `new_cmb_ep_0060` |
-| 0x8E598DC2             | 2053 | - | `new_cmb_ep_0061` |
-| 0x1750DC78             | 2054 | - | `new_cmb_ep_0062` |
-| 0x6057ECEE             | 2055 | - | `new_cmb_ep_0063` |
-| 0xFE33794D             | 2056 | - | `new_cmb_ep_0064` |
-| 0x893449DB             | 2057 | - | `new_cmb_ep_0065` |
-| 0x103D1861             | 2058 | - | `new_cmb_ep_0066` |
-| 0x673A28F7             | 2059 | - | `new_cmb_ep_0067` |
-| 0xF7853566             | 2060 | - | `new_cmb_ep_0068` |
-| 0x808205F0             | 2061 | - | `new_cmb_ep_0069` |
-| 0xE0458C15             | 2062 | - | `new_cmb_ep_0070` |
-| 0x9742BC83             | 2063 | - | `new_cmb_ep_0071` |
-| 0x0E4BED39 (0xE4BED39) | 2064 | - | `new_cmb_ep_0072` |
-| 0x794CDDAF             | 2065 | - | `new_cmb_ep_0073` |
-| 0xE728480C             | 2066 | - | `new_cmb_ep_0074` |
-| 0x902F789A             | 2067 | - | `new_cmb_ep_0075` |
-| 0x09262920 (0x9262920) | 2068 | - | `new_cmb_ep_0076` |
-| 0x7E2119B6             | 2069 | - | `new_cmb_ep_0077` |
-| 0xEE9E0427             | 2070 | - | `new_cmb_ep_0078` |
-| 0x999934B1             | 2071 | - | `new_cmb_ep_0079` |
-| 0x67DD90DA             | 2072 | - | `new_cmb_ep_0080` |
-| 0x10DAA04C             | 2073 | - | `new_cmb_ep_0081` |
-| 0x89D3F1F6             | 2074 | - | `new_cmb_ep_0082` |
-| 0xFED4C160             | 2075 | - | `new_cmb_ep_0083` |
-| 0x60B054C3             | 2076 | - | `new_cmb_ep_0084` |
-| 0x17B76455             | 2077 | - | `new_cmb_ep_0085` |
-| 0x8EBE35EF             | 2078 | - | `new_cmb_ep_0086` |
-| 0xF9B90579             | 2079 | - | `new_cmb_ep_0087` |
-| 0x690618E8             | 2080 | - | `new_cmb_ep_0088` |
-| 0x1E01287E             | 2081 | - | `new_cmb_ep_0089` |
-| 0x7EC6A19B             | 2082 | - | `new_cmb_ep_0090` |
-| 0x09C1910D (0x9C1910D) | 2083 | - | `new_cmb_ep_0091` |
-| 0x90C8C0B7             | 2084 | - | `new_cmb_ep_0092` |
-| 0xE7CFF021             | 2085 | - | `new_cmb_ep_0093` |
-| 0x79AB6582             | 2086 | - | `new_cmb_ep_0094` |
-| 0x0EAC5514 (0xEAC5514) | 2087 | - | `new_cmb_ep_0095` |
-| 0x97A504AE             | 2088 | - | `new_cmb_ep_0096` |
-| 0xE0A23438             | 2089 | - | `new_cmb_ep_0097` |
-| 0x701D29A9             | 2090 | - | `new_cmb_ep_0098` |
-| 0x071A193F (0x71A193F) | 2091 | - | `new_cmb_ep_0099` |
-| 0xAEC670E5             | 2092 | - | `new_cmb_ep_0100` |
-| 0xD9C14073             | 2093 | - | `new_cmb_ep_0101` |
-| 0x40C811C9             | 2094 | - | `new_cmb_ep_0102` |
-| 0x37CF215F             | 2095 | - | `new_cmb_ep_0103` |
-| 0xA9ABB4FC             | 2096 | - | `new_cmb_ep_0104` |
-| 0xDEAC846A             | 2097 | - | `new_cmb_ep_0105` |
-| 0x47A5D5D0             | 2098 | - | `new_cmb_ep_0106` |
-| 0x30A2E546             | 2099 | - | `new_cmb_ep_0107` |
-| 0xA01DF8D7             | 2100 | - | `new_cmb_ep_0108` |
-| 0xD71AC841             | 2101 | - | `new_cmb_ep_0109` |
-| 0xB7DD41A4             | 2102 | - | `new_cmb_ep_0110` |
-| 0xC0DA7132             | 2103 | - | `new_cmb_ep_0111` |
-| 0x59D32088             | 2104 | - | `new_cmb_ep_0112` |
-| 0x2ED4101E             | 2105 | - | `new_cmb_ep_0113` |
-| 0xB0B085BD             | 2106 | - | `new_cmb_ep_0114` |
-| 0xC7B7B52B             | 2107 | - | `new_cmb_ep_0115` |
-| 0x5EBEE491             | 2108 | - | `new_cmb_ep_0116` |
-| 0x29B9D407             | 2109 | - | `new_cmb_ep_0117` |
-| 0xB906C996             | 2110 | - | `new_cmb_ep_0118` |
-| 0xCE01F900             | 2111 | - | `new_cmb_ep_0119` |
-| 0x9CF01267             | 2112 | - | `new_cmb_ep_0120` |
-| 0xEBF722F1             | 2113 | - | `new_cmb_ep_0121` |
-| 0x72FE734B             | 2114 | - | `new_cmb_ep_0122` |
-| 0x05F943DD (0x5F943DD) | 2115 | - | `new_cmb_ep_0123` |
-| 0x9B9DD67E             | 2116 | - | `new_cmb_ep_0124` |
-| 0xEC9AE6E8             | 2117 | - | `new_cmb_ep_0125` |
-| 0x7593B752             | 2118 | - | `new_cmb_ep_0126` |
-| 0x029487C4 (0x29487C4) | 2119 | - | `new_cmb_ep_0127` |
-| 0x922B9A55             | 2120 | - | `new_cmb_ep_0128` |
-| 0xE52CAAC3             | 2121 | - | `new_cmb_ep_0129` |
-| 0x85EB2326             | 2122 | - | `new_cmb_ep_0130` |
-| 0xF2EC13B0             | 2123 | - | `new_cmb_ep_0131` |
-| 0x6BE5420A             | 2124 | - | `new_cmb_ep_0132` |
-| 0x1CE2729C             | 2125 | - | `new_cmb_ep_0133` |
+| 0xD8032A44             | 1993 | NEW! flag for Apprentice Sword | `new_cmb_ep_0001` |
+| 0x410A7BFE             | 1994 | NEW! flag for Starling Sword | `new_cmb_ep_0002` |
+| 0x360D4B68             | 1995 | NEW! flag for Blunt Sword | `new_cmb_ep_0003` |
+| 0xA869DECB             | 1996 | NEW! flag for Worn Bangle | `new_cmb_ep_0004` |
+| 0xDF6EEE5D             | 1997 | NEW! flag for Cheap Bracelet | `new_cmb_ep_0005` |
+| 0x4667BFE7             | 1998 | NEW! flag for Dirty Bracelet | `new_cmb_ep_0006` |
+| 0x31608F71             | 1999 | NEW! flag for Warped Wand | `new_cmb_ep_0007` |
+| 0xA1DF92E0             | 2000 | NEW! flag for Simple Stick | `new_cmb_ep_0008` |
+| 0xD6D8A276             | 2001 | NEW! flag for Sinister Stick | `new_cmb_ep_0009` |
+| 0xB61F2B93             | 2002 | NEW! flag for Rusty Ring | `new_cmb_ep_0010` |
+| 0xC1181B05             | 2003 | NEW! flag for Ugly Ring | `new_cmb_ep_0011` |
+| 0x58114ABF             | 2004 | NEW! flag for Bone Ring | `new_cmb_ep_0012` |
+| 0x2F167A29             | 2005 | NEW! flag for Round Shield | `new_cmb_ep_0013` |
+| 0xB172EF8A             | 2006 | NEW! flag for Wooden Shield | `new_cmb_ep_0014` |
+| 0xC675DF1C             | 2007 | NEW! flag for Bathhouse Bucket | `new_cmb_ep_0015` |
+| 0x5F7C8EA6             | 2008 | NEW! flag for Aged Charm | `new_cmb_ep_0016` |
+| 0x287BBE30             | 2009 | NEW! flag for Patched-Up Charm | `new_cmb_ep_0017` |
+| 0xB8C4A3A1             | 2010 | NEW! flag for Basic Belt | `new_cmb_ep_0018` |
+| 0xCFC39337             | 2011 | NEW! flag for Plain Sash | `new_cmb_ep_0019` |
+| 0x9D327850             | 2012 | NEW! flag for Grubby Belt | `new_cmb_ep_0020` |
+| 0xEA3548C6             | 2013 | NEW! flag for Rustic Amulet | `new_cmb_ep_0021` |
+| 0x733C197C             | 2014 | NEW! flag for Black Charm | `new_cmb_ep_0022` |
+| 0x043B29EA (0x43B29EA) | 2015 | NEW! flag for Catfish Bauble | `new_cmb_ep_0023` |
+| 0x9A5FBC49             | 2016 | NEW! flag for Broken Bell | `new_cmb_ep_0024` |
+| 0xED588CDF             | 2017 | NEW! flag for Star Pupil's Sword | `new_cmb_ep_0025` |
+| 0x7451DD65             | 2018 | NEW! flag for Nightingale Sword | `new_cmb_ep_0026` |
+| 0x0356EDF3 (0x356EDF3) | 2019 | NEW! flag for Oni Smasher | `new_cmb_ep_0027` |
+| 0x93E9F062             | 2020 | NEW! flag for Lethal Hammer | `new_cmb_ep_0028` |
+| 0xE4EEC0F4             | 2021 | NEW! flag for Kitchen Knife | `new_cmb_ep_0029` |
+| 0x84294911             | 2022 | NEW! flag for Striped Bracelet | `new_cmb_ep_0030` |
+| 0xF32E7987             | 2023 | NEW! flag for Spotty Bracelet | `new_cmb_ep_0031` |
+| 0x6A27283D             | 2024 | NEW! flag for Colorful Bracelet | `new_cmb_ep_0032` |
+| 0x1D2018AB             | 2025 | NEW! flag for Killer Bracelet | `new_cmb_ep_0033` |
+| 0x83448D08             | 2026 | NEW! flag for Weird Wand | `new_cmb_ep_0034` |
+| 0xF443BD9E             | 2027 | NEW! flag for Snazzy Stick | `new_cmb_ep_0035` |
+| 0x6D4AEC24             | 2028 | NEW! flag for Three-Head Wand | `new_cmb_ep_0036` |
+| 0x1A4DDCB2             | 2029 | NEW! flag for Skull on a Stick | `new_cmb_ep_0037` |
+| 0x8AF2C123             | 2030 | NEW! flag for Rad Rod | `new_cmb_ep_0038` |
+| 0xFDF5F1B5             | 2031 | NEW! flag for Dawn Ring | `new_cmb_ep_0039` |
+| 0xCB68DFD6             | 2032 | NEW! flag for Rainbow Ring | `new_cmb_ep_0040` |
+| 0xBC6FEF40             | 2033 | NEW! flag for Backbone Ring | `new_cmb_ep_0041` |
+| 0x2566BEFA             | 2034 | NEW! flag for Gilded Ring | `new_cmb_ep_0042` |
+| 0x52618E6C             | 2035 | NEW! flag for Ring of Insight | `new_cmb_ep_0043` |
+| 0xCC051BCF             | 2036 | NEW! flag for Sturdy Shield | `new_cmb_ep_0044` |
+| 0xBB022B59             | 2037 | NEW! flag for Iron Shield | `new_cmb_ep_0045` |
+| 0x220B7AE3             | 2038 | NEW! flag for Pigbucket | `new_cmb_ep_0046` |
+| 0x550C4A75             | 2039 | NEW! flag for Trash Can Lid | `new_cmb_ep_0047` |
+| 0xC5B357E4             | 2040 | NEW! flag for Elegant Shield | `new_cmb_ep_0048` |
+| 0xB2B46772             | 2041 | NEW! flag for Warm Charm | `new_cmb_ep_0049` |
+| 0xD273EE97             | 2042 | NEW! flag for Fragrant Charm | `new_cmb_ep_0050` |
+| 0xA574DE01             | 2043 | NEW! flag for One-Eyed Pouch | `new_cmb_ep_0051` |
+| 0x3C7D8FBB             | 2044 | NEW! flag for Sturdy Bag | `new_cmb_ep_0052` |
+| 0x4B7ABF2D             | 2045 | NEW! flag for Plain Pendant | `new_cmb_ep_0053` |
+| 0xD51E2A8E             | 2046 | NEW! flag for Spirit Charm | `new_cmb_ep_0054` |
+| 0xA2191A18             | 2047 | NEW! flag for Round-Buckle Belt | `new_cmb_ep_0055` |
+| 0x3B104BA2             | 2048 | NEW! flag for Flashy Sash | `new_cmb_ep_0056` |
+| 0x4C177B34             | 2049 | NEW! flag for Sturdy Sash | `new_cmb_ep_0057` |
+| 0xDCA866A5             | 2050 | NEW! flag for Designer Belt | `new_cmb_ep_0058` |
+| 0xABAF5633             | 2051 | NEW! flag for Spiteful Sash | `new_cmb_ep_0059` |
+| 0xF95EBD54             | 2052 | NEW! flag for Elegant Amulet | `new_cmb_ep_0060` |
+| 0x8E598DC2             | 2053 | NEW! flag for Flower Charm | `new_cmb_ep_0061` |
+| 0x1750DC78             | 2054 | NEW! flag for Wht. Catfish Bauble | `new_cmb_ep_0062` |
+| 0x6057ECEE             | 2055 | NEW! flag for Cat Bell | `new_cmb_ep_0063` |
+| 0xFE33794D             | 2056 | NEW! flag for Dimmy Amulet | `new_cmb_ep_0064` |
+| 0x893449DB             | 2057 | NEW! flag for Master’s Sword | `new_cmb_ep_0065` |
+| 0x103D1861             | 2058 | NEW! flag for Raven’s Blade | `new_cmb_ep_0066` |
+| 0x673A28F7             | 2059 | NEW! flag for Oni Smasher (Red) | `new_cmb_ep_0067` |
+| 0xF7853566             | 2060 | NEW! flag for Oni Smasher (Blue) | `new_cmb_ep_0068` |
+| 0x808205F0             | 2061 | NEW! flag for Skull Hammer | `new_cmb_ep_0069` |
+| 0xE0458C15             | 2062 | NEW! flag for Blue Bracelet | `new_cmb_ep_0070` |
+| 0x9742BC83             | 2063 | NEW! flag for Kooky Bracelet | `new_cmb_ep_0071` |
+| 0x0E4BED39 (0xE4BED39) | 2064 | NEW! flag for Steel Handcuff | `new_cmb_ep_0072` |
+| 0x794CDDAF             | 2065 | NEW! flag for Go-Go Bracelet | `new_cmb_ep_0073` |
+| 0xE728480C             | 2066 | NEW! flag for Turnabracelet | `new_cmb_ep_0074` |
+| 0x902F789A             | 2067 | NEW! flag for Wand of Chaos | `new_cmb_ep_0075` |
+| 0x09262920 (0x9262920) | 2068 | NEW! flag for Splendid Stick | `new_cmb_ep_0076` |
+| 0x7E2119B6             | 2069 | NEW! flag for Triptych Stick | `new_cmb_ep_0077` |
+| 0xEE9E0427             | 2070 | NEW! flag for Wide-Eyed Wand | `new_cmb_ep_0078` |
+| 0x999934B1             | 2071 | NEW! flag for Pessimistick | `new_cmb_ep_0079` |
+| 0x67DD90DA             | 2072 | NEW! flag for Koma’s Pack | `new_cmb_ep_0080` |
+| 0x10DAA04C             | 2073 | NEW! flag for Slumber Ring | `new_cmb_ep_0081` |
+| 0x89D3F1F6             | 2074 | NEW! flag for Promise Ring | `new_cmb_ep_0082` |
+| 0xFED4C160             | 2075 | NEW! flag for Jawbone Ring | `new_cmb_ep_0083` |
+| 0x60B054C3             | 2076 | NEW! flag for Metallic Ring | `new_cmb_ep_0084` |
+| 0x17B76455             | 2077 | NEW! flag for Gleaming Ring | `new_cmb_ep_0085` |
+| 0x8EBE35EF             | 2078 | NEW! flag for Ring of Knowledge | `new_cmb_ep_0086` |
+| 0xF9B90579             | 2079 | NEW! flag for Turnaring | `new_cmb_ep_0087` |
+| 0x690618E8             | 2080 | NEW! flag for Alloy Shield | `new_cmb_ep_0088` |
+| 0x1E01287E             | 2081 | NEW! flag for Silver Shield | `new_cmb_ep_0089` |
+| 0x7EC6A19B             | 2082 | NEW! flag for Fine Pigbucket | `new_cmb_ep_0090` |
+| 0x09C1910D (0x9C1910D) | 2083 | NEW! flag for Hogbucket | `new_cmb_ep_0091` |
+| 0x90C8C0B7             | 2084 | NEW! flag for Giant Cauldron Lid | `new_cmb_ep_0092` |
+| 0xE7CFF021             | 2085 | NEW! flag for Force Shield | `new_cmb_ep_0093` |
+| 0x79AB6582             | 2086 | NEW! flag for Happy Charm | `new_cmb_ep_0094` |
+| 0x0EAC5514 (0xEAC5514) | 2087 | NEW! flag for Lucky Charm | `new_cmb_ep_0095` |
+| 0x97A504AE             | 2088 | NEW! flag for Pink Pouch | `new_cmb_ep_0096` |
+| 0xE0A23438             | 2089 | NEW! flag for Pink Bag | `new_cmb_ep_0097` |
+| 0x701D29A9             | 2090 | NEW! flag for Courage Pendant | `new_cmb_ep_0098` |
+| 0x071A193F (0x71A193F) | 2091 | NEW! flag for Turnacharm | `new_cmb_ep_0099` |
+| 0xAEC670E5             | 2092 | NEW! flag for Chic Belt | `new_cmb_ep_0100` |
+| 0xD9C14073             | 2093 | NEW! flag for Shinobi Sash | `new_cmb_ep_0101` |
+| 0x40C811C9             | 2094 | NEW! flag for Glutton’s Sash | `new_cmb_ep_0102` |
+| 0x37CF215F             | 2095 | NEW! flag for Ceremonial Sash | `new_cmb_ep_0103` |
+| 0xA9ABB4FC             | 2096 | NEW! flag for Bold Belt | `new_cmb_ep_0104` |
+| 0xDEAC846A             | 2097 | NEW! flag for Ancestral Sash | `new_cmb_ep_0105` |
+| 0x47A5D5D0             | 2098 | NEW! flag for Intriguing Amulet | `new_cmb_ep_0106` |
+| 0x30A2E546             | 2099 | NEW! flag for Aurora Charm | `new_cmb_ep_0107` |
+| 0xA01DF8D7             | 2100 | NEW! flag for Big Catfish Bauble | `new_cmb_ep_0108` |
+| 0xD71AC841             | 2101 | NEW! flag for Gold Catfish Bauble | `new_cmb_ep_0109` |
+| 0xB7DD41A4             | 2102 | NEW! flag for Cat’s Paw Bell | `new_cmb_ep_0110` |
+| 0xC0DA7132             | 2103 | NEW! flag for Turnabeads | `new_cmb_ep_0111` |
+| 0x59D32088             | 2104 | NEW! flag for U. Oni Smasher (Bk) | `new_cmb_ep_0112` |
+| 0x2ED4101E             | 2105 | NEW! flag for Sword of Solitude | `new_cmb_ep_0113` |
+| 0xB0B085BD             | 2106 | NEW! flag for Hi-Tech Wristband | `new_cmb_ep_0114` |
+| 0xC7B7B52B             | 2107 | NEW! flag for Whisped Wristband | `new_cmb_ep_0115` |
+| 0x5EBEE491             | 2108 | NEW! flag for Star Bracelet | `new_cmb_ep_0116` |
+| 0x29B9D407             | 2109 | NEW! flag for Peerless Bracelet | `new_cmb_ep_0117` |
+| 0xB906C996             | 2110 | NEW! flag for Dame Staff | `new_cmb_ep_0118` |
+| 0xCE01F900             | 2111 | NEW! flag for Staff of Judgment | `new_cmb_ep_0119` |
+| 0x9CF01267             | 2112 | NEW! flag for Tengu Fan | `new_cmb_ep_0120` |
+| 0xEBF722F1             | 2113 | NEW! flag for Mystery Ring | `new_cmb_ep_0121` |
+| 0x72FE734B             | 2114 | NEW! flag for Peerless Ring | `new_cmb_ep_0122` |
+| 0x05F943DD (0x5F943DD) | 2115 | NEW! flag for Twirly Swirler | `new_cmb_ep_0123` |
+| 0x9B9DD67E             | 2116 | NEW! flag for Innocent Shield | `new_cmb_ep_0124` |
+| 0xEC9AE6E8             | 2117 | NEW! flag for Goddess Charm | `new_cmb_ep_0125` |
+| 0x7593B752             | 2118 | NEW! flag for Passion Pendant | `new_cmb_ep_0126` |
+| 0x029487C4 (0x29487C4) | 2119 | NEW! flag for Clover Charm | `new_cmb_ep_0127` |
+| 0x922B9A55             | 2120 | NEW! flag for Senator Sash | `new_cmb_ep_0128` |
+| 0xE52CAAC3             | 2121 | NEW! flag for Fancy Belt | `new_cmb_ep_0129` |
+| 0x85EB2326             | 2122 | NEW! flag for Cutie Belt | `new_cmb_ep_0130` |
+| 0xF2EC13B0             | 2123 | NEW! flag for Swirlious Amulet | `new_cmb_ep_0131` |
+| 0x6BE5420A             | 2124 | NEW! flag for Red Paws Amulet | `new_cmb_ep_0132` |
+| 0x1CE2729C             | 2125 | NEW! flag for Vampbloom Bauble | `new_cmb_ep_0133` |
 | 0x10895647             | 2126 | Checks if Zazel’s Ruby Ring has been made. | `cmb_ep_0134` |
 | 0x678E66D1             | 2127 | Checks if the Captain Launcher has been made. | `cmb_ep_0135` |
 | 0xFE87376B             | 2128 | Checks if the Kingly Great Sword has been made. | `cmb_ep_0136` |
@@ -1258,13 +1258,13 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x193F1A6C             | 2130 | Checks if the Dark Matter Shield has been made. | `cmb_ep_0138` |
 | 0x6E382AFA             | 2131 | Checks if the Golden Swirl Charm has been made. | `cmb_ep_0139` |
 | 0x58A50499             | 2132 | Checks if the Golden Claws Cloth has been made. | `cmb_ep_0140` |
-| 0x8286E73F             | 2133 | - | `new_cmb_ep_0134` |
-| 0xF581D7A9             | 2134 | - | `new_cmb_ep_0135` |
-| 0x6C888613             | 2135 | - | `new_cmb_ep_0136` |
-| 0x1B8FB685             | 2136 | - | `new_cmb_ep_0137` |
-| 0x8B30AB14             | 2137 | - | `new_cmb_ep_0138` |
-| 0xFC379B82             | 2138 | - | `new_cmb_ep_0139` |
-| 0xCAAAB5E1             | 2139 | - | `new_cmb_ep_0140` |
+| 0x8286E73F             | 2133 | NEW! flag for Zazel’s Ruby Ring | `new_cmb_ep_0134` |
+| 0xF581D7A9             | 2134 | NEW! flag for Captain Launcher | `new_cmb_ep_0135` |
+| 0x6C888613             | 2135 | NEW! flag for Kingly Great Sword | `new_cmb_ep_0136` |
+| 0x1B8FB685             | 2136 | NEW! flag for Awoken Bracelet | `new_cmb_ep_0137` |
+| 0x8B30AB14             | 2137 | NEW! flag for Dark Matter Shield | `new_cmb_ep_0138` |
+| 0xFC379B82             | 2138 | NEW! flag for Golden Swirl Charm | `new_cmb_ep_0139` |
+| 0xCAAAB5E1             | 2139 | NEW! flag for Golden Claws Cloth | `new_cmb_ep_0140` |
 | 0x105655B1             | 2140 | Checks if Zazel’s Agate Ring has been made. | `cmb_eb_0219` |
 | 0x42A7BED6             | 2141 | Checks if Zazelmare’s Ring has been made. | `cmb_eb_0220` |
 | 0x35A08E40             | 2142 | Checks if the Grenade Thunder has been made. | `cmb_eb_0221` |
