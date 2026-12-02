@@ -1652,11 +1652,11 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x1EBA2F6D             | 14   | - | - |
 | 0x386B243E             | 32   | - | `tmp_npc_talk_sel` |
 | 0x8AD93348             | 64   | - | `force_win_type` |
-| 0xB9F63984             | 65   | - | `tmp_gacha_coin_1` |
-| 0x20FF683E             | 66   | - | `tmp_gacha_coin_2` |
-| 0x57F858A8             | 67   | - | `tmp_gacha_coin_3` |
-| 0xC99CCD0B             | 68   | - | `tmp_gacha_coin_4` |
-| 0xD797E46B             | 69   | - | `tmp_gacha_game_coin_num` |
+| 0xB9F63984             | 65   | Crank-a-kai Coin ItemID byte #1. | `tmp_gacha_coin_1` |
+| 0x20FF683E             | 66   | Crank-a-kai Coin ItemID byte #2. | `tmp_gacha_coin_2` |
+| 0x57F858A8             | 67   | Crank-a-kai Coin ItemID byte #3. | `tmp_gacha_coin_3` |
+| 0xC99CCD0B             | 68   | Crank-a-kai Coin ItemID byte #4. | `tmp_gacha_coin_4` |
+| 0xD797E46B             | 69   | Temporary Playcoin spent counter. | `tmp_gacha_game_coin_num` |
 | 0x8D372F06             | 70   | - | `tmp_gacha_prize_1` |
 | 0x143E7EBC             | 71   | - | `tmp_gacha_prize_2` |
 | 0x63394E2A             | 72   | - | `tmp_gacha_prize_3` |
