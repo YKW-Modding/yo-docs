@@ -1632,11 +1632,11 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xFE5C6631 | 1617 | Checks if the password O4O2L9L8 has been used. | `flg_password_1143` |
 | 0x6038F392 | 1618 | Checks if the password O0V3U7U5 has been used. | `flg_password_1144` |
 | 0x8E75EB4C | 1619 | Checks if the story scene ev13_0900 has been seen. | `ev13_0900` |
-| 0x59010A18 | 1620 | - | `day_flg_qs0091` |
-| 0xC0085BA2 | 1621 | - | `day_flg_qs0092` |
-| 0xB70F6B34 | 1622 | - | `day_flg_qs0093` |
-| 0x296BFE97 | 1623 | - | `day_flg_qs0094` |
-| 0x5E6CCE01 | 1624 | - | `day_flg_qs0095` |
+| 0x59010A18 | 1620 | Checks if you have fought Unfairy today. | `day_flg_qs0091` |
+| 0xC0085BA2 | 1621 | Checks if you have fought Unkaind today. | `day_flg_qs0092` |
+| 0xB70F6B34 | 1622 | Checks if you have fought Untidy today. | `day_flg_qs0093` |
+| 0x296BFE97 | 1623 | Checks if you have fought Unpleasant today. | `day_flg_qs0094` |
+| 0x5E6CCE01 | 1624 | Checks if you have fought Unkeen today. | `day_flg_qs0095` |
 | 0x4539B4E4 | 1625 | Checks if you can buy the Cirrus Cycle. | `flg_race_01_01` |
 | 0xDC30E55E | 1626 | Checks if you can buy the Door Bell. | `flg_race_01_02` |
 | 0x578C1B0A | 1627 | Checks if you can buy the Seaside Cycle. | `flg_race_02_01` |
@@ -2147,7 +2147,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xFFFB704E | 2132 | - | `nazonazo_t106g00_02` |
 | 0x88FC40D8 | 2133 | - | `nazonazo_t106g00_03` |
 | 0x1698D57B | 2134 | - | `nazonazo_t106g00_04` |
-| 0x6871A0EB | 2135 | - | `day_flg_qs0123_end` |
+| 0x6871A0EB | 2135 | The difference between this and `day_flg_x461000` is unclear. This daily flag is linked to the end of the Quest Gera Gera Good-Byes. | `day_flg_qs0123_end` |
 | 0x411DA171 | 2136 | Checks if you have fought Kabuking today. | `day_flg_x461000` |
 | 0x31DF2538 | 2137 | Checks if you have met Kabuking. | `flg_x461000_first` |
 | 0x1EF4D847 | 2138 | - | `territory_t107g00_01` |
@@ -2173,20 +2173,20 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xDDA08002 | 2158 | - | `territory_t201g00_02` |
 | 0x03D17205 (0x3D17205) | 2159 | - | `nazonazo_t201g00_02` |
 | 0x19F1ED79 | 2160 | - | - |
-| 0xEEE77038 | 2161 | - | `warp_t001d03` |
+| 0xEEE77038 | 2161 | Checks if the Mirapo at Wolfit Down - Entrance is unlocked. | `warp_t001d03` |
 | 0xFFD40738 | 2162 | - | - |
-| 0x773388C1 | 2163 | - | `flg_qs0122_01` |
-| 0xEE3AD97B | 2164 | - | `flg_qs0122_02` |
-| 0x993DE9ED | 2165 | - | `flg_qs0122_03` |
-| 0x07597C4E (0x7597C4E) | 2166 | - | `flg_qs0122_04` |
-| 0x705E4CD8 | 2167 | - | `flg_qs0122_05` |
-| 0xE9571D62 | 2168 | - | `flg_qs0122_06` |
-| 0x9E502DF4 | 2169 | - | `flg_qs0122_07` |
-| 0xCF8FEFA4 | 2170 | - | `flg_qs0123_01` |
-| 0x5686BE1E | 2171 | - | `flg_qs0123_02` |
+| 0x773388C1 | 2163 | Getting Gera Gera Going Bath #1 | `flg_qs0122_01` |
+| 0xEE3AD97B | 2164 | Getting Gera Gera Going Bath #2 | `flg_qs0122_02` |
+| 0x993DE9ED | 2165 | Getting Gera Gera Going Bath #3 | `flg_qs0122_03` |
+| 0x07597C4E (0x7597C4E) | 2166 | Getting Gera Gera Going Bath #4 | `flg_qs0122_04` |
+| 0x705E4CD8 | 2167 | Getting Gera Gera Going Bath #5 | `flg_qs0122_05` |
+| 0xE9571D62 | 2168 | Getting Gera Gera Going Bath #6 | `flg_qs0122_06` |
+| 0x9E502DF4 | 2169 | Getting Gera Gera Going Bath #7 | `flg_qs0122_07` |
+| 0xCF8FEFA4 | 2170 | Gera Gera Good-Byes Stage Operator #1 | `flg_qs0123_01` |
+| 0x5686BE1E | 2171 | Gera Gera Good-Byes Stage Operator #2 | `flg_qs0123_02` |
 | 0xF92EB4EC | 2172 | Checks if you have activated Master Oden's Baffle Board. | `y250000_oden_release` |
 | 0xFE13A95A | 2173 | Checks if the story scene ev51_8200 has been seen. | `ev51_8200` |
-| 0xBBF62CB8 | 2174 | - | `y179010_coin_release` |
+| 0xBBF62CB8 | 2174 | Checks if you have activated Ol' Fortune's Baffle Board. | `y179010_coin_release` |
 | 0xF3842C8C | 2175 | Checks if the story scene ev51_8800 has been seen. | `ev51_8800` |
 | 0xFC551703 | 2176 | Checks if the story scene ev51_8100 has been seen. | `ev51_8100` |
 | 0x501BCF22 | 2177 | - | - |
@@ -2465,7 +2465,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x0D6F7563 (0xD6F7563) | 2450 | - | - |
 | 0xC82B69C1 | 2451 | - | - |
 | 0x5122387B | 2452 | - | - |
-| 0x4F4C0918 | 2453 | - | `flg_y191010_end` |
+| 0x4F4C0918 | 2453 | Neighfarious End Flag. The exact purpose is unknown. | `flg_y191010_end` |
 | 0x90FFEE66 | 2454 | Checks if you have met Hovernyan. | `flg_y236000_first` |
 | 0x2B8A17F0 | 2455 | Checks if you have met Darknyan. | `flg_y342000_first` |
 | 0xC9560C89 | 2456 | Checks if you have met Robonyan F. | `flg_y345000_first` |
@@ -2487,10 +2487,10 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xA6AFF34F | 2472 | Checks if you have met Strawbnyan. | `flg_y725040_first` |
 | 0x6A05F3D1 | 2473 | Checks if you have met Watermelnyan. | `flg_y725050_first` |
 | 0x0927277E (0x927277E) | 2474 | Checks if you have met Awevil. | `flg_y210010_first` |
-| 0xCE984575 | 2475 | Checks if you have permission to fight Robonyan F. | `right_ecommerce_y345000` |
-| 0xDC2DEA9B | 2476 | Checks if you have permission to fight Sailornyan. | `right_ecommerce_y346000` |
-| 0xC4269CF7 | 2477 | - | `right_ecommerce_y350000` |
-| 0x64918DFE | 2478 | Checks if you have permission to fight Machonyan. | `right_ecommerce_y347000` |
+| 0xCE984575 | 2475 | Checks if you have the right to fight Robonyan F. | `right_ecommerce_y345000` |
+| 0xDC2DEA9B | 2476 | Checks if you have the right to fight Sailornyan. | `right_ecommerce_y346000` |
+| 0xC4269CF7 | 2477 | Checks if you have the right to fight Wondernyan. | `right_ecommerce_y350000` |
+| 0x64918DFE | 2478 | Checks if you have the right to fight Machonyan. | `right_ecommerce_y347000` |
 | 0x3E9B7DD6 | 2479 | Checks if you have been given a Red Box. | - |
 | 0x14744422 | 2480 | - | - |
 | 0x57486B3C | 2481 | - | `ev75_0440` |
@@ -2526,8 +2526,8 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x8B049510 | 2511 | - | - |
 | 0xE45B36FC | 2512 | - | - |
 | 0x03F07200 (0x3F07200) | 2513 | - | - |
-| 0x76F4EDA1 | 2514 | - | `day_flg_climb_pole` |
-| 0x298C46BA | 2515 | - | `day_flg_qs0073` |
+| 0x76F4EDA1 | 2514 | Checks if you have climbed the pole today. | `day_flg_climb_pole` |
+| 0x298C46BA | 2515 | Checks if you have fought Corptain today. | `day_flg_qs0073` |
 | 0x5F4D2E4D | 2516 | - | - |
 | 0xA33047EA | 2517 | - | - |
 | 0x5BBDD171 | 2518 | - | - |
@@ -2542,11 +2542,11 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x257A4A3A | 2527 | - | `day_flg_t121i10_04` |
 | 0x6F7D22E6 | 2528 | Checks if the Infinite Tunnel has been visited today. | `day_flg_enen` |
 | 0xB83BCEE1 | 2529 | Checks if the Oni Misfortune reward for the day has already been claimed.  | - |
-| 0xECAF7455 | 2530 | - | `day_flg_qs0041` |
+| 0xECAF7455 | 2530 | Checks if you have fought Don Chan today. | `day_flg_qs0041` |
 | 0xF0DD63C2 | 2531 | Checks if you have fought Slimamander today. | `day_flg_qs0108` |
 | 0x7E148B0B | 2532 | Checks if you have fought SV Snaggerjag today. | `day_flg_qs0113` |
-| 0x901AEA27 | 2533 | - | `day_flg_qs0111` |
-| 0x0E7E7F84 (0xE7E7F84) | 2534 | - | `day_flg_qs0116` |
+| 0x901AEA27 | 2533 | Checks if you have fought Venoct today. | `day_flg_qs0111` |
+| 0x0E7E7F84 (0xE7E7F84) | 2534 | Checks if you have fought Kyubi today. | `day_flg_qs0116` |
 | 0x6404FE11 | 2535 | Checks if you have fought Hovernyan today. | `day_flg_y236000` |
 | 0x921A66F3 | 2536 | Checks if you have fought Darknyan today. | `day_flg_y342000` |
 | 0x0FCD5E4A (0xFCD5E4A) | 2537 | Checks if you have fought Robonyan F today. | `day_flg_y345000` |
@@ -2567,10 +2567,10 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x3031BA3F | 2552 | Checks if you have fought Grapenyan today. | `day_flg_y725030` |
 | 0x7F702CF8 | 2553 | Checks if you have fought Strawbnyan today. | `day_flg_y725040` |
 | 0x666B1DB9 | 2554 | Checks if you have fought Watermelnyan today. | `day_flg_y725050` |
-| 0x54FBB2FF | 2555 | - | `day_flg_qs0023` |
-| 0xCA9F275C | 2556 | - | `day_flg_qs0024` |
+| 0x54FBB2FF | 2555 | Checks if you have fought Demuncher today. | `day_flg_qs0023` |
+| 0xCA9F275C | 2556 | Checks if you have fought Master Nyada today. | `day_flg_qs0024` |
 | 0xAB68A865 | 2557 | Checks if you have used the High Gnomey baffle board today. | `day_flg_y287000` |
-| 0x3070CFD6 | 2558 | - | `day_flg_qs0084` |
+| 0x3070CFD6 | 2558 | Checks if you have fought Swosh today. | `day_flg_qs0084` |
 | 0x2E4FCD24 | 2559 | - | - |
 
 ## FLAG_INFO_1 (6, 581) - GlobalByteFlag
@@ -2599,7 +2599,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x0646F45E (0x646F45E) | 20 | Yo-kai Cap reduction, Yo-kai Cap = MaxCap - ThisFlag. | `story_chara_num` |
 | 0x81B5A9FC | 21 | - | `wanted_no` |
 | 0xB5891C2B | 22 | - | `wanted_phase` |
-| 0xA938C2D5 | 23 | Wanted Yo-criminal Data. Set it to 19-24 to make a Yo-criminal appear in Shopper's Row, 1-6 for Uptown Springdale, etc and 0 for None. The specific number changes which Yo-criminal spawns. | `wanted_act_no` |
+| 0xA938C2D5 | 23 | The specific number changes which Yo-criminal spawns and where. For example 1-6 makes an Uptown Springdale Yo-criminal appear, 0 makes None. | `wanted_act_no` |
 | 0x9076E662 | 24 | - | - |
 | 0xAB951AD4 | 25 | First 2 digits of the year section of the Date where the Wanted Yo-criminal leaves. | `wanted_limit_year1` |
 | 0x329C4B6E | 26 | Last 2 digits of the year section of the Date where the Wanted Yo-criminal leaves. | `wanted_limit_year2` |
@@ -2608,7 +2608,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x2B660368 | 29 | - | - |
 | 0xEC5A92F8 | 30 | - | `wanted_continuum_clear` |
 | 0x0D6B2DF9 (0xD6B2DF9) | 31 | - | - |
-| 0xDE3AEC45 | 32 | - | `bad_time_change` |
+| 0xDE3AEC45 | 32 | Checks how many times the player has changed the system time. | `bad_time_change` |
 | 0x2F508D80 | 33 | - | - |
 | 0xC86C09D6 | 34 | - | `quest_t106d45` |
 | 0x870695F5 | 35 | - | `best_record_rank` |
@@ -2616,7 +2616,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xF19E0A16 | 37 | - | - |
 | 0x8064E85B | 38 | Checks which Cycle the player has. | `bicycle_color_num` |
 | 0xEC346E56 | 39 | Checks which bicycle bell the player has. | `bicycle_bell_num` |
-| 0x3238D758 | 40 | - | `climb_pole_lv` |
+| 0x3238D758 | 40 | Checks how many times the player has climbed the school pole. | `climb_pole_lv` |
 | 0x0CC76FEE (0xCC76FEE) | 41 | - | - |
 | 0x95CE3E54 | 42 | - | - |
 | 0xE2C90EC2 | 43 | - | - |
@@ -3131,7 +3131,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xDA9B8A74 | 589 | - | - |
 | 0xF4204FA3 | 590 | - | `cnt_diary` |
 | 0x4C79CA23 | 591 | - | - |
-| 0x3AE69C16 | 592 | - | `dinner_rotation` |
+| 0x3AE69C16 | 592 | Holds the dinner rotation. | `dinner_rotation` |
 | 0x18801635 | 593 | - | `flg_byte_y211010_item` |
 | 0x01055280 (0x1055280) | 594 | - | - |
 | 0xE92B41BB | 595 | Travelling Komasan Steps; `08` is at San Fantastico where he gives you the Oh My Swirls! Yo-kai Pad Wallpaper. | - |
@@ -3932,10 +3932,10 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x08BAAEBB (0x8BAAEBB) | 51 | - | - |
 | 0x91B3FF01 | 52 | - | - |
 | 0x7D260B33 | 55 | - | - |
-| 0xB9F63984 | 64 | - | `tmp_gacha_coin_1` |
-| 0x20FF683E | 65 | - | `tmp_gacha_coin_2` |
-| 0x57F858A8 | 66 | - | `tmp_gacha_coin_3` |
-| 0xC99CCD0B | 67 | - | `tmp_gacha_coin_4` |
+| 0xB9F63984 | 64 | Crank-a-kai Coin ItemID byte #1. | `tmp_gacha_coin_1` |
+| 0x20FF683E | 65 | Crank-a-kai Coin ItemID byte #2. | `tmp_gacha_coin_2` |
+| 0x57F858A8 | 66 | Crank-a-kai Coin ItemID byte #3. | `tmp_gacha_coin_3` |
+| 0xC99CCD0B | 67 | Crank-a-kai Coin ItemID byte #4. | `tmp_gacha_coin_4` |
 | 0xD797E46B | 68 | Temp Playcoin spent counter | `tmp_gacha_game_coin_num` |
 | 0xEEC4744B | 69 | Capsule Data: 0 = Success, 1 = Oni Crank-a-kai? 2 = Noko? 254 = Out of capsules? 255 = Reset/Reroll? | `tmp_gacha_type` |
 | 0xA3BEB26B | 70 | - | `tmp_quest_tlk_cnt` |
