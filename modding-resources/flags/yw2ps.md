@@ -34,7 +34,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xA5011B7E | 18 | Checks if crosswalk events are enabled. | `enable_cross_walk` |
 | 0xB443AA77 | 19 | Checks if Terror Time has been unlocked. | `enable_orge_time` |
 | 0x0B87DB54 (0xB87DB54) | 20 | Checks if Terror Time is active. | `in_orge_time` |
-| 0x63C11B45 | 21 | - | - |
+| 0x63C11B45 | 21 | - | `watch_zero_release` |
 | 0x40BA71A2 | 22 | - | - |
 | 0x0CC4EC4E (0xCC4EC4E) | 23 | Checks if befriending Yo-kai after battle is disabled. | `not_add_member` |
 | 0xABCB4EE6 | 24 | Checks if befriending Yo-kai after battle is guaranteed. | `compulsory_add_member` |
@@ -109,7 +109,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x1600AB7C | 93 | Checks if all the Yo-kai Spots have been found. | `yspot_comp_notice` |
 | 0x33F7918D | 94 | - | - |
 | 0xF831790F | 95 | - | - |
-| 0xA01C925D | 96 | - | - |
+| 0xA01C925D | 96 | - | `enen_tunnel_release` |
 | 0x1199B0B7 | 97 | - | - |
 | 0x768A8E93 | 98 | - | `weatherScaduleContinue` |
 | 0x6BD9104B | 99 | Checks if the story scene ev01_0100 has been seen. | `ev01_0100` |
@@ -627,10 +627,10 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xA5EC8142 | 612 | - | - |
 | 0x27BE65F7 | 613 | - | - |
 | 0x4FC10192 | 614 | - | - |
-| 0x933454B5 | 615 | - | - |
-| 0xD4A059ED | 616 | - | - |
-| 0xC3DB4DAE | 617 | - | - |
-| 0xFA56716B | 618 | - | - |
+| 0x933454B5 | 615 | - | `t100s19_release` |
+| 0xD4A059ED | 616 | - | `t100s20_release` |
+| 0xC3DB4DAE | 617 | - | `t100s21_release` |
+| 0xFA56716B | 618 | - | `t100s22_release` |
 | 0x98BE6878 | 619 | - | - |
 | 0x01B739C2 (0x1B739C2) | 620 | - | - |
 | 0x76B00954 | 621 | - | - |
@@ -2516,7 +2516,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x2882A63D | 2501 | - | - |
 | 0xE6392FD7 | 2502 | - | - |
 | 0x404E2463 | 2503 | Checks if you have unlocked Groovalicious in the Friends/Contacts app. | - |
-| 0xB2E1EF95 | 2504 | - | - |
+| 0xB2E1EF95 | 2504 | - | `flg_dinner` |
 | 0x4EF18959 | 2505 | - | - |
 | 0x0112CCBA (0x112CCBA) | 2506 | - | `ev75_0420` |
 | 0x93BD8617 | 2507 | - | - |
@@ -2637,9 +2637,9 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xC985A65D | 62 | - | `shpN039_03` |
 | 0xE18C4284 | 63 | - | `shpN036_06` |
 | 0xBC694B53 | 64 | - | `nazo_t102g00_02_cnt` |
-| 0xAFD49481 | 65 | - | - |
+| 0xAFD49481 | 65 | - | `trade_count` |
 | 0xD7C5200E | 66 | - | `red_box_count` |
-| 0x677CF8CA | 67 | - | - |
+| 0x677CF8CA | 67 | - | `orge_stage_open` |
 | 0x90091C2B | 68 | - | `weatherScaduleContinueResion` |
 | 0x4463988F | 71 | Positive Karma | `good_boy` |
 | 0x3DDE318A | 72 | Negative Karma | `bad_boy` |
@@ -2648,7 +2648,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xABD3BC2C | 77 | - | - |
 | 0x0CE98A12 (0xCE98A12) | 78 | - | `talk_y152000` |
 | 0xA5CA6888 | 79 | - | `posi_y152000` |
-| 0x9B2A9EC6 | 80 | - | - |
+| 0x9B2A9EC6 | 80 | - | `flg_byte_c389000` |
 | 0x0DF1B999 (0xDF1B999) | 81 | - | - |
 | 0x26B6A60C | 91 | - | `new_yspot_00` |
 | 0x51B1969A | 92 | - | `new_yspot_01` |
@@ -2928,7 +2928,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xF20BC8B0 | 383 | - | `shpN047_16` |
 | 0x850CF826 | 384 | - | `shpN047_17` |
 | 0x8141AA54 | 385 | - | - |
-| 0xBF2034F7 | 386 | - | - |
+| 0xBF2034F7 | 386 | - | `cnt_bell_t104g00_01` |
 | 0x266FFC2B | 388 | - | - |
 | 0x6BCA3A4C | 389 | - | - |
 | 0x56DF3158 | 390 | Amount of times Gargaros has been beaten in Psychic Blasters. | - |
@@ -3135,8 +3135,8 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x18801635 | 593 | - | `flg_byte_y211010_item` |
 | 0x01055280 (0x1055280) | 594 | - | - |
 | 0xE92B41BB | 595 | Travelling Komasan Steps; `08` is at San Fantastico where he gives you the Oh My Swirls! Yo-kai Pad Wallpaper. | - |
-| 0x2D79ABF3 | 596 | - | - |
-| 0xB470FA49 | 597 | - | - |
+| 0x2D79ABF3 | 596 | - | `flg_byte_hanahozin_01` |
+| 0xB470FA49 | 597 | - | `flg_byte_hanahozin_02` |
 | 0x277505CC | 598 | - | - |
 | 0x5EEECB46 | 600 | - | - |
 | 0xF6855B16 | 601 | - | - |
@@ -3663,7 +3663,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x02AAA439 (0x2AAA439) | 498 | Hexpress - Dining Car #2b | `tb_t001t04_b_02` |
 | 0x9F8043E7 | 499 | Gold-Gleaming Hwy. - Eastbound #2a | `tb_t101d05c_a_02` |
 | 0x248C6980 | 500 | - | - |
-| 0x1632876D | 501 | - | - |
+| 0x1632876D | 501 | - | `gate_ball_get` |
 | 0xFF2BA2CC | 502 | - | `gate_tbox1` |
 | 0x6622F376 | 503 | - | `gate_tbox2` |
 | 0x1125C3E0 | 504 | - | `gate_tbox3` |
@@ -3795,7 +3795,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x9F29FF19 | 72 | - | `tmp_vis_ev_simple_skip` |
 | 0xC9B326BF | 73 | - | `tmp_gaya_stop` |
 | 0xC1D4315F | 74 | - | `tmp_yokaispot_battle_encount` |
-| 0x1EAA97D1 | 75 | - | - |
+| 0x1EAA97D1 | 75 | - | `tmp_gate_exit` |
 | 0x49EBC157 | 76 | - | - |
 | 0x7765AB6A | 77 | - | - |
 | 0x6ABF3B2F | 78 | - | - |
@@ -3860,9 +3860,9 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x66334BE9 | 139 | - | - |
 | 0x6D67FF92 | 140 | - | - |
 | 0xF3036A31 | 141 | - | - |
-| 0x33CEE5A0 | 142 | Checks if the Happy-Go-Lucky Express is able to spawn. | - |
-| 0x5EEE653A | 145 | - | - |
-| 0xA82A2107 | 150 | - | - |
+| 0x33CEE5A0 | 142 | Checks if the Happy-Go-Lucky Express is able to spawn. | `tmp_happy_train_appear` |
+| 0x5EEE653A | 145 | - | `flg_yokaitrain_first` |
+| 0xA82A2107 | 150 | - | `tmp_is_enen` |
 | 0xADB5A999 | 161 | - | `tmp_qs0121_01` |
 | 0x34BCF823 | 162 | - | `tmp_qs0121_02` |
 | 0x43BBC8B5 | 163 | - | `tmp_qs0121_03` |
@@ -3927,8 +3927,8 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x8379C8D6 | 43 | - | `tmp_enen_reward` |
 | 0x72CC0C86 | 45 | - | - |
 | 0xE2EECD77 | 46 | - | `tmp_guts_success_count` |
-| 0xE65769F4 | 49 | - | - |
-| 0x50D97E20 | 50 | - | - |
+| 0xE65769F4 | 49 | - | `yokai_train_flg` |
+| 0x50D97E20 | 50 | - | `yokai_train_car_flg` |
 | 0x08BAAEBB (0x8BAAEBB) | 51 | - | - |
 | 0x91B3FF01 | 52 | - | - |
 | 0x7D260B33 | 55 | - | - |
