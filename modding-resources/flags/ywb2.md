@@ -157,7 +157,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xD6CCC6FC | 163 | - | - |
 | 0x21EFC7C8 | 164 | - | `apps_sound_release` |
 | 0xA68AEF18 | 165 | - | `apps_event_release` |
-| 0xE2B828E5 | 166 | - | - |
+| 0xE2B828E5 | 166 | - | `apps_nature_guide_release` |
 | 0xCE97DAE2 | 167 | - | - |
 | 0x6826BCB0 | 168 | - | `apps_weather_release` |
 | 0x6354A8EF | 169 | - | - |
