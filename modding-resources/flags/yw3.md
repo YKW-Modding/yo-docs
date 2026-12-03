@@ -40,7 +40,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x1600AB7C | 26 | Checks if all the Yo-kai Spots have been found. | `yspot_comp_notice` |
 | 0x40BA71A2 | 27 | - | - |
 | 0x33F7918D | 28 | - | - |
-| 0xAB5B9E4E | 29 | - | - |
+| 0xAB5B9E4E | 29 | - | `new_trophy_notice` |
 | 0xAFF78D0C | 30 | - | - |
 | 0x4631101A | 31 | - | - |
 | 0xF9A74330 | 32 | - | - |
@@ -3658,7 +3658,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x8AEAA401 | 65 | - | `shpN162_08` |
 | 0x63A0B57D | 66 | - | - |
 | 0x96DB972A | 67 | - | - |
-| 0xAFD49481 | 68 | - | - |
+| 0xAFD49481 | 68 | - | `trade_count` |
 | 0xD7C5200E | 69 | - | `red_box_count` |
 | 0x382C00B8 | 70 | - | - |
 | 0x90091C2B | 71 | - | `weatherScaduleContinueResion` |
@@ -4370,7 +4370,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x4BED7A1A | 57 | - | - |
 | 0x2EB475EE | 58 | - | - |
 | 0xE1559E0C | 59 | - | - |
-| 0x662C9C64 | 60 | - | - |
+| 0x662C9C64 | 60 | - | `tmp_ppsmsg_no_appear` |
 | 0xF5F8733E | 61 | - | - |
 | 0x1464EB66 | 62 | - | - |
 | 0xB22605DC | 63 | - | `tmp_wanted_found` |
@@ -4386,14 +4386,14 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xC9B326BF | 73 | - | `tmp_gaya_stop` |
 | 0xC1D4315F | 74 | - | `tmp_yokaispot_battle_encount` |
 | 0x1EAA97D1 | 75 | - | - |
-| 0x49EBC157 | 76 | - | - |
-| 0x7765AB6A | 77 | - | - |
+| 0x49EBC157 | 76 | - | `tmp_friend_in_battle` |
+| 0x7765AB6A | 77 | - | `force_event_skip` |
 | 0xA82A2107 | 78 | - | - |
 | 0xFCEEEA14 | 79 | - | - |
 | 0xE17FE3B6 | 80 | - | `tmp_gacha_result_yokai` |
 | 0xD26BE87F | 81 | - | `tmp_name_change_is_reset` |
 | 0x282A4E4B | 82 | - | - |
-| 0x86D42AEB | 83 | - | - |
+| 0x86D42AEB | 83 | - | `tmp_talk_after_menu` |
 | 0xD83F9214 | 84 | - | - |
 | 0xF3086A1E | 85 | - | - |
 | 0x80DDB3F7 | 86 | - | - |
@@ -4415,7 +4415,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x5EB4EAD4 | 103 | - | `tmp_music_03` |
 | 0xEC636EB8 | 104 | - | - |
 | 0x8324D669 | 105 | - | - |
-| 0x74E22472 | 106 | - | - |
+| 0x74E22472 | 106 | - | `tmp_return_movie_menu` |
 | 0x3D369A7E | 107 | - | - |
 | 0xEA771B02 | 108 | - | - |
 | 0xAA3C691F | 109 | - | - |
