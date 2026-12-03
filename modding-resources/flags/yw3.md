@@ -132,10 +132,10 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x498B25F6 | 130 | - | - |
 | 0x16C9F717 | 131 | - | - |
 | 0x300682A1 | 132 | - | - |
-| 0x933454B5 | 133 | - | - |
-| 0xD4A059ED | 134 | - | - |
-| 0xC3DB4DAE | 135 | - | - |
-| 0xFA56716B | 136 | - | - |
+| 0x933454B5 | 133 | - | `t100s19_release` |
+| 0xD4A059ED | 134 | - | `t100s20_release` |
+| 0xC3DB4DAE | 135 | - | `t100s21_release` |
+| 0xFA56716B | 136 | - | `t100s22_release` |
 | 0x533256D6 | 138 | - | - |
 | 0x7106C5ED | 139 | - | - |
 | 0x70E934AC | 140 | - | - |
@@ -4385,10 +4385,10 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x9F29FF19 | 72 | - | `tmp_vis_ev_simple_skip` |
 | 0xC9B326BF | 73 | - | `tmp_gaya_stop` |
 | 0xC1D4315F | 74 | - | `tmp_yokaispot_battle_encount` |
-| 0x1EAA97D1 | 75 | - | - |
+| 0x1EAA97D1 | 75 | - | `tmp_gate_exit` |
 | 0x49EBC157 | 76 | - | `tmp_friend_in_battle` |
 | 0x7765AB6A | 77 | - | `force_event_skip` |
-| 0xA82A2107 | 78 | - | - |
+| 0xA82A2107 | 78 | - | `tmp_is_enen` |
 | 0xFCEEEA14 | 79 | - | - |
 | 0xE17FE3B6 | 80 | - | `tmp_gacha_result_yokai` |
 | 0xD26BE87F | 81 | - | `tmp_name_change_is_reset` |
