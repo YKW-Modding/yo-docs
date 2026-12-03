@@ -490,13 +490,13 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x06EF6F98 (0x6EF6F98) | 1013 | Checks if the password 33RI3THING has been used. | `pass_colb_13` |
 | 0x988BFA3B             | 1014 | Checks if the password BLU3SCAL3S has been used. | `pass_colb_14` |
 | 0xEF8CCAAD             | 1015 | Checks if the password SLITH3RING has been used. | `pass_colb_15` |
-| 0x55274E2D             | 1016 | Checks if the password YSTUGYSTUG has been used. | - |
-| 0xCC2E1F97             | 1017 | Checks if the password LA3R3KAM has been used. | - |
-| 0xBB292F01             | 1018 | Checks if the password N0YPASUASU has been used. | - |
-| 0x254DBAA2             | 1019 | Checks if the password 33DYLBB0W has been used. | - |
-| 0x524A8A34             | 1020 | Checks if the password SG0DNSTAC has been used. | - |
-| 0xD4FD3B7C             | 1021 | Checks if the password YFFULFAG3M has been used. | - |
-| 0x4DF46AC6             | 1022 | Checks if the password P3AC3FULLY has been used. | - |
+| 0x55274E2D             | 1016 | Checks if the password YSTUGYSTUG has been used. | `pass_colb_star5_01` |
+| 0xCC2E1F97             | 1017 | Checks if the password LA3R3KAM has been used. | `pass_colb_star5_02` |
+| 0xBB292F01             | 1018 | Checks if the password N0YPASUASU has been used. | `pass_colb_star5_03` |
+| 0x254DBAA2             | 1019 | Checks if the password 33DYLBB0W has been used. | `pass_colb_star5_04` |
+| 0x524A8A34             | 1020 | Checks if the password SG0DNSTAC has been used. | `pass_colb_star5_05` |
+| 0xD4FD3B7C             | 1021 | Checks if the password YFFULFAG3M has been used. | `pass_colb_fuku_01` |
+| 0x4DF46AC6             | 1022 | Checks if the password P3AC3FULLY has been used. | `pass_colb_fuku_02` |
 | 0xC0CF17BE             | 1023 | Checks if the password K0YUWMA3IM has been used. | `pass_colb_special_01` |
 | 0x59C64604             | 1024 | Checks if the password 13K0U2M0T0 has been used. | `pass_colb_special_02` |
 | 0x2EC17692             | 1025 | Checks if the password U9KIYU60R3 has been used. | `pass_colb_special_03` |
