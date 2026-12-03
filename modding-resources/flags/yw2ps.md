@@ -1337,20 +1337,20 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xC5C25E05 | 1322 | Checks if the Infinite Inferno has been cleared. | `ev50_btl0180` |
 | 0x2D374578 | 1323 | - | - |
 | 0x3997F743 | 1324 | Checks if the story scene mv_photo102/ev50_2640 has been seen. | `ev50_2640` |
-| 0x6E5ED0A9 | 1325 | Checks if you have slept to the next morning during the Bear Boy questline. | - |
-| 0xF7578113 | 1326 | Checks if you have slept to the next morning during the Hangout Havoc questline. | - |
-| 0x8050B185 | 1327 | Checks if you have slept to the next morning during the Treasure Hunters questline. | - |
-| 0x1E342426 | 1328 | Checks if you have slept to the next morning during the Secret Base questline. | - |
-| 0x693314B0 | 1329 | Checks if you have slept to the next morning during the Ghost Club questline. | - |
-| 0xF03A450A | 1330 | Checks if you have slept to the next morning during the Independent Study questline. | - |
-| 0x873D759C | 1331 | - | - |
-| 0x1782680D | 1332 | Checks if you have slept to the next morning during the Makeover Takeover questline. | - |
-| 0x6085589B | 1333 | Appears to be an unused ingame day reset checker for the Makeover Takeover questline. | - |
-| 0x0042D17E (0x42D17E) | 1334 | Checks if you have slept to the next morning during the Springdale Star questline | - |
-| 0x7745E1E8 | 1335 | Appears to be an unused ingame day reset checker for the Catchy Fandom questline. | - |
-| 0xEE4CB052 | 1336 | Appears to be an unused ingame day reset checker for the Catchy Fandom questline. | - |
-| 0x994B80C4 | 1337 | - | - |
-| 0x072F1567 (0x72F1567) | 1338 | - | - |
+| 0x6E5ED0A9 | 1325 | Checks if you have slept to the next morning during the Bear Boy questline. | `flg_quest_npc_reset_01` |
+| 0xF7578113 | 1326 | Checks if you have slept to the next morning during the Hangout Havoc questline. | `flg_quest_npc_reset_02` |
+| 0x8050B185 | 1327 | Checks if you have slept to the next morning during the Treasure Hunters questline. | `flg_quest_npc_reset_03` |
+| 0x1E342426 | 1328 | Checks if you have slept to the next morning during the Secret Base questline. | `flg_quest_npc_reset_04` |
+| 0x693314B0 | 1329 | Checks if you have slept to the next morning during the Ghost Club questline. | `flg_quest_npc_reset_05` |
+| 0xF03A450A | 1330 | Checks if you have slept to the next morning during the Independent Study questline. | `flg_quest_npc_reset_06` |
+| 0x873D759C | 1331 | Checks if Quest NPCs stay in place after completing Gourmet Grand Prix. | `flg_quest_npc_reset_07` |
+| 0x1782680D | 1332 | Checks if you have slept to the next morning during the Makeover Takeover questline. | `flg_quest_npc_reset_08` |
+| 0x6085589B | 1333 | Checks if you have slept to the next morning during the Makeover Takeover questline. | `flg_quest_npc_reset_09` |
+| 0x0042D17E (0x42D17E) | 1334 | Checks if you have slept to the next morning during the Springdale Star questline | `flg_quest_npc_reset_10` |
+| 0x7745E1E8 | 1335 | Checks if Quest NPCs stay in place after completing A Card-Carrying Liar. | `flg_quest_npc_reset_11` |
+| 0xEE4CB052 | 1336 | Checks if Quest NPCs stay in place after completing A Card-Carrying Liar. | `flg_quest_npc_reset_12` |
+| 0x994B80C4 | 1337 | - | `flg_quest_npc_reset_13` |
+| 0x072F1567 (0x72F1567) | 1338 | Checks if Quest NPCs stay in place after completing Little Grandma's Helper. | `flg_quest_npc_reset_14` |
 | 0xBC44EB18 | 1339 | Checks if the password ST0P0NR3D! has been entered. | `pass_colb_star5_07` |
 | 0x7FDBA6D3 | 1340 | - | - |
 | 0x0943CAFB (0x943CAFB) | 1341 | - | - |
@@ -2191,13 +2191,13 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xFC551703 | 2176 | Checks if the story scene ev51_8100 has been seen. | `ev51_8100` |
 | 0x501BCF22 | 2177 | - | - |
 | 0xC9129E98 | 2178 | - | - |
-| 0x7C006073 | 2179 | - | - |
-| 0xEC83FF55 | 2180 | - | - |
-| 0xAA654A00 | 2181 | - | - |
-| 0x863F4960 | 2182 | - | - |
-| 0xD7CD3CCD | 2183 | - | - |
-| 0xF2A42713 | 2184 | - | - |
-| 0x5131AE05 | 2185 | Has spoken to Dimmy (Secrecy; Bony Spirits) in Yo-kai World - Liar Mountain | - |
+| 0x7C006073 | 2179 | - | `flg_t101g00_npc_038_01` |
+| 0xEC83FF55 | 2180 | - | `flg_t101g00_npc_067_01` |
+| 0xAA654A00 | 2181 | - | `flg_t101i53_c347000_01` |
+| 0x863F4960 | 2182 | - | `flg_t100s01_npc_006_01` |
+| 0xD7CD3CCD | 2183 | - | `flg_t100s15_npc_002_01` |
+| 0xF2A42713 | 2184 | - | `flg_t100s20_npc_002_01` |
+| 0x5131AE05 | 2185 | Has spoken to Dimmy (Secrecy; Bony Spirits) in Yo-kai World - Liar Mountain | `flg_t001d43_y197000_01_01` |
 | 0xD16562A1 | 2186 | - | - |
 | 0xD296EFB1 | 2187 | - | - |
 | 0x3F811D6A | 2188 | - | `title_reward_relese02` |
@@ -2299,13 +2299,13 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x79CEC9F7 | 2284 | Tripping Advisory Active (Weather Event) | - |
 | 0xE7AA5C54 | 2285 | Bugs: Swarming! Active (Weather Event) | - |
 | 0x90AD6CC2 | 2286 | Fish: Good fishing! Active (Weather Event) | - |
-| 0xE8A2453B | 2287 | - | - |
+| 0xE8A2453B | 2287 | - | `flg_makie_first` |
 | 0x8B10A06F | 2288 | - | `day_flg_makie` |
-| 0xED6921E4 | 2289 | - | - |
-| 0x7460705E | 2290 | - | - |
-| 0x036740C8 (0x36740C8) | 2291 | - | - |
-| 0x9D03D56B | 2292 | - | - |
-| 0xEA04E5FD | 2293 | - | - |
+| 0xED6921E4 | 2289 | Yo-kai Advisory, Past era | - |
+| 0x7460705E | 2290 | Yo-kai Warning, Past era | - |
+| 0x036740C8 (0x36740C8) | 2291 | Tripping Advisory, Past era | - |
+| 0x9D03D56B | 2292 | Bugs: Swarming! Past era | - |
+| 0xEA04E5FD | 2293 | Fish: Good fishing! Past era | - |
 | 0x5B35D2E5 | 2294 | - | - |
 | 0x422EE3A4 | 2295 | - | - |
 | 0x6788DA97 | 2296 | - | - |
@@ -2529,12 +2529,12 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x76F4EDA1 | 2514 | Checks if you have climbed the pole today. | `day_flg_climb_pole` |
 | 0x298C46BA | 2515 | Checks if you have fought Corptain today. | `day_flg_qs0073` |
 | 0x5F4D2E4D | 2516 | - | - |
-| 0xA33047EA | 2517 | - | - |
-| 0x5BBDD171 | 2518 | - | - |
-| 0xE002768C | 2519 | - | - |
+| 0xA33047EA | 2517 | - | `flg_t103g00_npc_024_01` |
+| 0x5BBDD171 | 2518 | - | `flg_t105g00_npc_013_01` |
+| 0xE002768C | 2519 | - | `flg_t131g00_npc_005_01` |
 | 0x06C03313 (0x6C03313) | 2520 | - | - |
-| 0xBE7C5476 | 2521 | - | - |
-| 0x758AAEEF | 2522 | - | - |
+| 0xBE7C5476 | 2521 | - | `flg_t101g00_npc_019_01` |
+| 0x758AAEEF | 2522 | - | `flg_t101g00_npc_067_02` |
 | 0x2CEC9DE6 | 2523 | Checks if you have fought Neighfarious today. | `day_flg_y191010` |
 | 0x5510BEB5 | 2524 | - | `day_flg_t121i10_01` |
 | 0xCC19EF0F | 2525 | - | `day_flg_t121i10_02` |
@@ -3134,10 +3134,10 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x3AE69C16 | 592 | Holds the dinner rotation. | `dinner_rotation` |
 | 0x18801635 | 593 | - | `flg_byte_y211010_item` |
 | 0x01055280 (0x1055280) | 594 | - | - |
-| 0xE92B41BB | 595 | Travelling Komasan Steps; `08` is at San Fantastico where he gives you the Oh My Swirls! Yo-kai Pad Wallpaper. | - |
+| 0xE92B41BB | 595 | Travelling Komasan Steps; `08` is at San Fantastico where he gives you the Oh My Swirls! Yo-kai Pad Wallpaper. | `flg_tabikoma` |
 | 0x2D79ABF3 | 596 | - | `flg_byte_hanahozin_01` |
 | 0xB470FA49 | 597 | - | `flg_byte_hanahozin_02` |
-| 0x277505CC | 598 | - | - |
+| 0x277505CC | 598 | - | `flg_t101g00_npc_019_02` |
 | 0x5EEECB46 | 600 | - | - |
 | 0xF6855B16 | 601 | - | - |
 | 0xC5DB8BB5 | 602 | - | - |
