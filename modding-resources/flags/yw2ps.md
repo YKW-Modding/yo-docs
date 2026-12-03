@@ -100,7 +100,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x7D2EC7B5 | 84 | - | - |
 | 0x5EDE5FB0 | 85 | Checks if you have fought players locally or online. | `vs_release` |
 | 0xAFF78D0C | 86 | - | - |
-| 0xAB5B9E4E | 87 | - | - |
+| 0xAB5B9E4E | 87 | - | `new_trophy_notice` |
 | 0x7FA66054 | 88 | Checks if you have completed the Music App. | `sound_comp_notice` |
 | 0x04FA47F4 (0x4FA47F4) | 89 | Checks if you have completed the Movies App. | `event_comp_notice` |
 | 0x8A81D006 | 90 | Checks if the Yo-kai Medallium has been completed. | `dictionary_comp_notice` |
@@ -3780,7 +3780,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x4BED7A1A | 57 | - | - |
 | 0x2EB475EE | 58 | - | - |
 | 0xE1559E0C | 59 | - | - |
-| 0x662C9C64 | 60 | - | - |
+| 0x662C9C64 | 60 | - | `tmp_ppsmsg_no_appear` |
 | 0xF5F8733E | 61 | - | - |
 | 0x1464EB66 | 62 | - | - |
 | 0xB22605DC | 63 | - | `tmp_wanted_found` |
@@ -3796,14 +3796,14 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xC9B326BF | 73 | - | `tmp_gaya_stop` |
 | 0xC1D4315F | 74 | - | `tmp_yokaispot_battle_encount` |
 | 0x1EAA97D1 | 75 | - | `tmp_gate_exit` |
-| 0x49EBC157 | 76 | - | - |
-| 0x7765AB6A | 77 | - | - |
+| 0x49EBC157 | 76 | - | `tmp_friend_in_battle` |
+| 0x7765AB6A | 77 | - | `force_event_skip` |
 | 0x6ABF3B2F | 78 | - | - |
 | 0xFCEEEA14 | 79 | - | - |
 | 0xE17FE3B6 | 80 | - | `tmp_gacha_result_yokai` |
 | 0xD26BE87F | 81 | - | `tmp_name_change_is_reset` |
 | 0x282A4E4B | 82 | - | - |
-| 0x86D42AEB | 83 | - | - |
+| 0x86D42AEB | 83 | - | `tmp_talk_after_menu` |
 | 0xD83F9214 | 84 | - | - |
 | 0x6F7E41F6 | 85 | - | - |
 | 0xF677104C | 86 | - | - |
@@ -3826,7 +3826,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xEC636EB8 | 103 | - | - |
 | 0xF58E123F | 104 | - | - |
 | 0x8324D669 | 105 | - | - |
-| 0x74E22472 | 106 | - | - |
+| 0x74E22472 | 106 | - | `tmp_return_movie_menu` |
 | 0x3D369A7E | 107 | - | - |
 | 0xEA771B02 | 108 | - | - |
 | 0xAA3C691F | 109 | - | - |
