@@ -39,7 +39,7 @@ All compressed data is stored using this structure. It starts with a 32-bit head
 > Furthermore, ZLib, although implemented in late versions of `lxp`, is unused in the Yo-kai Watch franchise. Because of its late implementation, several Yo-kai Watch games do not support it. For instance, Yo-kai Watch 2 does not.
 
 ## Official Algorithms
-I have figured out the algorithms used by Level-5s tooling for producing the blobs (likely makes use of Nintendo code, although this is entirely clean-room on my end) via analysis of compressed blobs.
+I have figured out the algorithms used by Level-5's tooling for producing the blobs (likely makes use of Nintendo code, although this is entirely clean-room on my end) via analysis of compressed blobs.
 
 > [!IMPORTANT]
 > To clarify, decoding rules describe the structure of valid L5CC data, while the encoding rules aim to reproduce the behaviour of Level-5's original tooling to the byte. An implementation does not necessarily need to reproduce the original encoder's compression choices (in fact, all tools made before this specification do not). However, doing so is useful for both round-trip verification of file formats, and for providing a general reference for how a good encoder should compress files.
@@ -47,6 +47,9 @@ I have figured out the algorithms used by Level-5s tooling for producing the blo
 ### Method Choice
 This is by far the simplest. First, all algorithms (aside from Uncompressed and ZLib) are computed over the blob. The smallest resulting stream is selected (note that ties go to the algorithm with the lowest ID).
 Next, if the finished blob (including the L5CC header) is no larger than the raw data, the winner is used, otherwise method 0 (Uncompressed) is used.
+
+> [!IMPORTANT]
+> This is very likely an oversight on Level-5's part. Because the 4-byte L5CC header is included in the size comparison, an uncompressed blob will be chosen even if it is bigger by 1-3 bytes.
 
 ### Uncompressed (0)
 Nothing.
@@ -99,7 +102,7 @@ Now, for the encoder rules. Perform the following steps, in order, to mimic the 
 1. Count the frequency of each nibble across both nibbles of every input byte.
 2. Create one node for each used symbol, in ascending symbol order. Then repeatedly merge the two nodes with the lowest weights. The node with the lower weight becomes the bit-0 child, while the other becomes the bit-1 child. If their weights are equal, the node appearing earlier in the list should be chosen first. Each merged node is appended to the end of the list. Because of this, leaves always precede merged nodes, and ties are resolved by symbol order for leaves and creation order for merged nodes.
 3. Serialize the tree in breadth-first order, starting from the root. Each internal node is assigned a pair index in visitation order, starting at 0. The `c` value is then calculated using the formula described above.
-  - If the number of tree pairs is even, append two bytes of padding (all-zeros!). This ensures that the entire block is 4-byte aligned.
+  - If the number of tree pairs is even, append two bytes of padding (all-zeros!). This ensures that the entire block is 4-byte aligned. `treeSize` includes this padding pair.
 4. Finally, encode each input byte as two consecutive symbols: its low nibble and its high nibble, in that order. Each symbol's Huffman code is written from root to leaf, with bit-0 branches represented by `0` and bit-1 branches by `1`. Bits fill each 32-bit word from bit `31` downwards. Each word is stored in little-endian order as one would expect. The final word is zero-padded if necessary.
 
 ### Huffman-8 (3)
