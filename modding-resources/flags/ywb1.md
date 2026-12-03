@@ -1593,7 +1593,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xE17FE3B6             | 80   | - | `tmp_gacha_result_yokai` |
 | 0xD26BE87F             | 81   | - | `tmp_name_change_is_reset` |
 | 0x282A4E4B             | 82   | - | - |
-| 0x86D42AEB             | 83   | - | - |
+| 0x86D42AEB             | 83   | - | `tmp_talk_after_menu` |
 | 0x9E39456B             | 86   | - | - |
 | 0x71676818             | 89   | - | - |
 | 0xA3C46CFB             | 90   | - | `tmp_force_update_ppsmsg` |
