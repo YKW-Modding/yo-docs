@@ -74,9 +74,9 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x9B0A23F4 | 58 | Checks if Yo-kai icons are disabled on the map. | `watch_map_yokai_off` |
 | 0x4DBB6FD4 | 59 | - | - |
 | 0x4B11E6C9 | 60 | Checks if rare bugs are unlocked. | `rare_insect_release` |
-| 0x053DA610 (0x53DA610) | 61 | This flag is set to 1 when the game says you've unlocked story after Key Quests, but is set to 0 once you do the unlocked story. The purpose of this flag is currently unknown. | - |
-| 0x8BAAE62D | 62 | Typhoon: Advisory Active (Story Weather Event) | - |
-| 0x8CA83098 | 63 | Wicked Yo-kai: Warning Active (Story Weather Event) | - |
+| 0x053DA610 (0x53DA610) | 61 | Checks if you can advance the story after doing enough Key Quests. | - |
+| 0x8BAAE62D | 62 | Typhoon: Advisory Active (Story Weather Event) | `in_typhoon_time` |
+| 0x8CA83098 | 63 | Wicked Yo-kai: Warning Active (Story Weather Event) | `in_darkness_time` |
 | 0x4152B1B4 | 64 | Checks if Fusion is unlocked. | `fusion_release` |
 | 0x23129852 | 65 | Checks if Soulcery has been unlocked. | `kon_release` |
 | 0x22BEF6EF | 66 | Checks if the Yo-kai Spots app is unlocked. | `apps_y_spot_release` |
@@ -1160,13 +1160,13 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x18999AC0 | 1145 | Checks if the password THR0WSH@D3 has been entered. | `pass_colb_07` |
 | 0x88268751 | 1146 | Checks if the password D@RK&E3RI3 has been entered. | `pass_colb_08` |
 | 0xFF21B7C7 | 1147 | Checks if the password SL1PPYSL0P has been entered. | `pass_colb_09` |
-| 0x83DD78BF | 1148 | Checks if the password friends has been entered. | - |
-| 0x55274E2D | 1149 | Checks if the password MYFR13NDS! has been entered. | - |
-| 0xCC2E1F97 | 1150 | Checks if the password 5P01NTST@R has been entered. | - |
-| 0xBB292F01 | 1151 | Checks if the password NY@N15M30W has been entered. | - |
-| 0x254DBAA2 | 1152 | Checks if the password LCK2WH15PR has been entered. | - |
-| 0x524A8A34 | 1153 | Checks if the password J1B@NY@N! has been entered. | - |
-| 0xCB43DB8E | 1154 | Checks if the password 3V3RYWH3R3 has been entered. | - |
+| 0x83DD78BF | 1148 | Checks if the password friends has been entered. | `pass_colb_clear` |
+| 0x55274E2D | 1149 | Checks if the password MYFR13NDS! has been entered. | `pass_colb_star5_01` |
+| 0xCC2E1F97 | 1150 | Checks if the password 5P01NTST@R has been entered. | `pass_colb_star5_02` |
+| 0xBB292F01 | 1151 | Checks if the password NY@N15M30W has been entered. | `pass_colb_star5_03` |
+| 0x254DBAA2 | 1152 | Checks if the password LCK2WH15PR has been entered. | `pass_colb_star5_04` |
+| 0x524A8A34 | 1153 | Checks if the password J1B@NY@N! has been entered. | `pass_colb_star5_05` |
+| 0xCB43DB8E | 1154 | Checks if the password 3V3RYWH3R3 has been entered. | `pass_colb_star5_06` |
 | 0xD7AE6568 | 1155 | - | `ec_data_get_01` |
 | 0x4EA734D2 | 1156 | - | `ec_data_get_02` |
 | 0x39A00444 | 1157 | - | `ec_data_get_03` |
@@ -1351,7 +1351,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xEE4CB052 | 1336 | Appears to be an unused ingame day reset checker for the Catchy Fandom questline. | - |
 | 0x994B80C4 | 1337 | - | - |
 | 0x072F1567 (0x72F1567) | 1338 | - | - |
-| 0xBC44EB18 | 1339 | Checks if the password ST0P0NR3D! has been entered. | - |
+| 0xBC44EB18 | 1339 | Checks if the password ST0P0NR3D! has been entered. | `pass_colb_star5_07` |
 | 0x7FDBA6D3 | 1340 | - | - |
 | 0x0943CAFB (0x943CAFB) | 1341 | - | - |
 | 0xB98DE4CE | 1342 | Checks if the story scene ev70_8110 has been seen. | `ev70_8110` |
@@ -1373,7 +1373,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x71DB7982 | 1358 | - | `t104i35` |
 | 0x81A3EDF6 | 1359 | - | `t104i23` |
 | 0x32B75C2A | 1360 | - | `t107g00` |
-| 0x2CFBF689 | 1361 | Checks if the password C@PSUL3GET has been entered. | - |
+| 0x2CFBF689 | 1361 | Checks if the password C@PSUL3GET has been entered. | `pass_colb_star5_08` |
 | 0x9FE63E22 | 1362 | Checks if the password NY@ND3RFUL has been entered. | `pass_colb_10` |
 | 0xE8E10EB4 | 1363 | Checks if the password SP@RKL1NG! has been entered. | `pass_colb_11` |
 | 0x71E85F0E | 1364 | Checks if the password GL1TZYGL@M has been entered. | `pass_colb_12` |
@@ -1516,7 +1516,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xC27065E9 | 1501 | Checks if Pandanoko has been sent to someone else via StreetPass. | `passcomm_ex_send` |
 | 0x3CDB0D89 | 1502 | Checks if Pandanoko has been received via StreetPass. | `passcomm_ex_recv` |
 | 0xEB87E5AB | 1503 | Checks if you have registered for StreetPass. | `passcomm_regist` |
-| 0x5BFCC61F | 1504 | Checks if the password RUCH1CK3N? has been entered. | - |
+| 0x5BFCC61F | 1504 | Checks if the password RUCH1CK3N? has been entered. | `pass_colb_star5_09` |
 | 0x278F7E9D | 1505 | Checks if a Yo-kai has appeared in Room 101. | `appear_sasurai_npc00` |
 | 0x50884E0B | 1506 | Checks if a Yo-kai has appeared in Room 102. | `appear_sasurai_npc01` |
 | 0xC9811FB1 | 1507 | Checks if a Yo-kai has appeared in Room 103. | `appear_sasurai_npc02` |
@@ -1526,7 +1526,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xCEECDBA8 | 1511 | Checks if a Yo-kai has appeared in Room 202. | `appear_sasurai_npc06` |
 | 0xB9EBEB3E | 1512 | Checks if a Yo-kai has appeared in Room 203. | `appear_sasurai_npc07` |
 | 0x2954F6AF | 1513 | Checks if a Yo-kai has appeared in Room 204. | `appear_sasurai_npc08` |
-| 0x3B3B4FFA | 1514 | Checks if the password BUCH1NY@N! has been entered. | - |
+| 0x3B3B4FFA | 1514 | Checks if the password BUCH1NY@N! has been entered. | `pass_colb_star5_10` |
 | 0xD7400A83 | 1515 | - | - |
 | 0x3187334A | 1516 | - | - |
 | 0x8F67980F | 1517 | - | - |
@@ -1549,8 +1549,8 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xEAFA9FA0 | 1534 | Checks if the Sparking Soul has been made. | `combine_soul_011` |
 | 0x73F3CE1A | 1535 | Checks if the Spacedust Soul has been made. | `combine_soul_012` |
 | 0x04F4FE8C (0x4F4FE8C) | 1536 | Checks if the Subzero Soul has been made. | `combine_soul_013` |
-| 0x4C3C7F6C | 1537 | Checks if the password W1K1BUTL3R has been entered. | - |
-| 0xD5352ED6 | 1538 | Checks if the password W0LF1TD0WN has been entered. | - |
+| 0x4C3C7F6C | 1537 | Checks if the password W1K1BUTL3R has been entered. | `pass_colb_star5_11` |
+| 0xD5352ED6 | 1538 | Checks if the password W0LF1TD0WN has been entered. | `pass_colb_star5_12` |
 | 0x6FFD3FD4 | 1539 | - | `yspot_find_183` |
 | 0xF199AA77 | 1540 | - | `yspot_find_184` |
 | 0x869E9AE1 | 1541 | - | `yspot_find_185` |
