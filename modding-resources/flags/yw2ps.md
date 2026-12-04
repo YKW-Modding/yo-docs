@@ -87,7 +87,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x21EFC7C8 | 71 | Checks if the Music app is unlocked. | `apps_sound_release` |
 | 0xA68AEF18 | 72 | Checks if the Movies app is unlocked. | `apps_event_release` |
 | 0xDA23D924 | 73 | Check if the Summon app is unlocked. | `apps_watch_release` |
-| 0x5473D9AE | 74 | - | - |
+| 0x5473D9AE | 74 | - | `apps_watch_zero_release` |
 | 0x167470F5 | 75 | Checks if the Blasters app is unlocked. | `apps_hunter_release` |
 | 0x10D06EA0 | 76 | Checks if the Yo-kai Cam app is unlocked. | `apps_magical_lens_release` |
 | 0x794B1F0D | 77 | Checks if the Battle app is unlocked. | `apps_vs_release` |
@@ -99,7 +99,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x187D3371 | 83 | - | - |
 | 0x7D2EC7B5 | 84 | - | - |
 | 0x5EDE5FB0 | 85 | Checks if you have fought players locally or online. | `vs_release` |
-| 0xAFF78D0C | 86 | - | - |
+| 0xAFF78D0C | 86 | - | `new_trophy_notice_icon` |
 | 0xAB5B9E4E | 87 | - | `new_trophy_notice` |
 | 0x7FA66054 | 88 | Checks if you have completed the Music App. | `sound_comp_notice` |
 | 0x04FA47F4 (0x4FA47F4) | 89 | Checks if you have completed the Movies App. | `event_comp_notice` |
@@ -2600,7 +2600,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x81B5A9FC | 21 | - | `wanted_no` |
 | 0xB5891C2B | 22 | - | `wanted_phase` |
 | 0xA938C2D5 | 23 | The specific number changes which Yo-criminal spawns and where. For example 1-6 makes an Uptown Springdale Yo-criminal appear, 0 makes None. | `wanted_act_no` |
-| 0x9076E662 | 24 | - | - |
+| 0x9076E662 | 24 | - | `gacha_use_max` |
 | 0xAB951AD4 | 25 | First 2 digits of the year section of the Date where the Wanted Yo-criminal leaves. | `wanted_limit_year1` |
 | 0x329C4B6E | 26 | Last 2 digits of the year section of the Date where the Wanted Yo-criminal leaves. | `wanted_limit_year2` |
 | 0x1EF9C219 | 27 | Month section of the Date where the Wanted Yo-criminal leaves. | `wanted_limit_month` |
@@ -2609,7 +2609,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xEC5A92F8 | 30 | - | `wanted_continuum_clear` |
 | 0x0D6B2DF9 (0xD6B2DF9) | 31 | - | - |
 | 0xDE3AEC45 | 32 | Checks how many times the player has changed the system time. | `bad_time_change` |
-| 0x2F508D80 | 33 | - | - |
+| 0x2F508D80 | 33 | - | `gacha_next_count` |
 | 0xC86C09D6 | 34 | - | `quest_t106d45` |
 | 0x870695F5 | 35 | - | `best_record_rank` |
 | 0x18CACF54 | 36 | - | - |
@@ -2909,9 +2909,9 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x3467F85B | 364 | - | `yokai_train_car_03_npc_03` |
 | 0xAA036DF8 | 365 | - | `yokai_train_car_03_npc_04` |
 | 0x232F8376 | 366 | - | - |
-| 0xD7B7B76E | 367 | - | - |
-| 0x33F82F41 | 368 | - | - |
-| 0x8E9A9CE3 | 369 | - | - |
+| 0xD7B7B76E | 367 | - | `yokai_train_item_npc` |
+| 0x33F82F41 | 368 | - | `yokai_train_item_npc_02` |
+| 0x8E9A9CE3 | 369 | - | `yokai_train_shop_item` |
 | 0x986B01DD | 370 | - | - |
 | 0xE4CE9C72 | 371 | - | - |
 | 0x93C9ACE4 | 372 | - | - |
@@ -3127,18 +3127,18 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xCDEFCF2E | 585 | - | `yokai_train_car_00_npc_02` |
 | 0xBAE8FFB8 | 586 | - | `yokai_train_car_00_npc_03` |
 | 0x248C6A1B | 587 | - | `yokai_train_car_00_npc_04` |
-| 0x44FF1FD7 | 588 | - | - |
-| 0xDA9B8A74 | 589 | - | - |
+| 0x44FF1FD7 | 588 | - | `yokai_train_item_npc_03` |
+| 0xDA9B8A74 | 589 | - | `yokai_train_item_npc_04` |
 | 0xF4204FA3 | 590 | - | `cnt_diary` |
 | 0x4C79CA23 | 591 | - | - |
 | 0x3AE69C16 | 592 | Holds the dinner rotation. | `dinner_rotation` |
 | 0x18801635 | 593 | - | `flg_byte_y211010_item` |
-| 0x01055280 (0x1055280) | 594 | - | - |
+| 0x01055280 (0x1055280) | 594 | - | `flg_byte_tsuchinoko_01` |
 | 0xE92B41BB | 595 | Travelling Komasan Steps; `08` is at San Fantastico where he gives you the Oh My Swirls! Yo-kai Pad Wallpaper. | `flg_tabikoma` |
 | 0x2D79ABF3 | 596 | - | `flg_byte_hanahozin_01` |
 | 0xB470FA49 | 597 | - | `flg_byte_hanahozin_02` |
 | 0x277505CC | 598 | - | `flg_t101g00_npc_019_02` |
-| 0x5EEECB46 | 600 | - | - |
+| 0x5EEECB46 | 600 | - | `day_byte_flg_x171000` |
 | 0xF6855B16 | 601 | - | - |
 | 0xC5DB8BB5 | 602 | - | - |
 | 0x1BA5DF5D | 603 | Scratch-Off Data | - |
@@ -3768,13 +3768,13 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x3F4F743B | 45 | - | `confine_move` |
 | 0x54F4A235 | 46 | - | `weather_change_direct` |
 | 0xBF0FA9D4 | 47 | - | `tmp_rpg_btn_pad_intr` |
-| 0x5C71AE87 | 48 | - | - |
+| 0x5C71AE87 | 48 | - | `tmp_red_box_use` |
 | 0xF1E7285C | 49 | - | - |
 | 0xC8ED0BB8 | 50 | - | - |
 | 0x244B4B77 | 51 | - | - |
-| 0xB5F7A5F1 | 52 | - | - |
+| 0xB5F7A5F1 | 52 | - | `tmp_train_ride` |
 | 0x979CCF97 | 53 | - | - |
-| 0xD2419757 | 54 | - | - |
+| 0xD2419757 | 54 | - | `tmp_train_get_off` |
 | 0x779632A0 | 55 | - | - |
 | 0xCA1996E8 | 56 | - | - |
 | 0x4BED7A1A | 57 | - | - |
@@ -3824,7 +3824,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x29B3DA42 | 101 | - | `tmp_music_02` |
 | 0x5EB4EAD4 | 102 | - | `tmp_music_03` |
 | 0xEC636EB8 | 103 | - | - |
-| 0xF58E123F | 104 | - | - |
+| 0xF58E123F | 104 | - | `tmp_return_orge_menu` |
 | 0x8324D669 | 105 | - | - |
 | 0x74E22472 | 106 | - | `tmp_return_movie_menu` |
 | 0x3D369A7E | 107 | - | - |
