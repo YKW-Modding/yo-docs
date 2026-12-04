@@ -25,7 +25,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xE18A5737             | 29   | Checks if the Move-Out Members App has been unlocked. | `release_apps_member` |
 | 0x8A81D006             | 35   | Checks if you have completed the Yo-kai Medallium | `dictionary_comp_notice` |
 | 0x04FA47F4 (0x4FA47F4) | 36   | Checks if you have completed your Movie Collection. | `event_comp_notice` |
-| 0x40BA71A2             | 37   | - | - |
+| 0x40BA71A2             | 37   | - | `friendbook_new_notice` |
 | 0x7FA66054             | 38   | Checks if you have completed your Music Collection. | `sound_comp_notice` |
 | 0xAB5B9E4E             | 39   | Checks if you have gotten a new trophy. | `new_trophy_notice` |
 | 0xAFF78D0C             | 40   | - | - |
