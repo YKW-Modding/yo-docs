@@ -41,7 +41,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x7FA66054 | 24 | - | `sound_comp_notice` |
 | 0x62D2B8A6 | 25 | - | `wanted_comp_notice` |
 | 0x1600AB7C | 26 | - | `yspot_comp_notice` |
-| 0x40BA71A2 | 27 | - | - |
+| 0x40BA71A2 | 27 | - | `friendbook_new_notice` |
 | 0x33F7918D | 28 | - | - |
 | 0xAB5B9E4E | 29 | - | `new_trophy_notice` |
 | 0xAFF78D0C | 30 | - | - |
@@ -107,7 +107,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x7013A2B0 | 101 | - | - |
 | 0x7D24EA33 | 102 | - | `fishing_valid` |
 | 0xE39F2A32 | 103 | - | `magnifying_glass_valid` |
-| 0x8F954D85 | 104 | - | - |
+| 0x8F954D85 | 104 | - | `music_game_release` |
 | 0x0CF17A93 (0xCF17A93) | 105 | - | `map_valid` |
 | 0x9B0A23F4 | 106 | - | `watch_map_yokai_off` |
 | 0x5B9AFA16 | 107 | - | - |
@@ -160,7 +160,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xE2B828E5 | 166 | - | `apps_nature_guide_release` |
 | 0xCE97DAE2 | 167 | - | - |
 | 0x6826BCB0 | 168 | - | `apps_weather_release` |
-| 0x6354A8EF | 169 | - | - |
+| 0x6354A8EF | 169 | - | `apps_wanted` |
 | 0xEE64D86F | 170 | - | `apps_oshirase_release` |
 | 0xB24654E3 | 171 | - | - |
 | 0x260B2B40 | 172 | - | `onayami_release` |
@@ -1595,48 +1595,48 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xB2389693 | 1736 | - | `ysp_311` |
 | 0x2B31C729 | 1737 | - | `ysp_312` |
 | 0x5C36F7BF | 1738 | - | `ysp_313` |
-| 0xBE500A1D | 1751 | - | - |
-| 0xACE5A5F3 | 1752 | - | - |
-| 0x1459C296 | 1753 | - | - |
-| 0x898EFA2F | 1754 | - | - |
-| 0x31329D4A | 1755 | - | - |
-| 0x9B3B55C1 | 1756 | - | - |
-| 0xC3584597 | 1757 | - | - |
-| 0x7BE422F2 | 1758 | - | - |
-| 0x3B8C44C8 | 1759 | - | - |
-| 0x833023AD | 1760 | - | - |
-| 0x91858C43 | 1761 | - | - |
-| 0x2939EB26 | 1762 | - | - |
-| 0xB4EED39F | 1763 | - | - |
-| 0xF398AB16 | 1764 | - | - |
-| 0xE12D04F8 | 1765 | - | - |
-| 0x5991639D | 1766 | - | - |
-| 0xC4465B24 | 1767 | - | - |
-| 0x7CFA3C41 | 1768 | - | - |
-| 0x6E4F93AF | 1769 | - | - |
-| 0xD6F3F4CA | 1770 | - | - |
-| 0x8E90E49C | 1771 | - | - |
-| 0x362C83F9 | 1772 | - | - |
-| 0x7644E5C3 | 1773 | - | - |
-| 0xCEF882A6 | 1774 | - | - |
-| 0x64F14A2D | 1775 | - | - |
-| 0xF9267294 | 1776 | - | - |
-| 0x750CD9B8 | 1777 | - | - |
-| 0x67B97656 | 1778 | - | - |
-| 0xDF051133 | 1779 | - | - |
-| 0x50678664 | 1780 | - | - |
-| 0x08049632 (0x8049632) | 1781 | - | - |
-| 0x5AD95FE6 | 1782 | - | - |
-| 0xE2653883 | 1783 | - | - |
-| 0x6D07AFD4 | 1784 | - | - |
-| 0x3564BF82 | 1785 | - | - |
-| 0x38C478B3 | 1786 | - | - |
-| 0x0F1A8881 (0xF1A8881) | 1787 | - | - |
-| 0xB7A6EFE4 | 1788 | - | - |
-| 0x1DAF276F | 1789 | - | - |
-| 0xBD183666 | 1790 | - | - |
-| 0x05A45103 (0x5A45103) | 1791 | - | - |
-| 0xAFAD9988 | 1792 | - | - |
+| 0xBE500A1D | 1751 | - | `btl_ysp_001_01` |
+| 0xACE5A5F3 | 1752 | - | `btl_ysp_002_01` |
+| 0x1459C296 | 1753 | - | `btl_ysp_003_01` |
+| 0x898EFA2F | 1754 | - | `btl_ysp_004_01` |
+| 0x31329D4A | 1755 | - | `btl_ysp_005_01` |
+| 0x9B3B55C1 | 1756 | - | `btl_ysp_007_01` |
+| 0xC3584597 | 1757 | - | `btl_ysp_008_01` |
+| 0x7BE422F2 | 1758 | - | `btl_ysp_009_01` |
+| 0x3B8C44C8 | 1759 | - | `btl_ysp_010_01` |
+| 0x833023AD | 1760 | - | `btl_ysp_011_01` |
+| 0x91858C43 | 1761 | - | `btl_ysp_012_01` |
+| 0x2939EB26 | 1762 | - | `btl_ysp_013_01` |
+| 0xB4EED39F | 1763 | - | `btl_ysp_014_01` |
+| 0xF398AB16 | 1764 | - | `btl_ysp_201_01` |
+| 0xE12D04F8 | 1765 | - | `btl_ysp_202_01` |
+| 0x5991639D | 1766 | - | `btl_ysp_203_01` |
+| 0xC4465B24 | 1767 | - | `btl_ysp_204_01` |
+| 0x7CFA3C41 | 1768 | - | `btl_ysp_205_01` |
+| 0x6E4F93AF | 1769 | - | `btl_ysp_206_01` |
+| 0xD6F3F4CA | 1770 | - | `btl_ysp_207_01` |
+| 0x8E90E49C | 1771 | - | `btl_ysp_208_01` |
+| 0x362C83F9 | 1772 | - | `btl_ysp_209_01` |
+| 0x7644E5C3 | 1773 | - | `btl_ysp_210_01` |
+| 0xCEF882A6 | 1774 | - | `btl_ysp_211_01` |
+| 0x64F14A2D | 1775 | - | `btl_ysp_213_01` |
+| 0xF9267294 | 1776 | - | `btl_ysp_214_01` |
+| 0x750CD9B8 | 1777 | - | `btl_ysp_101_01` |
+| 0x67B97656 | 1778 | - | `btl_ysp_102_01` |
+| 0xDF051133 | 1779 | - | `btl_ysp_103_01` |
+| 0x50678664 | 1780 | - | `btl_ysp_107_01` |
+| 0x08049632 (0x8049632) | 1781 | - | `btl_ysp_108_01` |
+| 0x5AD95FE6 | 1782 | - | `btl_ysp_112_01` |
+| 0xE2653883 | 1783 | - | `btl_ysp_113_01` |
+| 0x6D07AFD4 | 1784 | - | `btl_ysp_117_01` |
+| 0x3564BF82 | 1785 | - | `btl_ysp_118_01` |
+| 0x38C478B3 | 1786 | - | `btl_ysp_301_01` |
+| 0x0F1A8881 (0xF1A8881) | 1787 | - | `btl_ysp_304_01` |
+| 0xB7A6EFE4 | 1788 | - | `btl_ysp_305_01` |
+| 0x1DAF276F | 1789 | - | `btl_ysp_307_01` |
+| 0xBD183666 | 1790 | - | `btl_ysp_310_01` |
+| 0x05A45103 (0x5A45103) | 1791 | - | `btl_ysp_311_01` |
+| 0xAFAD9988 | 1792 | - | `btl_ysp_313_01` |
 | 0xDA1AC22B | 1801 | - | `new_warp_00` |
 | 0xAD1DF2BD | 1802 | - | `new_warp_01` |
 | 0x3414A307 | 1803 | - | `new_warp_02` |
@@ -3596,7 +3596,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xC754C30E | 145 | - | `flg_rqs701_01` |
 | 0xC182B4BA | 146 | - | - |
 | 0xB9C98CFE | 147 | - | - |
-| 0x82FDB31D | 148 | - | - |
+| 0x82FDB31D | 148 | - | `durian_type` |
 | 0x6F12AADD | 149 | - | - |
 | 0xF61BFB67 | 150 | - | - |
 | 0xDC1EDC71 | 151 | - | - |
@@ -3619,7 +3619,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xE3770F23 | 193 | - | - |
 | 0x8E930096 | 194 | - | - |
 | 0xECF64B21 | 195 | - | - |
-| 0xED181B50 | 198 | - | - |
+| 0xED181B50 | 198 | - | `cnt_bell_t101g00_01` |
 | 0xF3388BED | 200 | - | - |
 | 0x64EA5265 | 201 | - | - |
 | 0x3C4DFAF3 | 204 | - | - |
