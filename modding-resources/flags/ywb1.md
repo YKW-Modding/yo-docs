@@ -79,16 +79,16 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xB90818A3             | 103  | - | - |
 | 0x72A20DD2             | 104  | - | - |
 | 0x40558F58             | 105  | Checks if you can access the Secret Closet? | `open_secret_closet` |
-| 0x29CB76D7             | 106  | - | - |
+| 0x29CB76D7             | 106  | - | `tlk_random_record` |
 | 0xAAE71453             | 107  | Checks if you have beaten Super Red Paws/Swirlious Omai once. | `YBK_gateopen_goku` |
 | 0x90D6104C             | 108  | - | - |
 | 0x4631101A             | 109  | - | - |
-| 0x99FAD5EA             | 110  | Checks if you can do VIP Links. | - |
+| 0x99FAD5EA             | 110  | Checks if you can do VIP Links. | `tlk_c365000_first` |
 | 0x59B9C20D             | 111  | - | `shop_kintama` |
 | 0xFCE7A16E             | 112  | - | - |
 | 0x7E069A7D             | 113  | Checks if you can do True Challenge Missions. | - |
 | 0xBF1EF113             | 114  | Checks if you started a new save from Moon Rabbit Crew. (No save transferring) | `getto_opening_start` |
-| 0x6D68C288             | 115  | Checks if you have met KJ. | - |
+| 0x6D68C288             | 115  | Checks if you have met KJ. | `song_first_talk_flg` |
 | 0xE4EFBD99             | 116  | Checks if you can request songs from KJ. | `release_song_system` |
 | 0x46760D56             | 117  | Checks if you can use the Momotaro wallpaper. | `wallpaper09_release` |
 | 0x0517D033 (0x517D033) | 118  | Checks if you can use the G of Enma wallpaper. | `wallpaper10_release` |
@@ -1447,8 +1447,8 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x4FF4F23F             | 0    | Dummy flag. Should be zero. | `dummy` |
 | 0x0646F45E (0x646F45E) | 1    | Checks how many Yo-kai you can befriend at once. | `story_chara_num` |
 | 0xA45A65EC             | 2    | Checks how many Crank-a-kai pulls you have. | `gacha_use_count` |
-| 0x9076E662             | 3    | - | - |
-| 0x2F508D80             | 4    | - | - |
+| 0x9076E662             | 3    | - | `gacha_use_max` |
+| 0x2F508D80             | 4    | - | `gacha_next_count` |
 | 0xDE3AEC45             | 5    | Checks how many times you have changed the system time. | `bad_time_change` |
 | 0x5CAB924C             | 6    | Checks how many Wandering Yo-kai you have. | `passcomm_num` |
 | 0xAFD49481             | 7    | Checks how many times you have traded? | `trade_count` |
@@ -1543,7 +1543,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | ---------------------- | ---- | ----- | ---- |
 | 0x98CE5C36             | 0    | Dummy flag. Should be zero. | `tmp_dummy` |
 | 0x7B179115             | 1    | - | `home_sleep_out` |
-| 0x852EB369             | 2    | - | - |
+| 0x852EB369             | 2    | - | `is_online_play` |
 | 0xDDEB9A08             | 3    | - | - |
 | 0xF9005B99             | 4    | - | - |
 | 0x0BCB1ECB (0xBCB1ECB) | 5    | - | `forbit_fp_trigger` |
