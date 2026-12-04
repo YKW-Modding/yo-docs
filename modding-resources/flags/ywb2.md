@@ -44,7 +44,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x40BA71A2 | 27 | - | `friendbook_new_notice` |
 | 0x33F7918D | 28 | - | - |
 | 0xAB5B9E4E | 29 | - | `new_trophy_notice` |
-| 0xAFF78D0C | 30 | - | - |
+| 0xAFF78D0C | 30 | - | `new_trophy_notice_icon` |
 | 0x4631101A | 31 | - | - |
 | 0xF9A74330 | 32 | - | - |
 | 0x34BFBD94 | 33 | - | `treasure_apps_comp_notice` |
@@ -3490,7 +3490,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x81B5A9FC | 21 | - | `wanted_no` |
 | 0xB5891C2B | 22 | - | `wanted_phase` |
 | 0xA938C2D5 | 23 | - | `wanted_act_no` |
-| 0x9076E662 | 24 | - | - |
+| 0x9076E662 | 24 | - | `gacha_use_max` |
 | 0xAB951AD4 | 25 | - | `wanted_limit_year1` |
 | 0x329C4B6E | 26 | - | `wanted_limit_year2` |
 | 0x1EF9C219 | 27 | - | `wanted_limit_month` |
@@ -3499,7 +3499,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xE4ED480E | 30 | - | - |
 | 0xEC5A92F8 | 31 | - | `wanted_continuum_clear` |
 | 0xDE3AEC45 | 32 | - | `bad_time_change` |
-| 0x2F508D80 | 33 | - | - |
+| 0x2F508D80 | 33 | - | `gacha_next_count` |
 | 0x870695F5 | 35 | - | `best_record_rank` |
 | 0x18CACF54 | 36 | - | - |
 | 0xF19E0A16 | 37 | - | - |
@@ -4169,13 +4169,13 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x3F4F743B | 45 | - | `confine_move` |
 | 0x54F4A235 | 46 | - | `weather_change_direct` |
 | 0xBF0FA9D4 | 47 | - | `tmp_rpg_btn_pad_intr` |
-| 0x5C71AE87 | 48 | - | - |
+| 0x5C71AE87 | 48 | - | `tmp_red_box_use` |
 | 0xF1E7285C | 49 | - | - |
 | 0xC8ED0BB8 | 50 | - | - |
 | 0x244B4B77 | 51 | - | - |
-| 0xB5F7A5F1 | 52 | - | - |
+| 0xB5F7A5F1 | 52 | - | `tmp_train_ride` |
 | 0x979CCF97 | 53 | - | - |
-| 0xD2419757 | 54 | - | - |
+| 0xD2419757 | 54 | - | `tmp_train_get_off` |
 | 0x779632A0 | 55 | - | - |
 | 0xCA1996E8 | 56 | - | - |
 | 0x4BED7A1A | 57 | - | - |
@@ -4260,7 +4260,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x4935568E | 145 | - | - |
 | 0x3E326618 | 146 | - | - |
 | 0x4B1DF9A5 | 147 | - | - |
-| 0x852EB369 | 148 | - | - |
+| 0x852EB369 | 148 | - | `is_online_play` |
 | 0xF9005B99 | 149 | - | - |
 | 0xFB8F928D | 150 | - | - |
 | 0x3BFB7FB2 | 151 | - | `tmp_flg_cart_ride_on` |
