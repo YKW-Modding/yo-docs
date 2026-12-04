@@ -142,7 +142,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xC44C8DA3 | 148 | - | - |
 | 0xC8014E00 | 149 | - | - |
 | 0x641BDE40 | 150 | - | - |
-| 0xA092675D | 151 | - | - |
+| 0xA092675D | 151 | - | `apps_medal_release` |
 | 0x04E8E079 (0x4E8E079) | 152 | - | - |
 | 0x4DBB6FD4 | 153 | - | - |
 | 0x4890D357 | 154 | - | - |
@@ -319,8 +319,8 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xA4F31422 | 363 | - | `cross_walk_first_success` |
 | 0xEA5722B0 | 364 | - | - |
 | 0xE249771C | 365 | - | - |
-| 0x83769BDD | 366 | - | - |
-| 0x11113C32 | 367 | - | - |
+| 0x83769BDD | 366 | - | `first_attack_y105000` |
+| 0x11113C32 | 367 | - | `first_attack_y601000` |
 | 0xC355F6D4 | 372 | - | `ev60_0100` |
 | 0xC113488D | 373 | - | `ev60_0200` |
 | 0xC0D122BA | 374 | - | `ev60_0300` |
@@ -413,7 +413,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x880471A9 | 466 | - | `flg_rqs101_02` |
 | 0xFF03413F | 467 | - | `flg_rqs101_03` |
 | 0x6167D49C | 468 | - | `flg_rqs101_04` |
-| 0x906AFB40 | 469 | - | - |
+| 0x906AFB40 | 469 | - | `hiyoko_follow` |
 | 0x5628D22F | 470 | - | - |
 | 0xFD0461E9 | 471 | - | - |
 | 0xF3984B98 | 472 | - | - |
@@ -725,54 +725,54 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xC4A1996E | 790 | - | `pass_colb_25` |
 | 0x5DA8C8D4 | 791 | - | `pass_colb_26` |
 | 0x2AAFF842 | 792 | - | `pass_colb_27` |
-| 0x3754705A | 801 | - | - |
-| 0xAE5D21E0 | 802 | - | - |
-| 0xD95A1176 | 803 | - | - |
-| 0x473E84D5 | 804 | - | - |
-| 0x3039B443 | 805 | - | - |
-| 0xA930E5F9 | 806 | - | - |
-| 0xDE37D56F | 807 | - | - |
-| 0x4E88C8FE | 808 | - | - |
-| 0x398FF868 | 809 | - | - |
-| 0x5948718D | 810 | - | - |
-| 0x2E4F411B | 811 | - | - |
-| 0xB74610A1 | 812 | - | - |
-| 0xC0412037 | 813 | - | - |
-| 0x5E25B594 | 814 | - | - |
-| 0x29228502 | 815 | - | - |
-| 0xB02BD4B8 | 816 | - | - |
-| 0xC72CE42E | 817 | - | - |
-| 0x5793F9BF | 818 | - | - |
-| 0x2094C929 | 819 | - | - |
-| 0x7265224E | 820 | - | - |
-| 0x056212D8 (0x56212D8) | 821 | - | - |
-| 0x9C6B4362 | 822 | - | - |
-| 0xEB6C73F4 | 823 | - | - |
-| 0x7508E657 | 824 | - | - |
-| 0x020FD6C1 (0x20FD6C1) | 825 | - | - |
-| 0x9B06877B | 826 | - | - |
-| 0xEC01B7ED | 827 | - | - |
-| 0x7CBEAA7C | 828 | - | - |
-| 0x0BB99AEA (0xBB99AEA) | 829 | - | - |
-| 0x6B7E130F | 830 | - | - |
-| 0x1C792399 | 831 | - | - |
-| 0x85707223 | 832 | - | - |
-| 0xF27742B5 | 833 | - | - |
-| 0x6C13D716 | 834 | - | - |
-| 0x1B14E780 | 835 | - | - |
-| 0x821DB63A | 836 | - | - |
-| 0xF51A86AC | 837 | - | - |
-| 0x65A59B3D | 838 | - | - |
-| 0x12A2ABAB | 839 | - | - |
-| 0x243F85C8 | 840 | - | - |
-| 0x5338B55E | 841 | - | - |
-| 0xCA31E4E4 | 842 | - | - |
-| 0xBD36D472 | 843 | - | - |
-| 0x235241D1 | 844 | - | - |
-| 0x54557147 | 845 | - | - |
-| 0xCD5C20FD | 846 | - | - |
-| 0xBA5B106B | 847 | - | - |
-| 0x2AE40DFA | 848 | - | - |
+| 0x3754705A | 801 | - | `flg_qsb0043_01` |
+| 0xAE5D21E0 | 802 | - | `flg_qsb0043_02` |
+| 0xD95A1176 | 803 | - | `flg_qsb0043_03` |
+| 0x473E84D5 | 804 | - | `flg_qsb0043_04` |
+| 0x3039B443 | 805 | - | `flg_qsb0043_05` |
+| 0xA930E5F9 | 806 | - | `flg_qsb0043_06` |
+| 0xDE37D56F | 807 | - | `flg_qsb0043_07` |
+| 0x4E88C8FE | 808 | - | `flg_qsb0043_08` |
+| 0x398FF868 | 809 | - | `flg_qsb0043_09` |
+| 0x5948718D | 810 | - | `flg_qsb0043_10` |
+| 0x2E4F411B | 811 | - | `flg_qsb0043_11` |
+| 0xB74610A1 | 812 | - | `flg_qsb0043_12` |
+| 0xC0412037 | 813 | - | `flg_qsb0043_13` |
+| 0x5E25B594 | 814 | - | `flg_qsb0043_14` |
+| 0x29228502 | 815 | - | `flg_qsb0043_15` |
+| 0xB02BD4B8 | 816 | - | `flg_qsb0043_16` |
+| 0xC72CE42E | 817 | - | `flg_qsb0043_17` |
+| 0x5793F9BF | 818 | - | `flg_qsb0043_18` |
+| 0x2094C929 | 819 | - | `flg_qsb0043_19` |
+| 0x7265224E | 820 | - | `flg_qsb0043_20` |
+| 0x056212D8 (0x56212D8) | 821 | - | `flg_qsb0043_21` |
+| 0x9C6B4362 | 822 | - | `flg_qsb0043_22` |
+| 0xEB6C73F4 | 823 | - | `flg_qsb0043_23` |
+| 0x7508E657 | 824 | - | `flg_qsb0043_24` |
+| 0x020FD6C1 (0x20FD6C1) | 825 | - | `flg_qsb0043_25` |
+| 0x9B06877B | 826 | - | `flg_qsb0043_26` |
+| 0xEC01B7ED | 827 | - | `flg_qsb0043_27` |
+| 0x7CBEAA7C | 828 | - | `flg_qsb0043_28` |
+| 0x0BB99AEA (0xBB99AEA) | 829 | - | `flg_qsb0043_29` |
+| 0x6B7E130F | 830 | - | `flg_qsb0043_30` |
+| 0x1C792399 | 831 | - | `flg_qsb0043_31` |
+| 0x85707223 | 832 | - | `flg_qsb0043_32` |
+| 0xF27742B5 | 833 | - | `flg_qsb0043_33` |
+| 0x6C13D716 | 834 | - | `flg_qsb0043_34` |
+| 0x1B14E780 | 835 | - | `flg_qsb0043_35` |
+| 0x821DB63A | 836 | - | `flg_qsb0043_36` |
+| 0xF51A86AC | 837 | - | `flg_qsb0043_37` |
+| 0x65A59B3D | 838 | - | `flg_qsb0043_38` |
+| 0x12A2ABAB | 839 | - | `flg_qsb0043_39` |
+| 0x243F85C8 | 840 | - | `flg_qsb0043_40` |
+| 0x5338B55E | 841 | - | `flg_qsb0043_41` |
+| 0xCA31E4E4 | 842 | - | `flg_qsb0043_42` |
+| 0xBD36D472 | 843 | - | `flg_qsb0043_43` |
+| 0x235241D1 | 844 | - | `flg_qsb0043_44` |
+| 0x54557147 | 845 | - | `flg_qsb0043_45` |
+| 0xCD5C20FD | 846 | - | `flg_qsb0043_46` |
+| 0xBA5B106B | 847 | - | `flg_qsb0043_47` |
+| 0x2AE40DFA | 848 | - | `flg_qsb0043_48` |
 | 0xF09F47D4 | 849 | - | - |
 | 0x6996166E | 850 | - | - |
 | 0x1E9126F8 | 851 | - | - |
@@ -2169,15 +2169,15 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xDAC6AAFC | 2432 | - | `t406g00` |
 | 0xFB03C683 | 2433 | - | `t109d30` |
 | 0x5E03C184 | 2444 | - | - |
-| 0x65D87AF8 | 2451 | - | - |
-| 0x54306065 | 2452 | - | - |
-| 0x915BCF9A | 2453 | - | - |
-| 0xB28651BD | 2454 | - | - |
-| 0x90F95591 | 2455 | - | - |
-| 0x73BD35F9 | 2456 | - | - |
-| 0x42552F64 | 2457 | - | - |
-| 0x98DB8B45 | 2458 | - | - |
-| 0x9979114E | 2459 | - | - |
+| 0x65D87AF8 | 2451 | - | `forecast_jpn_w1_yokai` |
+| 0x54306065 | 2452 | - | `forecast_jpn_w2_yokai` |
+| 0x915BCF9A | 2453 | - | `forecast_jpn_w1_sink` |
+| 0xB28651BD | 2454 | - | `forecast_jpn_w1_bug` |
+| 0x90F95591 | 2455 | - | `forecast_jpn_w1_fish` |
+| 0x73BD35F9 | 2456 | - | `forecast_usa_w1_yokai` |
+| 0x42552F64 | 2457 | - | `forecast_usa_w2_yokai` |
+| 0x98DB8B45 | 2458 | - | `forecast_usa_w1_sink` |
+| 0x9979114E | 2459 | - | `forecast_usa_w1_fish` |
 | 0x54DFF822 | 2460 | - | `forecast_usa_w1_tornado` |
 | 0x6D52C4E7 | 2461 | - | `forecast_usa_w2_tornado` |
 | 0xE77E4448 | 2462 | - | - |
@@ -2924,7 +2924,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xF73E414E | 3305 | - | `ev05_9550` |
 | 0x5AFEB63E | 3306 | - | `flg_y647000_01_first` |
 | 0x5A4C3D10 | 3307 | - | `flg_y701000_01_first` |
-| 0x582F0393 | 3308 | - | - |
+| 0x582F0393 | 3308 | - | `appear_y471000_01` |
 | 0xA17D3534 | 3309 | - | - |
 | 0x3F19A097 | 3310 | - | - |
 | 0x481E9001 | 3311 | - | - |
@@ -2949,7 +2949,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xEC061098 | 3331 | - | `ev74_3100` |
 | 0xDE3162B5 | 3332 | - | `ev60_3800` |
 | 0xA5563E73 | 3333 | - | - |
-| 0xB8111DB1 | 3334 | - | - |
+| 0xB8111DB1 | 3334 | - | `tlk_x611000` |
 | 0x904C5E0F | 3335 | - | `ev03_2610` |
 | 0xBB610DCC | 3336 | - | `ev03_2620` |
 | 0xA27A3C8D | 3337 | - | `ev03_2630` |
@@ -3137,7 +3137,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x1D5E864B | 3551 | - | - |
 | 0x6C3ED679 | 3552 | - | - |
 | 0xD551982C | 3557 | - | `ev05_kaijugame_01_lose` |
-| 0xCE758619 | 3558 | - | - |
+| 0xCE758619 | 3558 | - | `ev05_kaijugame_01` |
 | 0xED9113BE | 3559 | - | - |
 | 0xF20C30AA | 3560 | - | - |
 | 0x059CCBE2 (0x59CCBE2) | 3561 | - | - |
@@ -3495,7 +3495,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x329C4B6E | 26 | - | `wanted_limit_year2` |
 | 0x1EF9C219 | 27 | - | `wanted_limit_month` |
 | 0x25BD6200 | 28 | - | `wanted_limit_day` |
-| 0x42A66AF6 | 29 | - | - |
+| 0x42A66AF6 | 29 | - | `wanted_x471000_count` |
 | 0xE4ED480E | 30 | - | - |
 | 0xEC5A92F8 | 31 | - | `wanted_continuum_clear` |
 | 0xDE3AEC45 | 32 | - | `bad_time_change` |
@@ -3601,7 +3601,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xF61BFB67 | 150 | - | - |
 | 0xDC1EDC71 | 151 | - | - |
 | 0x45178DCB | 152 | - | - |
-| 0x9315A1E6 | 153 | - | - |
+| 0x9315A1E6 | 153 | - | `hiyoko_type_01` |
 | 0x6DE9325E | 154 | - | - |
 | 0x6A9B7646 | 155 | - | - |
 | 0x9C545B6C | 156 | - | - |
@@ -3610,10 +3610,10 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x366050D2 | 159 | - | - |
 | 0xAF690168 | 160 | - | - |
 | 0x6F0F5E78 | 161 | - | - |
-| 0xF8BB3C06 | 187 | - | - |
-| 0x61B26DBC | 188 | - | - |
+| 0xF8BB3C06 | 187 | - | `flg_byte_android_01` |
+| 0x61B26DBC | 188 | - | `flg_byte_android_02` |
 | 0xE256E9AC | 189 | - | - |
-| 0x66792CCF | 190 | - | - |
+| 0x66792CCF | 190 | - | `flg_byte_popcorn_01` |
 | 0x8E8F175C | 191 | - | - |
 | 0x74A5D6AB | 192 | - | - |
 | 0xE3770F23 | 193 | - | - |
@@ -3622,12 +3622,12 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xED181B50 | 198 | - | `cnt_bell_t101g00_01` |
 | 0xF3388BED | 200 | - | - |
 | 0x64EA5265 | 201 | - | - |
-| 0x3C4DFAF3 | 204 | - | - |
-| 0xF4C0BCD4 | 205 | - | - |
-| 0x97F4804E | 206 | - | - |
-| 0x83929FF4 | 216 | - | - |
+| 0x3C4DFAF3 | 204 | - | `hotdog_type_01` |
+| 0xF4C0BCD4 | 205 | - | `piero_type_01` |
+| 0x97F4804E | 206 | - | `kinoko_type_01` |
+| 0x83929FF4 | 216 | - | `sweets_type_01` |
 | 0x9AB513FF | 218 | - | - |
-| 0xCDF413EB | 219 | - | - |
+| 0xCDF413EB | 219 | - | `cleaner_type_01` |
 | 0x917146DC | 220 | - | - |
 | 0xAB6255F0 | 221 | - | - |
 | 0xC7CF7491 | 225 | - | - |
@@ -3645,7 +3645,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xEAE46282 | 242 | - | - |
 | 0x7EC12A4A | 243 | - | - |
 | 0x712FAFD2 | 244 | - | - |
-| 0x8446BEBB | 245 | - | - |
+| 0x8446BEBB | 245 | - | `gym_rank_num` |
 | 0x44D2BED8 | 246 | - | - |
 | 0xBBEB9B80 | 247 | - | - |
 | 0xA0FB20AD | 248 | - | - |
@@ -3727,7 +3727,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x5F0F0BF7 | 387 | - | - |
 | 0x28083B61 | 388 | - | - |
 | 0x48CFB284 | 389 | - | - |
-| 0x72A2E209 | 391 | - | - |
+| 0x72A2E209 | 391 | - | `debami_type_01` |
 | 0xD340810D | 392 | - | - |
 | 0x08FD98DA (0x8FD98DA) | 399 | - | `cnt_qsa9001` |
 | 0xD654B3B0 | 400 | - | `cnt_qsb9002` |
@@ -4106,10 +4106,10 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xAA4B1ED3 | 710 | - | `t100d04` |
 | 0xF1407128 | 711 | - | `t001d69` |
 | 0xF9EB4A06 | 712 | - | `zombienight` |
-| 0x74F26CF1 | 772 | - | - |
-| 0xC6D66E88 | 773 | - | - |
-| 0xA8CA6F5F | 775 | - | - |
-| 0x79EF6C3B | 777 | - | - |
+| 0x74F26CF1 | 772 | - | `t001d55_11` |
+| 0xC6D66E88 | 773 | - | `t001d55_22` |
+| 0xA8CA6F5F | 775 | - | `t001d55_33` |
+| 0x79EF6C3B | 777 | - | `t001d55_44` |
 | 0x8FF10D95 | 780 | - | `t001d64` |
 | 0x1AEA4A03 | 782 | - | `t105d13` |
 | 0xF389EF36 | 783 | - | `t105d15` |
@@ -4207,7 +4207,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x86D42AEB | 83 | - | `tmp_talk_after_menu` |
 | 0xD83F9214 | 84 | - | - |
 | 0xF3086A1E | 85 | - | - |
-| 0x80DDB3F7 | 86 | - | - |
+| 0x80DDB3F7 | 86 | - | `tmp_gate_ball_get` |
 | 0xB6B3F723 | 87 | - | - |
 | 0x731F6281 | 88 | - | - |
 | 0x1F596C6A | 89 | - | - |
@@ -4405,7 +4405,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x4436A697 | 34 | - | - |
 | 0xF023B5B1 | 35 | - | `tmp_train_event_type` |
 | 0x1EEFFF35 | 36 | - | - |
-| 0x99DCDE6D | 37 | - | - |
+| 0x99DCDE6D | 37 | - | `tmp_train_idx` |
 | 0xECE60CF2 | 38 | - | - |
 | 0xCC2D2166 | 39 | - | - |
 | 0xC2D2D9FF | 40 | - | - |
@@ -4530,7 +4530,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x0D11370E (0xD11370E) | 86 | - | `day_flg_y673000_01` |
 | 0xF95E131D | 87 | - | `day_flg_y677000_01` |
 | 0x237625D6 | 88 | - | - |
-| 0x86FE090C | 89 | - | - |
+| 0x86FE090C | 89 | - | `day_flg_random_android` |
 | 0xF48D394C | 90 | - | `day_flg_y279000_01` |
 | 0x77D114FE | 91 | - | `day_flg_y647000_01` |
 | 0x87303B7D | 92 | - | `day_flg_y701000_01` |
@@ -4547,7 +4547,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x6EC10234 | 103 | - | `day_flg_y675000_01` |
 | 0x0F1663F4 (0xF1663F4) | 104 | - | `day_flg_y678000_01` |
 | 0x5F2918A9 | 105 | - | `day_flg_y676000_01` |
-| 0x7B8937F8 | 106 | - | - |
+| 0x7B8937F8 | 106 | - | `day_flg_sangokushi_02` |
 | 0x508D79D3 | 107 | - | `day_flg_y728000_01` |
 | 0xA1801697 | 108 | - | `day_flg_y236900_01` |
 | 0x1A9C71C6 | 109 | - | `day_flg_y698000_01` |
