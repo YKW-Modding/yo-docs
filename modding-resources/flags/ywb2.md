@@ -4,11 +4,11 @@ layout: default
 parent: Flag IDs
 grand_parent: Modding Resources
 ---
- 
+
 # Yo-kai Watch Busters 2 Flag IDs!
- 
+
 IDs in padded hex for convenience (with non-padded versions in brackets, when the ID is padded!).
- 
+
 > [!CAUTION]
 > Be aware that, being Busters 2, DWE decided to leave nearly all the flags from YW3 remaining, meaning that most of these flags are unused leftovers from YW3.
  
