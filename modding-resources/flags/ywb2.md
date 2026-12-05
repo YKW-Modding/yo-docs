@@ -82,8 +82,8 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x8E0E672C | 75 | - | `bicycle_release` |
 | 0x32CC8652 | 76 | - | - |
 | 0x9B933272 | 77 | - | `bicycle_valid` |
-| 0x6FDD0222 | 78 | - | - |
-| 0x6F422013 | 79 | - | - |
+| 0x6FDD0222 | 78 | - | `helicopter_release` |
+| 0x6F422013 | 79 | - | `fusion_release_t103i31` |
 | 0x14A2E263 | 80 | - | - |
 | 0x23129852 | 81 | - | `kon_release` |
 | 0xFE232B46 | 82 | - | `lens_release` |
@@ -145,7 +145,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xA092675D | 151 | - | `apps_medal_release` |
 | 0x04E8E079 (0x4E8E079) | 152 | - | - |
 | 0x4DBB6FD4 | 153 | - | - |
-| 0x4890D357 | 154 | - | - |
+| 0x4890D357 | 154 | - | `apps_dictionary_release` |
 | 0x320B9764 | 155 | - | - |
 | 0x22BEF6EF | 156 | - | `apps_y_spot_release` |
 | 0x55130DBD | 157 | - | - |
@@ -2593,7 +2593,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xC930712C | 2948 | - | `ev61_8700` |
 | 0xC26C3611 | 2949 | - | `ev61_8800` |
 | 0x7B97F16C | 2950 | - | `apps_trophy_release` |
-| 0x887F42DB | 2951 | - | - |
+| 0x887F42DB | 2951 | - | `shop_item_release` |
 | 0xAE55062E | 2952 | - | `shop_levelup_release` |
 | 0x5EE433C6 | 2953 | - | - |
 | 0x9FE36B11 | 2954 | - | `follow_hyudroid` |
@@ -3180,7 +3180,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x4545D57D | 3624 | - | - |
 | 0x60AD03AA | 3630 | - | `enable_bambarayah` |
 | 0xF626E3CE | 3640 | - | - |
-| 0xFB89B3E2 | 3641 | - | - |
+| 0xFB89B3E2 | 3641 | - | `enable_magnum` |
 | 0xBFD2DE27 | 3642 | - | `enable_chainsword` |
 | 0x71A8A135 | 3643 | - | `enable_sniper` |
 | 0xCFF739BC | 3648 | - | - |
@@ -3728,7 +3728,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x28083B61 | 388 | - | - |
 | 0x48CFB284 | 389 | - | - |
 | 0x72A2E209 | 391 | - | `debami_type_01` |
-| 0xD340810D | 392 | - | - |
+| 0xD340810D | 392 | - | `debami_end_01` |
 | 0x08FD98DA (0x8FD98DA) | 399 | - | `cnt_qsa9001` |
 | 0xD654B3B0 | 400 | - | `cnt_qsb9002` |
 | 0x75F5D750 | 401 | - | `cnt_qsa0001` |
