@@ -79,8 +79,8 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x8E0E672C | 75 | Checks if the bike has been unlocked. | `bicycle_release` |
 | 0x32CC8652 | 76 | - | - |
 | 0x9B933272 | 77 | Checks if you can use your bike. | `bicycle_valid` |
-| 0x6FDD0222 | 78 | - | - |
-| 0x6F422013 | 79 | - | - |
+| 0x6FDD0222 | 78 | - | `helicopter_release` |
+| 0x6F422013 | 79 | - | `fusion_release_t103i31` |
 | 0x14A2E263 | 80 | - | - |
 | 0x23129852 | 81 | Checks if Soulcery has been unlocked. | `kon_release` |
 | 0xFE232B46 | 82 | Checks if the Yo-kai Lens has been unlocked. | `lens_release` |
@@ -146,7 +146,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xA092675D | 151 | - | `apps_medal_release` |
 | 0x04E8E079 (0x4E8E079) | 152 | - | - |
 | 0x4DBB6FD4 | 153 | - | - |
-| 0x4890D357 | 154 | - | - |
+| 0x4890D357 | 154 | - | `apps_dictionary_release` |
 | 0x320B9764 | 155 | - | - |
 | 0x22BEF6EF | 156 | Checks if the Yo-kai Spots app is unlocked. | `apps_y_spot_release` |
 | 0x55130DBD | 157 | - | - |
@@ -3909,7 +3909,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x28083B61 | 388 | - | - |
 | 0x48CFB284 | 389 | - | - |
 | 0x72A2E209 | 391 | - | `debami_type_01` |
-| 0xD340810D | 392 | - | - |
+| 0xD340810D | 392 | - | `debami_end_01` |
 | 0xB164A519 | 394 | - | - |
 | 0x428D043A | 395 | - | - |
 | 0x3B3914B9 | 396 | - | - |
