@@ -488,11 +488,11 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x24F4C950 | 543 | Unused. | - |
 | 0x019F968C (0x19F968C) | 544 | Unused. | - |
 | 0x0B214F0E (0xB214F0E) | 545 | Unused. | - |
-| 0xC9F407B2 | 546 | - | - |
-| 0xDB41A85C | 547 | - | - |
-| 0x63FDCF39 | 548 | - | - |
-| 0x469690E5 | 549 | - | - |
-| 0x4C284967 | 550 | - | - |
+| 0xC9F407B2 | 546 | - | `ev51_1200_010_f` |
+| 0xDB41A85C | 547 | - | `ev51_1200_020_f` |
+| 0x63FDCF39 | 548 | - | `ev51_1200_030_f` |
+| 0x469690E5 | 549 | - | `ev51_1200_050_f` |
+| 0x4C284967 | 550 | - | `ev51_1200_100_f` |
 | 0x3616F6E7 | 551 | - | `dl_data_get_001` |
 | 0xAF1FA75D | 552 | - | `dl_data_get_002` |
 | 0xD81897CB | 553 | - | `dl_data_get_003` |
@@ -2180,11 +2180,11 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x9979114E | 2459 | - | `forecast_usa_w1_fish` |
 | 0x54DFF822 | 2460 | - | `forecast_usa_w1_tornado` |
 | 0x6D52C4E7 | 2461 | - | `forecast_usa_w2_tornado` |
-| 0xE77E4448 | 2462 | - | - |
-| 0xD6965ED5 | 2463 | - | - |
-| 0x3F91BECC | 2464 | - | - |
-| 0xA99D4D55 | 2465 | - | - |
-| 0x3E3324C7 | 2466 | - | - |
+| 0xE77E4448 | 2462 | - | `forecast_past_w1_yokai` |
+| 0xD6965ED5 | 2463 | - | `forecast_past_w2_yokai` |
+| 0x3F91BECC | 2464 | - | `forecast_past_w1_sink` |
+| 0xA99D4D55 | 2465 | - | `forecast_past_w1_bug` |
+| 0x3E3324C7 | 2466 | - | `forecast_past_w1_fish` |
 | 0xC67086FC | 2467 | - | - |
 | 0x5F79D746 | 2468 | - | - |
 | 0x287EE7D0 | 2469 | - | - |
@@ -2978,8 +2978,8 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x9D38C1D5 | 3366 | Unused. | - |
 | 0x00667E08 (0x667E08) | 3367 | - | `t401d21` |
 | 0xD72B9BD1 | 3368 | - | `ev60_3400` |
-| 0x68A1A498 | 3370 | Unused. | - |
-| 0xFF737D10 | 3371 | Unused. | - |
+| 0x68A1A498 | 3370 | Unused. | `comp_handwash_m` |
+| 0xFF737D10 | 3371 | Unused. | `comp_handwash_f` |
 | 0xF4D6388E | 3373 | - | `ev75_8700` |
 | 0xF05B443C | 3374 | - | `ev75_8100` |
 | 0xF21DFA65 | 3375 | - | `ev75_8200` |
@@ -3615,8 +3615,8 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xE256E9AC | 189 | Unused. | - |
 | 0x66792CCF | 190 | - | `flg_byte_popcorn_01` |
 | 0x8E8F175C | 191 | - | - |
-| 0x74A5D6AB | 192 | Unused. | - |
-| 0xE3770F23 | 193 | Unused. | - |
+| 0x74A5D6AB | 192 | Unused. | `level_handwash_m` |
+| 0xE3770F23 | 193 | Unused. | `level_handwash_f` |
 | 0x8E930096 | 194 | - | - |
 | 0xECF64B21 | 195 | - | - |
 | 0xED181B50 | 198 | - | `cnt_bell_t101g00_01` |
@@ -4633,10 +4633,10 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xA22CE3BB | 8 | Unused. | - |
 | 0xD52BD32D | 9 | Unused. | - |
 | 0x29BB34F1 | 11 | - | - |
-| 0xB55DC308 | 12 | Unused. | - |
-| 0x228F1A80 | 13 | Unused. | - |
-| 0x325B18DA | 14 | Unused. | - |
-| 0xA589C152 | 15 | Unused. | - |
+| 0xB55DC308 | 12 | Unused. | `halfday_dentifrice_japan_m` |
+| 0x228F1A80 | 13 | Unused. | `halfday_dentifrice_japan_f` |
+| 0x325B18DA | 14 | Unused. | `halfday_handwash_japan_m` |
+| 0xA589C152 | 15 | Unused. | `halfday_handwash_japan_f` |
 | 0x6559C077 | 16 | - | - |
 | 0x60FB984F | 17 | - | - |
  
