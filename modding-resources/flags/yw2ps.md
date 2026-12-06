@@ -3899,7 +3899,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x88B8AF7B | 8 | - | `tmp_seek_type` |
 | 0x619DE8E8 | 9 | Total Amount of NPCs hiding in the current Hide & Seek match. | `tmp_seek_num` |
 | 0x20F64979 | 10 | Total Amount of NPCs found in the current Hide & Seek match. | `tmp_seek_get_num` |
-| 0x26BF0B6E | 11 | - | `tmp_quest_time` |
+| 0x26BF0B6E | 11 | Deadline to complete quest (e.g. find tmp_seek_num NPCs in tmp_quest_time minutes). | `tmp_quest_time` |
 | 0x8D489757 | 12 | - | `tmp_seek_rest_num` |
 | 0x4833746A | 13 | Hide & Seek Music? | `tmp_seek_music` |
 | 0xFE216783 | 14 | - | `scenario_flag_01` |
@@ -3911,7 +3911,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x386B243E | 23 | - | `tmp_npc_talk_sel` |
 | 0xE5D4C20D | 24 | Amount of BP/KP recieved. | `tmp_rbkpnum` |
 | 0x1331193D | 27 | - | - |
-| 0x8A0BE7F0 | 30 | - | `tmp_gate_rest_enemy` |
+| 0x8A0BE7F0 | 30 | Amount of enemies that must be defeated within the Gate of Whimsy. | `tmp_gate_rest_enemy` |
 | 0x578FE84E | 31 | - | - |
 | 0x4436A697 | 32 | - | - |
 | 0xECE60CF2 | 33 | - | - |
