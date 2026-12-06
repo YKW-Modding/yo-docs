@@ -5,12 +5,13 @@ grand_parent: Modding Guides
 parent: Playing Mods
 ---
 
+<!-- TODO: rewrite this from scratch -->
+
 # Playing YWML Mods
 
-***(Original guide by Zura)***
-# Playing YWML Mods
+> [!NOTE]
+> Original Guide by Zura - the creator of YWML; here is the original: [YWML guide](https://github.com/SuperTavor/YWML?tab=readme-ov-file#how-can-i-install-a-mod).
 
-## Follow [this](https://github.com/SuperTavor/YWML?tab=readme-ov-file#how-can-i-install-a-mod) guide.
 ## Download the appropriate extension
 1. Open the extension library and select the correct region for your game.  
 2. This ensures that auto-installation works correctly.  
@@ -42,13 +43,12 @@ Your mod installation directory field should now be filled automatically.
 
 ![mod](https://i.imgur.com/OoTnOET.png)
 
-**You're done! Enjoy!**  
-
-
+Enjoy!
 
 # Making YWML Mods
 
 ## Migrating an Existing FA Mod
+
 1. Go to the YWML main menu and click **Migrate old mod**.  
 2. Fill out mod information. (Name, Author, and Version.)
 
@@ -90,11 +90,9 @@ Your mod installation directory field should now be filled automatically.
 
 Fill out all of the fields!
 
-*But wait, what if you edited files that are already loose, like files in `mov` or `snd`? Well, it's super simple to integrate! Simply paste your mov and snd folders, for example, right outside the include folder!*
+However, what about already loose files such as `mov` or `snd`? Well, it's super simple to integrate! Simply paste your mov and snd folders, for example, right outside the include folder!
 
-**Your mod is now ready to load with YWML!**
-
-**Happy Mod Loading!**
+Enjoy!
 
 <!--
 ## Follow [this](https://github.com/SuperTavor/YWML?tab=readme-ov-file#how-can-i-install-a-mod) guide.
