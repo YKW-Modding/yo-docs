@@ -631,21 +631,21 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xD4A059ED | 616 | - | `t100s20_release` |
 | 0xC3DB4DAE | 617 | - | `t100s21_release` |
 | 0xFA56716B | 618 | - | `t100s22_release` |
-| 0x98BE6878 | 619 | - | - |
-| 0x01B739C2 (0x1B739C2) | 620 | - | - |
-| 0x76B00954 | 621 | - | - |
-| 0xE60F14C5 | 622 | - | - |
-| 0x91082453 | 623 | - | - |
-| 0x080175E9 (0x80175E9) | 624 | - | - |
-| 0x7F06457F | 625 | - | - |
-| 0xE162D0DC | 626 | - | - |
-| 0x9665E04A | 627 | - | - |
-| 0x0F6CB1F0 (0xF6CB1F0) | 628 | - | - |
-| 0x786B8166 | 629 | - | - |
-| 0xF5638C93 | 630 | - | - |
-| 0x8264BC05 | 631 | - | - |
-| 0x1B6DEDBF | 632 | - | - |
-| 0x6C6ADD29 | 633 | - | - |
+| 0x98BE6878 | 619 | - | `t200d00_e` |
+| 0x01B739C2 (0x1B739C2) | 620 | - | `t200d00_f` |
+| 0x76B00954 | 621 | - | `t200d00_g` |
+| 0xE60F14C5 | 622 | - | `t200d00_h` |
+| 0x91082453 | 623 | - | `t200d00_i` |
+| 0x080175E9 (0x80175E9) | 624 | - | `t200d00_j` |
+| 0x7F06457F | 625 | - | `t200d00_k` |
+| 0xE162D0DC | 626 | - | `t200d00_l` |
+| 0x9665E04A | 627 | - | `t200d00_m` |
+| 0x0F6CB1F0 (0xF6CB1F0) | 628 | - | `t200d00_n` |
+| 0x786B8166 | 629 | - | `t200d00_o` |
+| 0xF5638C93 | 630 | - | `t200d00_p` |
+| 0x8264BC05 | 631 | - | `t200d00_q` |
+| 0x1B6DEDBF | 632 | - | `t200d00_r` |
+| 0x6C6ADD29 | 633 | - | `t200d00_r` |
 | 0xA3E4A264 | 634 | Checks if the story scene mv_photo85/ev06_2250 has been seen. | `ev06_2250` |
 | 0xC3A8DE90 | 635 | Checks if the story scene ev50_5400 has been seen. | `ev50_5400` |
 | 0xCDAF963C | 636 | Checks if the story scene mv_photo86/ev10_0380 has been seen. | `ev10_0380` |
