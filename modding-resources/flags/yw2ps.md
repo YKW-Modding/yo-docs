@@ -2294,18 +2294,18 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x6F7C1186 | 2279 | - | - |
 | 0x187B2110 | 2280 | - | - |
 | 0x817270AA | 2281 | - | - |
-| 0x97C0A8DB | 2282 | Yo-kai Advisory Active (Weather Event; Overrided by the Warning flag) | - |
-| 0x0EC9F961 (0xEC9F961) | 2283 | Yo-kai Warning Active (Weather Event; Overrides the Warning flag) | - |
-| 0x79CEC9F7 | 2284 | Tripping Advisory Active (Weather Event) | - |
-| 0xE7AA5C54 | 2285 | Bugs: Swarming! Active (Weather Event) | - |
-| 0x90AD6CC2 | 2286 | Fish: Good fishing! Active (Weather Event) | - |
+| 0x97C0A8DB | 2282 | Yo-kai Advisory Active (Weather Event; Overrided by the Warning flag) | `pres_forecast01` |
+| 0x0EC9F961 (0xEC9F961) | 2283 | Yo-kai Warning Active (Weather Event; Overrides the Warning flag) | `pres_forecast02` |
+| 0x79CEC9F7 | 2284 | Tripping Advisory Active (Weather Event) | `pres_forecast03` |
+| 0xE7AA5C54 | 2285 | Bugs: Swarming! Active (Weather Event) | `pres_forecast04` |
+| 0x90AD6CC2 | 2286 | Fish: Good fishing! Active (Weather Event) | `pres_forecast05` |
 | 0xE8A2453B | 2287 | - | `flg_makie_first` |
 | 0x8B10A06F | 2288 | - | `day_flg_makie` |
-| 0xED6921E4 | 2289 | Yo-kai Advisory, Past era | - |
-| 0x7460705E | 2290 | Yo-kai Warning, Past era | - |
-| 0x036740C8 (0x36740C8) | 2291 | Tripping Advisory, Past era | - |
-| 0x9D03D56B | 2292 | Bugs: Swarming! Past era | - |
-| 0xEA04E5FD | 2293 | Fish: Good fishing! Past era | - |
+| 0xED6921E4 | 2289 | Yo-kai Advisory, Past era | `past_forecast01` |
+| 0x7460705E | 2290 | Yo-kai Warning, Past era | `past_forecast02` |
+| 0x036740C8 (0x36740C8) | 2291 | Tripping Advisory, Past era | `past_forecast03` |
+| 0x9D03D56B | 2292 | Bugs: Swarming! Past era | `past_forecast04` |
+| 0xEA04E5FD | 2293 | Fish: Good fishing! Past era | `past_forecast05` |
 | 0x5B35D2E5 | 2294 | - | - |
 | 0x422EE3A4 | 2295 | - | - |
 | 0x6788DA97 | 2296 | - | - |
