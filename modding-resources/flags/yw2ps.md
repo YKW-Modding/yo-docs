@@ -2099,21 +2099,21 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xB1BD38EC | 2084 | Checks if the Summoner's Soul has been made. | `combine_soul_024` |
 | 0xC6BA087A | 2085 | Checks if the Surrender Soul has been made. | `combine_soul_025` |
 | 0x5FB359C0 | 2086 | Checks if the Superstar Soul has been made. | `combine_soul_026` |
-| 0x7D24ED7D | 2087 | Checks if you have unlocked the discount at Uptown Springdale Everymart. | `territory_t101g00_01` |
-| 0xE42DBCC7 | 2088 | - | `territory_t101g00_02` |
-| 0x932A8C51 | 2089 | - | `territory_t101g00_03` |
+| 0x7D24ED7D | 2087 | Checks if you have activated the Hungramps Baffle Board in Uptown Springdale. | `territory_t101g00_01` |
+| 0xE42DBCC7 | 2088 | Checks if you have activated the Blazion Baffle Board in Uptown Springdale. | `territory_t101g00_02` |
+| 0x932A8C51 | 2089 | Checks if you have activated the Miradox Baffle Board in Uptown Springdale. | `territory_t101g00_03` |
 | 0xD52078AB | 2090 | - | - |
-| 0xA3551F7A | 2091 | - | `nazonazo_t101g00_01` |
-| 0x3A5C4EC0 | 2092 | - | `nazonazo_t101g00_02` |
-| 0x4D5B7E56 | 2093 | - | `nazonazo_t101g00_03` |
+| 0xA3551F7A | 2091 | Checks if you have summoned the Hungramps Baffle Board in Uptown Springdale. | `nazonazo_t101g00_01` |
+| 0x3A5C4EC0 | 2092 | Checks if you have summoned the Blazion Baffle Board in Uptown Springdale. | `nazonazo_t101g00_02` |
+| 0x4D5B7E56 | 2093 | Checks if you have summoned the Miradox Baffle Board in Uptown Springdale. | `nazonazo_t101g00_03` |
 | 0x315B6F07 | 2094 | Checks if you have met Ogralus. | `flg_x002000_first` |
-| 0x4CCCF7E0 | 2095 | - | `territory_t102g00_01` |
-| 0xD5C5A65A | 2096 | - | `territory_t102g00_02` |
-| 0xA2C296CC | 2097 | - | `territory_t102g00_03` |
+| 0x4CCCF7E0 | 2095 | Checks if you have activated the Robonyan Baffle Board in Mt. Wildwood. | `territory_t102g00_01` |
+| 0xD5C5A65A | 2096 | Checks if you have activated the Draaagin Baffle Board in Mt. Wildwood. | `territory_t102g00_02` |
+| 0xA2C296CC | 2097 | Checks if you have activated the Ray O’Light Baffle Board in Mt. Wildwood. | `territory_t102g00_03` |
 | 0x3CA6036F | 2098 | - | `territory_t102g00_04` |
-| 0x92BD05E7 | 2099 | - | `nazonazo_t102g00_01` |
-| 0x0BB4545D (0xBB4545D) | 2100 | - | `nazonazo_t102g00_02` |
-| 0x7CB364CB | 2101 | - | `nazonazo_t102g00_03` |
+| 0x92BD05E7 | 2099 | Checks if you have summoned the Robonyan Baffle Board in Mt. Wildwood. | `nazonazo_t102g00_01` |
+| 0x0BB4545D (0xBB4545D) | 2100 | Checks if you have summoned the Draaagin Baffle Board in Mt. Wildwood. | `nazonazo_t102g00_02` |
+| 0x7CB364CB | 2101 | Checks if you have summoned the Ray O’Light Baffle Board in Mt. Wildwood. | `nazonazo_t102g00_03` |
 | 0xE2D7F168 | 2102 | - | `nazonazo_t102g00_04` |
 | 0xEABBFC54 | 2103 | - | `territory_t103g00_01` |
 | 0xAA9CE0F4 | 2104 | Checks if you have met Jibanyan S. | `flg_y152900_first` |
