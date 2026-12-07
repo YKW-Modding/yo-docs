@@ -2596,7 +2596,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x9B568822 | 17 | - | `count_t104i23` |
 | 0x3C28BE20 | 18 | - | `count_battle` |
 | 0x497DA933 | 19 | Counts the amount of times the player has tripped. | `count_tumble` |
-| 0x0646F45E (0x646F45E) | 20 | Yo-kai Cap reduction, Yo-kai Cap = MaxCap - ThisFlag. | `story_chara_num` |
+| 0x0646F45E (0x646F45E) | 20 | Yo-kai Cap reduction; note Yo-kai Cap = 405 - this. | `story_chara_num` |
 | 0x81B5A9FC | 21 | - | `wanted_no` |
 | 0xB5891C2B | 22 | - | `wanted_phase` |
 | 0xA938C2D5 | 23 | The specific number changes which Yo-criminal spawns and where. For example 1-6 makes an Uptown Springdale Yo-criminal appear, 0 makes None. | `wanted_act_no` |
