@@ -22,7 +22,7 @@ The XPCK file format is a generic flat archive (no directories) used to bundle r
 | Extension   | Description                                                                                                               |
 | ----------- | ------------------------------------------------------------------------------------------------------------------------- |
 | `.pck`      | A somewhat rare file extension that is completely generic in usage.                                                       |
-| `.xc`       | Used for model files containing many different properietary file formats ranging from bones to materials and outlines.    |
+| `.xc`       | Used for model files containing many different proprietary file formats ranging from bones to materials and outlines.    |
 | `.xv`       | Holds camera files, including `CMR.bin` and `.cmr2` files.                                                                |
 | `.xa`       | Contains `ANM` (ANiMe) resources.                                                                                         |
 | `.xk`       | Named **XSky**, used to configure fog, sky, and related data. Includes `SKY.bin`, `FOG.bin`, `SUB.bin`, and `.lgt` files. |
@@ -44,7 +44,7 @@ An XPCK archive has the following layout:
 | File Data Section |
 
 > [!NOTE]
-> All offsets within an XPCK archive are stored as 32-bit words (4 byte units). Meaning, to derive the offset in bytes, you must multiply the given offset by 4 (or `<< 2`). 
+> All offsets within an XPCK archive are stored as 32-bit words (4 byte units) unless specified otherwise. Meaning, to derive the offset in bytes, you must multiply the given offset by 4 (or `<< 2`). 
 > This will still be mentioned for each applicable field to be safe.
 
 ## Header
@@ -69,12 +69,12 @@ struct XPCKHeader {
 > It is unknown what occurs in the case `fileCount == 0` as no such samples exist within the Yo-kai Watch franchise, although it is very likely that in this case `fileIdxBits = 0`.
 
 ## File Entry Table
-This table contains `fileCount` entries - each of size `0x0C`. Aditionally, all entries are sorted by their `crc32` value in ascending order when written.
+This table contains `fileCount` entries - each of size `0x0C`. Additionally, all entries are sorted by their `crc32` value in ascending order when written.
 
 ```cpp
 struct XPCKFileEntry {
-    u32 crc32; // CRC-32B (ISO-HLDC) hash of the filename string
-    u16 nameOffset; // offset relative to the start of the (decompressed) name table in words
+    u32 crc32; // CRC-32B (ISO-HDLC) hash of the filename string
+    u16 nameOffset; // offset relative to the start of the (decompressed) name table in bytes
     // okay what the hell level5 alignment cannot be this important
     u16 fileOffsetLow;
     u16 fileSizeLow;
@@ -86,8 +86,20 @@ struct XPCKFileEntry {
 > [!NOTE]
 > As typical with Level-5, the CRC-32 hash does *not* include the null terminator.
 
+Take note of the interleaved u24 low/high structure for `fileOffset` and `fileSize`. Here is how it is assembled:
+
+```cpp
+fileOffset = (fileDataOffset + ((fileOffsetHigh << 16) | fileOffsetLow)) * 4;
+```
+
+`fileSize` is similar, see the following formula:
+
+```cpp
+fileSize = (fileSizeHigh << 16) | fileSizeLow;
+```
+
 ## Name Table
-The Name Table is a compressed string table located at `nameTableOffset << 2`, of (compressed) size `nameTableSize << 2` - it is composed of sequential null-terminated ASCII filenames.
+The Name Table is a [L5CC Compressed](./level5-compressed-container.html) string table located at `nameTableOffset << 2`, of (compressed) size `nameTableSize << 2` - it is composed of sequential null-terminated ASCII filenames.
 
 ## Entry Ordering
 Note that when writing, files should be sorted alphabetically by name when assigning offsets, just as the entries of the file entry table are sorted by `crc32`.

@@ -5,22 +5,23 @@ grand_parent: Modding Guides
 parent: Playing Mods
 ---
 
+<!-- TODO: rewrite this from scratch -->
+
 # Playing YWML Mods
 
-***(Original guide by Zura)***
-# Playing YWML Mods
+> [!NOTE]
+> Original Guide by Zura - the creator of YWML; here is the original: [YWML guide](https://github.com/SuperTavor/YWML?tab=readme-ov-file#how-can-i-install-a-mod).
 
-## Follow [this](https://github.com/SuperTavor/YWML?tab=readme-ov-file#how-can-i-install-a-mod) guide.
 ## Download the appropriate extension
 1. Open the extension library and select the correct region for your game.  
 2. This ensures that auto-installation works correctly.  
 
-![The extension library window](https://i.imgur.com/5UMZXN8.png)
+![The extension library window](./assets/ywml_extension_img.png)
 
 ## Select Your Target Game
 In the main menu, click **Load** and choose the appropriate game extension you downloaded.  
 
-![TargetGame](https://i.imgur.com/qYaT25q.png)
+![The extension library window](./assets/ywml_extension_sel_img.png)
 
 ## Generate your Installation Directory
 ### For 3DS with MicroSD Inserted
@@ -36,34 +37,33 @@ Your mod installation directory field should now be filled automatically.
 ## Add and Install Your Mod
 1. Click **Add mod** and select your mod folder.  
 
-![mod](https://i.imgur.com/ca9EuZK.png)
+![The extension library window](./assets/ywml_add_mod_img.png)
 
 2. Click **Install selected mods** to install all mods in the list.  
 
-![mod](https://i.imgur.com/OoTnOET.png)
+![The extension library window](./assets/ywml_install_sel_mods_img.png)
 
-**You're done! Enjoy!**  
-
-
+Enjoy!
 
 # Making YWML Mods
 
 ## Migrating an Existing FA Mod
+
 1. Go to the YWML main menu and click **Migrate old mod**.  
 2. Fill out mod information. (Name, Author, and Version.)
 
-![migrate info](https://i.imgur.com/WqveTpz.png)
+![The extension library window](./assets/ywml_add_mod_metadata_img.png)
 
 3. Select your mod folder.  
 
-![select folder](https://i.imgur.com/fZNmVnk.png)  
+![The extension library window](./assets/ywml_sel_mod_folder.png)
 *Ensure your folder matches the structure in the screenshot.*
 
 4. Select your **unmodified RomFS folder**. (Usually the original dumped RomFS from your game.)
    - To dump RomFS: Open your 3DS emulator, right-click your game, and select **Dump RomFS**.  
    - After dumping, select the folder that matches your mod folder's structure.  
 
-![dump romfs](https://i.imgur.com/9OPGoov.png)
+![The extension library window](./assets/ywml_romfs_dump_azahar_view.png)
 
 5. Click **Migrate** and select the folder where you want the YWML mod to be saved.
 
@@ -90,11 +90,9 @@ Your mod installation directory field should now be filled automatically.
 
 Fill out all of the fields!
 
-*But wait, what if you edited files that are already loose, like files in `mov` or `snd`? Well, it's super simple to integrate! Simply paste your mov and snd folders, for example, right outside the include folder!*
+However, what about already loose files such as `mov` or `snd`? Well, it's super simple to integrate! Simply paste your mov and snd folders, for example, right outside the include folder!
 
-**Your mod is now ready to load with YWML!**
-
-**Happy Mod Loading!**
+Enjoy!
 
 <!--
 ## Follow [this](https://github.com/SuperTavor/YWML?tab=readme-ov-file#how-can-i-install-a-mod) guide.
