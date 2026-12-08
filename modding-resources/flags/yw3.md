@@ -4821,7 +4821,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x339C029D | 25 | - | - |
 | 0xCAC3346F | 26 | - | - |
 
-## FLAG_INFO_9 (27, 16) - ???
+## FLAG_INFO_9 (27, 16) - HalfDayInGameBitFlag
 
 | $keyFlagID | Slot | Notes  | Name |
 |---------|------|------- |------|
