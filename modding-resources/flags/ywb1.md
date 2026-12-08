@@ -25,7 +25,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xE18A5737             | 29   | Checks if the Move-Out Members App has been unlocked. | `release_apps_member` |
 | 0x8A81D006             | 35   | Checks if you have completed the Yo-kai Medallium | `dictionary_comp_notice` |
 | 0x04FA47F4 (0x4FA47F4) | 36   | Checks if you have completed your Movie Collection. | `event_comp_notice` |
-| 0x40BA71A2             | 37   | - | - |
+| 0x40BA71A2             | 37   | - | `friendbook_new_notice` |
 | 0x7FA66054             | 38   | Checks if you have completed your Music Collection. | `sound_comp_notice` |
 | 0xAB5B9E4E             | 39   | Checks if you have gotten a new trophy. | `new_trophy_notice` |
 | 0xAFF78D0C             | 40   | - | - |
@@ -38,9 +38,9 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x064DB577 (0x64DB577) | 56   | - | - |
 | 0x714A85E1             | 57   | - | - |
 | 0xEF2E1042             | 58   | - | - |
-| 0xB95C81F1             | 60   | Checks if you have broken the Normal Mode Red Paws/Swirlious Omai statue. | - |
-| 0x2055D04B             | 61   | Checks if you have broken the Super Mode Red Paws/Swirlious Omai statue. | - |
-| 0x5752E0DD             | 62   | Checks if you have broken the Ultra Mode Red Paws/Swirlious Omai statue. | - |
+| 0xB95C81F1             | 60   | Checks if you have broken the Normal Mode Red Paws/Swirlious Omai statue. | `release_t001i41_model_lv1` |
+| 0x2055D04B             | 61   | Checks if you have broken the Super Mode Red Paws/Swirlious Omai statue. | `release_t001i41_model_lv2` |
+| 0x5752E0DD             | 62   | Checks if you have broken the Ultra Mode Red Paws/Swirlious Omai statue. | `release_t001i41_model_lv3` |
 | 0x4C58B88D             | 66   | - | - |
 | 0x2B7C254E             | 67   | - | `release_myset` |
 | 0x6DF6D0F5             | 68   | Checks if you have unlocked Wazzat and changing nicknames. | `release_name_change` |
@@ -79,17 +79,17 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xB90818A3             | 103  | - | - |
 | 0x72A20DD2             | 104  | - | - |
 | 0x40558F58             | 105  | Checks if you can access the Secret Closet? | `open_secret_closet` |
-| 0x29CB76D7             | 106  | - | - |
+| 0x29CB76D7             | 106  | - | `tlk_random_record` |
 | 0xAAE71453             | 107  | Checks if you have beaten Super Red Paws/Swirlious Omai once. | `YBK_gateopen_goku` |
 | 0x90D6104C             | 108  | - | - |
 | 0x4631101A             | 109  | - | - |
-| 0x99FAD5EA             | 110  | Checks if you can do VIP Links. | - |
+| 0x99FAD5EA             | 110  | Checks if you can do VIP Links. | `tlk_c365000_first` |
 | 0x59B9C20D             | 111  | - | `shop_kintama` |
 | 0xFCE7A16E             | 112  | - | - |
 | 0x7E069A7D             | 113  | Checks if you can do True Challenge Missions. | - |
-| 0xBF1EF113             | 114  | Checks if you can swap Move-Out Members. | - |
-| 0x6D68C288             | 115  | Checks if you can request songs from KJ? | - |
-| 0xE4EFBD99             | 116  | Checks if you can view requested songs from friends? | `release_song_system` |
+| 0xBF1EF113             | 114  | Checks if you started a new save from Moon Rabbit Crew. (No save transferring) | `getto_opening_start` |
+| 0x6D68C288             | 115  | Checks if you have met KJ. | `song_first_talk_flg` |
+| 0xE4EFBD99             | 116  | Checks if you can request songs from KJ. | `release_song_system` |
 | 0x46760D56             | 117  | Checks if you can use the Momotaro wallpaper. | `wallpaper09_release` |
 | 0x0517D033 (0x517D033) | 118  | Checks if you can use the G of Enma wallpaper. | `wallpaper10_release` |
 | 0x126CC470             | 119  | Checks if you can use the Sunshine wallpaper. | `wallpaper11_release` |
@@ -129,7 +129,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x0CA98B84 (0xCA98B84) | 156  | Checks if connected to a copy of Yo-kai Watch 2: Bony Spirits. | `connected_yw2_g` |
 | 0x9C169615             | 157  | Checks if connected to a copy of Yo-kai Watch 2: Fleshy Souls. | `connected_yw2_h` |
 | 0x16735FF9             | 158  | Checks if connected to a copy of Yo-kai Watch 2: Psychic Specters. | `connected_yw2_s` |
-| 0x44B7F117             | 159  | Checks if you can take on "Red Palace 21" and "21st Century Dogs". | `connected_ywb` |
+| 0x44B7F117             | 159  | Checks if you have connected to the other version of Yo-kai Watch Blasters. | `connected_ywb` |
 | 0x245F00CD             | 160  | - | - |
 | 0x0AD4B5ED (0xAD4B5ED) | 161  | - | - |
 | 0x21C1ECD0             | 181  | Checks if the story event ev13_1110 has been seen. (The scene where Unfairy befriends you) | `ev13_1110` |
@@ -203,7 +203,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x3C1D2924             | 258  | Checks if the story scene ev04_0500 has been seen. | `ev04_0500` |
 | 0x3E5B977D             | 259  | Checks if the story scene ev04_0600 has been seen. | `ev04_0600` |
 | 0x1B3A65BA             | 260  | Checks if you have seen the end of Chapter 4. | `c04_end` |
-| 0x4335F014             | 261  | - | - |
+| 0x4335F014             | 261  | Checks if you picked Faux Kappa or Mermaidyn's group during the story. | `select_kappa` |
 | 0xF048525D             | 266  | Checks if the story scene ev05_0100 has been seen. | `ev05_0100` |
 | 0xF20EEC04             | 267  | Checks if the story scene ev05_0200 has been seen. | `ev05_0200` |
 | 0xF3CC8633             | 268  | Checks if the story scene ev05_0300 has been seen. | `ev05_0300` |
@@ -247,8 +247,8 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xCAA7B323             | 336  | Checks if the story scene ev11_0500 has been seen. | `ev11_0500` |
 | 0xC8E10D7A             | 337  | Checks if the story scene ev11_0600 has been seen. | `ev11_0600` |
 | 0xC923674D             | 338  | Checks if the story scene ev11_0700 has been seen. | `ev11_0700` |
-| 0x2F8F6A97             | 341  | Checks if you can do the Usapyon Star Quiz? | - |
-| 0xD5F0E781             | 342  | Checks if you have completed the Usapyon Star Quiz. | - |
+| 0x2F8F6A97             | 341  | Checks if you have attempted the Usapyon Star Quiz. | - |
+| 0xD5F0E781             | 342  | Checks if you have passed the Usapyon Star Quiz. | - |
 | 0xB408FABA             | 344  | Checks if the story scene mv_photo009/ev01_0990 has been seen. | `ev01_0990` |
 | 0x329C8814             | 345  | Checks if the story scene mv_photo010/ev02_0990 has been seen. | `ev02_0990` |
 | 0xF9C05BB1             | 346  | Checks if the story scene mv_photo012/ev03_0990 has been seen. | `ev03_0990` |
@@ -490,13 +490,13 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x06EF6F98 (0x6EF6F98) | 1013 | Checks if the password 33RI3THING has been used. | `pass_colb_13` |
 | 0x988BFA3B             | 1014 | Checks if the password BLU3SCAL3S has been used. | `pass_colb_14` |
 | 0xEF8CCAAD             | 1015 | Checks if the password SLITH3RING has been used. | `pass_colb_15` |
-| 0x55274E2D             | 1016 | Checks if the password YSTUGYSTUG has been used. | - |
-| 0xCC2E1F97             | 1017 | Checks if the password LA3R3KAM has been used. | - |
-| 0xBB292F01             | 1018 | Checks if the password N0YPASUASU has been used. | - |
-| 0x254DBAA2             | 1019 | Checks if the password 33DYLBB0W has been used. | - |
-| 0x524A8A34             | 1020 | Checks if the password SG0DNSTAC has been used. | - |
-| 0xD4FD3B7C             | 1021 | Checks if the password YFFULFAG3M has been used. | - |
-| 0x4DF46AC6             | 1022 | Checks if the password P3AC3FULLY has been used. | - |
+| 0x55274E2D             | 1016 | Checks if the password YSTUGYSTUG has been used. | `pass_colb_star5_01` |
+| 0xCC2E1F97             | 1017 | Checks if the password LA3R3KAM has been used. | `pass_colb_star5_02` |
+| 0xBB292F01             | 1018 | Checks if the password N0YPASUASU has been used. | `pass_colb_star5_03` |
+| 0x254DBAA2             | 1019 | Checks if the password 33DYLBB0W has been used. | `pass_colb_star5_04` |
+| 0x524A8A34             | 1020 | Checks if the password SG0DNSTAC has been used. | `pass_colb_star5_05` |
+| 0xD4FD3B7C             | 1021 | Checks if the password YFFULFAG3M has been used. | `pass_colb_fuku_01` |
+| 0x4DF46AC6             | 1022 | Checks if the password P3AC3FULLY has been used. | `pass_colb_fuku_02` |
 | 0xC0CF17BE             | 1023 | Checks if the password K0YUWMA3IM has been used. | `pass_colb_special_01` |
 | 0x59C64604             | 1024 | Checks if the password 13K0U2M0T0 has been used. | `pass_colb_special_02` |
 | 0x2EC17692             | 1025 | Checks if the password U9KIYU60R3 has been used. | `pass_colb_special_03` |
@@ -1447,8 +1447,8 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x4FF4F23F             | 0    | Dummy flag. Should be zero. | `dummy` |
 | 0x0646F45E (0x646F45E) | 1    | Checks how many Yo-kai you can befriend at once. | `story_chara_num` |
 | 0xA45A65EC             | 2    | Checks how many Crank-a-kai pulls you have. | `gacha_use_count` |
-| 0x9076E662             | 3    | - | - |
-| 0x2F508D80             | 4    | - | - |
+| 0x9076E662             | 3    | - | `gacha_use_max` |
+| 0x2F508D80             | 4    | - | `gacha_next_count` |
 | 0xDE3AEC45             | 5    | Checks how many times you have changed the system time. | `bad_time_change` |
 | 0x5CAB924C             | 6    | Checks how many Wandering Yo-kai you have. | `passcomm_num` |
 | 0xAFD49481             | 7    | Checks how many times you have traded? | `trade_count` |
@@ -1543,7 +1543,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | ---------------------- | ---- | ----- | ---- |
 | 0x98CE5C36             | 0    | Dummy flag. Should be zero. | `tmp_dummy` |
 | 0x7B179115             | 1    | - | `home_sleep_out` |
-| 0x852EB369             | 2    | - | - |
+| 0x852EB369             | 2    | - | `is_online_play` |
 | 0xDDEB9A08             | 3    | - | - |
 | 0xF9005B99             | 4    | - | - |
 | 0x0BCB1ECB (0xBCB1ECB) | 5    | - | `forbit_fp_trigger` |
@@ -1593,7 +1593,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xE17FE3B6             | 80   | - | `tmp_gacha_result_yokai` |
 | 0xD26BE87F             | 81   | - | `tmp_name_change_is_reset` |
 | 0x282A4E4B             | 82   | - | - |
-| 0x86D42AEB             | 83   | - | - |
+| 0x86D42AEB             | 83   | - | `tmp_talk_after_menu` |
 | 0x9E39456B             | 86   | - | - |
 | 0x71676818             | 89   | - | - |
 | 0xA3C46CFB             | 90   | - | `tmp_force_update_ppsmsg` |

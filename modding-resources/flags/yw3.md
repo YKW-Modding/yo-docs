@@ -38,10 +38,10 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x7FA66054 | 24 | Checks if you have completed the Music App. | `sound_comp_notice` |
 | 0x62D2B8A6 | 25 | Checks if you have completed the Yo-criminals app. | `wanted_comp_notice` |
 | 0x1600AB7C | 26 | Checks if all the Yo-kai Spots have been found. | `yspot_comp_notice` |
-| 0x40BA71A2 | 27 | - | - |
+| 0x40BA71A2 | 27 | - | `friendbook_new_notice` |
 | 0x33F7918D | 28 | - | - |
-| 0xAB5B9E4E | 29 | - | - |
-| 0xAFF78D0C | 30 | - | - |
+| 0xAB5B9E4E | 29 | - | `new_trophy_notice` |
+| 0xAFF78D0C | 30 | - | `new_trophy_notice_icon` |
 | 0x4631101A | 31 | - | - |
 | 0xF9A74330 | 32 | - | - |
 | 0x34BFBD94 | 33 | - | `treasure_apps_comp_notice` |
@@ -79,8 +79,8 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x8E0E672C | 75 | Checks if the bike has been unlocked. | `bicycle_release` |
 | 0x32CC8652 | 76 | - | - |
 | 0x9B933272 | 77 | Checks if you can use your bike. | `bicycle_valid` |
-| 0x6FDD0222 | 78 | - | - |
-| 0x6F422013 | 79 | - | - |
+| 0x6FDD0222 | 78 | - | `helicopter_release` |
+| 0x6F422013 | 79 | - | `fusion_release_t103i31` |
 | 0x14A2E263 | 80 | - | - |
 | 0x23129852 | 81 | Checks if Soulcery has been unlocked. | `kon_release` |
 | 0xFE232B46 | 82 | Checks if the Yo-kai Lens has been unlocked. | `lens_release` |
@@ -104,7 +104,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x7013A2B0 | 101 | - | - |
 | 0x7D24EA33 | 102 | Checks if you can do fishing. | `fishing_valid` |
 | 0xE39F2A32 | 103 | Checks if you can look around at search spots. | `magnifying_glass_valid` |
-| 0x8F954D85 | 104 | - | - |
+| 0x8F954D85 | 104 | - | `music_game_release` |
 | 0x0CF17A93 (0xCF17A93) | 105 | Checks if you can use the map. | `map_valid` |
 | 0x9B0A23F4 | 106 | Checks if Yo-kai icons are disabled on the map. | `watch_map_yokai_off` |
 | 0x5B9AFA16 | 107 | - | - |
@@ -132,10 +132,10 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x498B25F6 | 130 | - | - |
 | 0x16C9F717 | 131 | - | - |
 | 0x300682A1 | 132 | - | - |
-| 0x933454B5 | 133 | - | - |
-| 0xD4A059ED | 134 | - | - |
-| 0xC3DB4DAE | 135 | - | - |
-| 0xFA56716B | 136 | - | - |
+| 0x933454B5 | 133 | - | `t100s19_release` |
+| 0xD4A059ED | 134 | - | `t100s20_release` |
+| 0xC3DB4DAE | 135 | - | `t100s21_release` |
+| 0xFA56716B | 136 | - | `t100s22_release` |
 | 0x533256D6 | 138 | - | - |
 | 0x7106C5ED | 139 | - | - |
 | 0x70E934AC | 140 | - | - |
@@ -143,10 +143,10 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xC44C8DA3 | 148 | - | - |
 | 0xC8014E00 | 149 | - | - |
 | 0x641BDE40 | 150 | - | - |
-| 0xA092675D | 151 | - | - |
+| 0xA092675D | 151 | - | `apps_medal_release` |
 | 0x04E8E079 (0x4E8E079) | 152 | - | - |
 | 0x4DBB6FD4 | 153 | - | - |
-| 0x4890D357 | 154 | - | - |
+| 0x4890D357 | 154 | - | `apps_dictionary_release` |
 | 0x320B9764 | 155 | - | - |
 | 0x22BEF6EF | 156 | Checks if the Yo-kai Spots app is unlocked. | `apps_y_spot_release` |
 | 0x55130DBD | 157 | - | - |
@@ -158,10 +158,10 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xD6CCC6FC | 163 | - | - |
 | 0x21EFC7C8 | 164 | Checks if the Music app is unlocked. | `apps_sound_release` |
 | 0xA68AEF18 | 165 | Checks if the Movies app is unlocked. | `apps_event_release` |
-| 0xE2B828E5 | 166 | - | - |
+| 0xE2B828E5 | 166 | - | `apps_nature_guide_release` |
 | 0xCE97DAE2 | 167 | - | - |
 | 0x6826BCB0 | 168 | Checks if the Weather app is unlocked. | `apps_weather_release` |
-| 0x6354A8EF | 169 | - | - |
+| 0x6354A8EF | 169 | - | `apps_wanted` |
 | 0xEE64D86F | 170 | - | `apps_oshirase_release` |
 | 0xB24654E3 | 171 | - | - |
 | 0x260B2B40 | 172 | - | `onayami_release` |
@@ -332,8 +332,8 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xA4F31422 | 363 | Checks if you obeyed the crosswalk once. | `cross_walk_first_success` |
 | 0xEA5722B0 | 364 | - | - |
 | 0xE249771C | 365 | - | - |
-| 0x83769BDD | 366 | - | - |
-| 0x11113C32 | 367 | - | - |
+| 0x83769BDD | 366 | - | `first_attack_y105000` |
+| 0x11113C32 | 367 | - | `first_attack_y601000` |
 | 0xC355F6D4 | 372 | Checks if the story scene ev60_0100 has been seen. | `ev60_0100` |
 | 0xC113488D | 373 | Checks if the story scene ev60_0200 has been seen. | `ev60_0200` |
 | 0xC0D122BA | 374 | Checks if the story scene ev60_0300 has been seen. | `ev60_0300` |
@@ -426,7 +426,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x880471A9 | 466 | - | `flg_rqs101_02` |
 | 0xFF03413F | 467 | - | `flg_rqs101_03` |
 | 0x6167D49C | 468 | - | `flg_rqs101_04` |
-| 0x906AFB40 | 469 | - | - |
+| 0x906AFB40 | 469 | - | `hiyoko_follow` |
 | 0x5628D22F | 470 | - | - |
 | 0xFD0461E9 | 471 | - | - |
 | 0xF3984B98 | 472 | - | - |
@@ -501,11 +501,11 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x24F4C950 | 543 | - | - |
 | 0x019F968C (0x19F968C) | 544 | - | - |
 | 0x0B214F0E (0xB214F0E) | 545 | - | - |
-| 0xC9F407B2 | 546 | - | - |
-| 0xDB41A85C | 547 | - | - |
-| 0x63FDCF39 | 548 | - | - |
-| 0x469690E5 | 549 | - | - |
-| 0x4C284967 | 550 | - | - |
+| 0xC9F407B2 | 546 | - | `ev51_1200_010_f` |
+| 0xDB41A85C | 547 | - | `ev51_1200_020_f` |
+| 0x63FDCF39 | 548 | - | `ev51_1200_030_f` |
+| 0x469690E5 | 549 | - | `ev51_1200_050_f` |
+| 0x4C284967 | 550 | - | `ev51_1200_100_f` |
 | 0x3616F6E7 | 551 | - | `dl_data_get_001` |
 | 0xAF1FA75D | 552 | - | `dl_data_get_002` |
 | 0xD81897CB | 553 | - | `dl_data_get_003` |
@@ -744,54 +744,54 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xC4A1996E | 790 | - | `pass_colb_25` |
 | 0x5DA8C8D4 | 791 | - | `pass_colb_26` |
 | 0x2AAFF842 | 792 | - | `pass_colb_27` |
-| 0x3754705A | 801 | - | - |
-| 0xAE5D21E0 | 802 | - | - |
-| 0xD95A1176 | 803 | - | - |
-| 0x473E84D5 | 804 | - | - |
-| 0x3039B443 | 805 | - | - |
-| 0xA930E5F9 | 806 | - | - |
-| 0xDE37D56F | 807 | - | - |
-| 0x4E88C8FE | 808 | - | - |
-| 0x398FF868 | 809 | - | - |
-| 0x5948718D | 810 | - | - |
-| 0x2E4F411B | 811 | - | - |
-| 0xB74610A1 | 812 | - | - |
-| 0xC0412037 | 813 | - | - |
-| 0x5E25B594 | 814 | - | - |
-| 0x29228502 | 815 | - | - |
-| 0xB02BD4B8 | 816 | - | - |
-| 0xC72CE42E | 817 | - | - |
-| 0x5793F9BF | 818 | - | - |
-| 0x2094C929 | 819 | - | - |
-| 0x7265224E | 820 | - | - |
-| 0x056212D8 (0x56212D8) | 821 | - | - |
-| 0x9C6B4362 | 822 | - | - |
-| 0xEB6C73F4 | 823 | - | - |
-| 0x7508E657 | 824 | - | - |
-| 0x020FD6C1 (0x20FD6C1) | 825 | - | - |
-| 0x9B06877B | 826 | - | - |
-| 0xEC01B7ED | 827 | - | - |
-| 0x7CBEAA7C | 828 | - | - |
-| 0x0BB99AEA (0xBB99AEA) | 829 | - | - |
-| 0x6B7E130F | 830 | - | - |
-| 0x1C792399 | 831 | - | - |
-| 0x85707223 | 832 | - | - |
-| 0xF27742B5 | 833 | - | - |
-| 0x6C13D716 | 834 | - | - |
-| 0x1B14E780 | 835 | - | - |
-| 0x821DB63A | 836 | - | - |
-| 0xF51A86AC | 837 | - | - |
-| 0x65A59B3D | 838 | - | - |
-| 0x12A2ABAB | 839 | - | - |
-| 0x243F85C8 | 840 | - | - |
-| 0x5338B55E | 841 | - | - |
-| 0xCA31E4E4 | 842 | - | - |
-| 0xBD36D472 | 843 | - | - |
-| 0x235241D1 | 844 | - | - |
-| 0x54557147 | 845 | - | - |
-| 0xCD5C20FD | 846 | - | - |
-| 0xBA5B106B | 847 | - | - |
-| 0x2AE40DFA | 848 | - | - |
+| 0x3754705A | 801 | - | `flg_qsb0043_01` |
+| 0xAE5D21E0 | 802 | - | `flg_qsb0043_02` |
+| 0xD95A1176 | 803 | - | `flg_qsb0043_03` |
+| 0x473E84D5 | 804 | - | `flg_qsb0043_04` |
+| 0x3039B443 | 805 | - | `flg_qsb0043_05` |
+| 0xA930E5F9 | 806 | - | `flg_qsb0043_06` |
+| 0xDE37D56F | 807 | - | `flg_qsb0043_07` |
+| 0x4E88C8FE | 808 | - | `flg_qsb0043_08` |
+| 0x398FF868 | 809 | - | `flg_qsb0043_09` |
+| 0x5948718D | 810 | - | `flg_qsb0043_10` |
+| 0x2E4F411B | 811 | - | `flg_qsb0043_11` |
+| 0xB74610A1 | 812 | - | `flg_qsb0043_12` |
+| 0xC0412037 | 813 | - | `flg_qsb0043_13` |
+| 0x5E25B594 | 814 | - | `flg_qsb0043_14` |
+| 0x29228502 | 815 | - | `flg_qsb0043_15` |
+| 0xB02BD4B8 | 816 | - | `flg_qsb0043_16` |
+| 0xC72CE42E | 817 | - | `flg_qsb0043_17` |
+| 0x5793F9BF | 818 | - | `flg_qsb0043_18` |
+| 0x2094C929 | 819 | - | `flg_qsb0043_19` |
+| 0x7265224E | 820 | - | `flg_qsb0043_20` |
+| 0x056212D8 (0x56212D8) | 821 | - | `flg_qsb0043_21` |
+| 0x9C6B4362 | 822 | - | `flg_qsb0043_22` |
+| 0xEB6C73F4 | 823 | - | `flg_qsb0043_23` |
+| 0x7508E657 | 824 | - | `flg_qsb0043_24` |
+| 0x020FD6C1 (0x20FD6C1) | 825 | - | `flg_qsb0043_25` |
+| 0x9B06877B | 826 | - | `flg_qsb0043_26` |
+| 0xEC01B7ED | 827 | - | `flg_qsb0043_27` |
+| 0x7CBEAA7C | 828 | - | `flg_qsb0043_28` |
+| 0x0BB99AEA (0xBB99AEA) | 829 | - | `flg_qsb0043_29` |
+| 0x6B7E130F | 830 | - | `flg_qsb0043_30` |
+| 0x1C792399 | 831 | - | `flg_qsb0043_31` |
+| 0x85707223 | 832 | - | `flg_qsb0043_32` |
+| 0xF27742B5 | 833 | - | `flg_qsb0043_33` |
+| 0x6C13D716 | 834 | - | `flg_qsb0043_34` |
+| 0x1B14E780 | 835 | - | `flg_qsb0043_35` |
+| 0x821DB63A | 836 | - | `flg_qsb0043_36` |
+| 0xF51A86AC | 837 | - | `flg_qsb0043_37` |
+| 0x65A59B3D | 838 | - | `flg_qsb0043_38` |
+| 0x12A2ABAB | 839 | - | `flg_qsb0043_39` |
+| 0x243F85C8 | 840 | - | `flg_qsb0043_40` |
+| 0x5338B55E | 841 | - | `flg_qsb0043_41` |
+| 0xCA31E4E4 | 842 | - | `flg_qsb0043_42` |
+| 0xBD36D472 | 843 | - | `flg_qsb0043_43` |
+| 0x235241D1 | 844 | - | `flg_qsb0043_44` |
+| 0x54557147 | 845 | - | `flg_qsb0043_45` |
+| 0xCD5C20FD | 846 | - | `flg_qsb0043_46` |
+| 0xBA5B106B | 847 | - | `flg_qsb0043_47` |
+| 0x2AE40DFA | 848 | - | `flg_qsb0043_48` |
 | 0xF09F47D4 | 849 | - | - |
 | 0x6996166E | 850 | - | - |
 | 0x1E9126F8 | 851 | - | - |
@@ -1677,52 +1677,52 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xEAFBE5B1 | 1739 | - | `ysp_124` |
 | 0x9DFCD527 | 1740 | - | `ysp_125` |
 | 0x04F5849D (0x4F5849D) | 1741 | - | `ysp_126` |
-| 0xBE500A1D | 1751 | - | - |
-| 0xACE5A5F3 | 1752 | - | - |
-| 0x1459C296 | 1753 | - | - |
-| 0x898EFA2F | 1754 | - | - |
-| 0x31329D4A | 1755 | - | - |
-| 0x9B3B55C1 | 1756 | - | - |
-| 0xC3584597 | 1757 | - | - |
-| 0x7BE422F2 | 1758 | - | - |
-| 0x3B8C44C8 | 1759 | - | - |
-| 0x833023AD | 1760 | - | - |
-| 0x91858C43 | 1761 | - | - |
-| 0x2939EB26 | 1762 | - | - |
-| 0xB4EED39F | 1763 | - | - |
-| 0xF398AB16 | 1764 | - | - |
-| 0xE12D04F8 | 1765 | - | - |
-| 0x5991639D | 1766 | - | - |
-| 0xC4465B24 | 1767 | - | - |
-| 0x7CFA3C41 | 1768 | - | - |
-| 0x6E4F93AF | 1769 | - | - |
-| 0xD6F3F4CA | 1770 | - | - |
-| 0x8E90E49C | 1771 | - | - |
-| 0x362C83F9 | 1772 | - | - |
-| 0x7644E5C3 | 1773 | - | - |
-| 0xCEF882A6 | 1774 | - | - |
-| 0x64F14A2D | 1775 | - | - |
-| 0xF9267294 | 1776 | - | - |
-| 0x750CD9B8 | 1777 | - | - |
-| 0x67B97656 | 1778 | - | - |
-| 0xDF051133 | 1779 | - | - |
-| 0x50678664 | 1780 | - | - |
-| 0x08049632 (0x8049632) | 1781 | - | - |
-| 0x5AD95FE6 | 1782 | - | - |
-| 0xE2653883 | 1783 | - | - |
-| 0x6D07AFD4 | 1784 | - | - |
-| 0x3564BF82 | 1785 | - | - |
-| 0x38C478B3 | 1786 | - | - |
-| 0x0F1A8881 (0xF1A8881) | 1787 | - | - |
-| 0xB7A6EFE4 | 1788 | - | - |
-| 0x1DAF276F | 1789 | - | - |
-| 0xBD183666 | 1790 | - | - |
-| 0x05A45103 (0x5A45103) | 1791 | - | - |
-| 0xAFAD9988 | 1792 | - | - |
-| 0x0C52B4FA (0xC52B4FA) | 1793 | - | - |
-| 0xA65B7C71 | 1795 | - | - |
-| 0x38127AEA | 1797 | - | - |
-| 0x80AE1D8F | 1798 | - | - |
+| 0xBE500A1D | 1751 | - | `btl_ysp_001_01` |
+| 0xACE5A5F3 | 1752 | - | `btl_ysp_002_01` |
+| 0x1459C296 | 1753 | - | `btl_ysp_003_01` |
+| 0x898EFA2F | 1754 | - | `btl_ysp_004_01` |
+| 0x31329D4A | 1755 | - | `btl_ysp_005_01` |
+| 0x9B3B55C1 | 1756 | - | `btl_ysp_007_01` |
+| 0xC3584597 | 1757 | - | `btl_ysp_008_01` |
+| 0x7BE422F2 | 1758 | - | `btl_ysp_009_01` |
+| 0x3B8C44C8 | 1759 | - | `btl_ysp_010_01` |
+| 0x833023AD | 1760 | - | `btl_ysp_011_01` |
+| 0x91858C43 | 1761 | - | `btl_ysp_012_01` |
+| 0x2939EB26 | 1762 | - | `btl_ysp_013_01` |
+| 0xB4EED39F | 1763 | - | `btl_ysp_014_01` |
+| 0xF398AB16 | 1764 | - | `btl_ysp_201_01` |
+| 0xE12D04F8 | 1765 | - | `btl_ysp_202_01` |
+| 0x5991639D | 1766 | - | `btl_ysp_203_01` |
+| 0xC4465B24 | 1767 | - | `btl_ysp_204_01` |
+| 0x7CFA3C41 | 1768 | - | `btl_ysp_205_01` |
+| 0x6E4F93AF | 1769 | - | `btl_ysp_206_01` |
+| 0xD6F3F4CA | 1770 | - | `btl_ysp_207_01` |
+| 0x8E90E49C | 1771 | - | `btl_ysp_208_01` |
+| 0x362C83F9 | 1772 | - | `btl_ysp_209_01` |
+| 0x7644E5C3 | 1773 | - | `btl_ysp_210_01` |
+| 0xCEF882A6 | 1774 | - | `btl_ysp_211_01` |
+| 0x64F14A2D | 1775 | - | `btl_ysp_213_01` |
+| 0xF9267294 | 1776 | - | `btl_ysp_214_01` |
+| 0x750CD9B8 | 1777 | - | `btl_ysp_101_01` |
+| 0x67B97656 | 1778 | - | `btl_ysp_102_01` |
+| 0xDF051133 | 1779 | - | `btl_ysp_103_01` |
+| 0x50678664 | 1780 | - | `btl_ysp_107_01` |
+| 0x08049632 (0x8049632) | 1781 | - | `btl_ysp_108_01` |
+| 0x5AD95FE6 | 1782 | - | `btl_ysp_112_01` |
+| 0xE2653883 | 1783 | - | `btl_ysp_113_01` |
+| 0x6D07AFD4 | 1784 | - | `btl_ysp_117_01` |
+| 0x3564BF82 | 1785 | - | `btl_ysp_118_01` |
+| 0x38C478B3 | 1786 | - | `btl_ysp_301_01` |
+| 0x0F1A8881 (0xF1A8881) | 1787 | - | `btl_ysp_304_01` |
+| 0xB7A6EFE4 | 1788 | - | `btl_ysp_305_01` |
+| 0x1DAF276F | 1789 | - | `btl_ysp_307_01` |
+| 0xBD183666 | 1790 | - | `btl_ysp_310_01` |
+| 0x05A45103 (0x5A45103) | 1791 | - | `btl_ysp_311_01` |
+| 0xAFAD9988 | 1792 | - | `btl_ysp_313_01` |
+| 0x0C52B4FA (0xC52B4FA) | 1793 | - | `btl_ysp_015_01` |
+| 0xA65B7C71 | 1795 | - | `btl_ysp_017_01` |
+| 0x38127AEA | 1797 | - | `btl_ysp_124_01` |
+| 0x80AE1D8F | 1798 | - | `btl_ysp_125_01` |
 | 0xDA1AC22B | 1801 | - | `new_warp_00` |
 | 0xAD1DF2BD | 1802 | - | `new_warp_01` |
 | 0x3414A307 | 1803 | - | `new_warp_02` |
@@ -1837,8 +1837,8 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x621BD94D | 1912 | - | `warp_t131d03` |
 | 0x4E0E935B | 1913 | - | `new_warp_56` |
 | 0xA86EA090 | 1914 | - | `warp_t121d11` |
-| 0x15440AFC | 1927 | - | - |
-| 0x8D5322E6 | 1928 | - | - |
+| 0x15440AFC | 1927 | - | `tlk_t131g00_c387000` |
+| 0x8D5322E6 | 1928 | - | `tlk_t131g00_y274000` |
 | 0xB71B7A22 | 1930 | - | - |
 | 0xDE6ABFEC | 1931 | - | - |
 | 0x5E78DF17 | 1932 | - | - |
@@ -2004,75 +2004,75 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x503B8CB1 | 2092 | - | `combine_88` |
 | 0x273CBC27 | 2093 | - | `combine_89` |
 | 0x8C13CEDD | 2101 | - | `bossrush01` |
-| 0xEC660928 | 2102 | - | - |
+| 0xEC660928 | 2102 | - | `bossrush01_new` |
 | 0x151A9F67 | 2103 | - | `bossrush02` |
-| 0xABC673F8 | 2104 | - | - |
+| 0xABC673F8 | 2104 | - | `bossrush02_new` |
 | 0x621DAFF1 | 2105 | - | `bossrush03` |
-| 0x96A65A48 | 2106 | - | - |
+| 0x96A65A48 | 2106 | - | `bossrush03_new` |
 | 0xFC793A52 | 2107 | - | `bossrush04` |
-| 0x24868658 | 2108 | - | - |
+| 0x24868658 | 2108 | - | `bossrush04_new` |
 | 0x8B7E0AC4 | 2109 | - | `bossrush05` |
-| 0x19E6AFE8 | 2110 | - | - |
+| 0x19E6AFE8 | 2110 | - | `bossrush05_new` |
 | 0x12775B7E | 2111 | - | `bossrush06` |
-| 0x5E46D538 | 2112 | - | - |
+| 0x5E46D538 | 2112 | - | `bossrush06_new` |
 | 0xEF015E9E | 2121 | - | `mission01` |
-| 0x349B063A | 2122 | - | - |
+| 0x349B063A | 2122 | - | `mission01_new` |
 | 0x76080F24 | 2123 | - | `mission02` |
-| 0x733B7CEA | 2124 | - | - |
+| 0x733B7CEA | 2124 | - | `mission02_new` |
 | 0x010F3FB2 (0x10F3FB2) | 2125 | - | `mission03` |
-| 0x4E5B555A | 2126 | - | - |
+| 0x4E5B555A | 2126 | - | `mission03_new` |
 | 0x9F6BAA11 | 2127 | - | `mission04` |
-| 0xFC7B894A | 2128 | - | - |
+| 0xFC7B894A | 2128 | - | `mission04_new` |
 | 0xE86C9A87 | 2129 | - | `mission05` |
-| 0xC11BA0FA | 2130 | - | - |
+| 0xC11BA0FA | 2130 | - | `mission05_new` |
 | 0x7165CB3D | 2131 | - | `mission06` |
-| 0x86BBDA2A | 2132 | - | - |
+| 0x86BBDA2A | 2132 | - | `mission06_new` |
 | 0x0662FBAB (0x662FBAB) | 2133 | - | `mission07` |
-| 0xBBDBF39A | 2134 | - | - |
+| 0xBBDBF39A | 2134 | - | `mission07_new` |
 | 0x96DDE63A | 2135 | - | `mission08` |
-| 0x398B644B | 2136 | - | - |
+| 0x398B644B | 2136 | - | `mission08_new` |
 | 0xE1DAD6AC | 2137 | - | `mission09` |
-| 0x04EB4DFB (0x4EB4DFB) | 2138 | - | - |
+| 0x04EB4DFB (0x4EB4DFB) | 2138 | - | `mission09_new` |
 | 0x811D5F49 | 2139 | - | `mission10` |
-| 0xC2A7FC2F | 2140 | - | - |
+| 0xC2A7FC2F | 2140 | - | `mission10_new` |
 | 0xF61A6FDF | 2141 | - | `mission11` |
-| 0xFFC7D59F | 2142 | - | - |
+| 0xFFC7D59F | 2142 | - | `mission11_new` |
 | 0x6F133E65 | 2143 | - | `mission12` |
-| 0xB867AF4F | 2144 | - | - |
+| 0xB867AF4F | 2144 | - | `mission12_new` |
 | 0x18140EF3 | 2145 | - | `mission13` |
-| 0x850786FF | 2146 | - | - |
+| 0x850786FF | 2146 | - | `mission13_new` |
 | 0x86709B50 | 2147 | - | `mission14` |
-| 0x37275AEF | 2148 | - | - |
+| 0x37275AEF | 2148 | - | `mission14_new` |
 | 0xF177ABC6 | 2149 | - | `mission15` |
-| 0x0A47735F (0xA47735F) | 2150 | - | - |
+| 0x0A47735F (0xA47735F) | 2150 | - | `mission15_new` |
 | 0x687EFA7C | 2151 | - | `mission16` |
-| 0x4DE7098F | 2152 | - | - |
+| 0x4DE7098F | 2152 | - | `mission16_new` |
 | 0x1F79CAEA | 2153 | - | `mission17` |
-| 0x7087203F | 2154 | - | - |
+| 0x7087203F | 2154 | - | `mission17_new` |
 | 0x8FC6D77B | 2155 | - | `mission18` |
-| 0xF2D7B7EE | 2156 | - | - |
+| 0xF2D7B7EE | 2156 | - | `mission18_new` |
 | 0xF8C1E7ED | 2157 | - | `mission19` |
-| 0xCFB79E5E | 2158 | - | - |
+| 0xCFB79E5E | 2158 | - | `mission19_new` |
 | 0xAA300C8A | 2159 | - | `mission20` |
-| 0x44338E81 | 2160 | - | - |
+| 0x44338E81 | 2160 | - | `mission20_new` |
 | 0xDD373C1C | 2161 | - | `mission21` |
-| 0x7953A731 | 2162 | - | - |
+| 0x7953A731 | 2162 | - | `mission21_new` |
 | 0x5A01DC81 | 2191 | - | `tournament01` |
-| 0x655BC91E | 2192 | - | - |
+| 0x655BC91E | 2192 | - | `tournament01_new` |
 | 0xC3088D3B | 2193 | - | `tournament02` |
-| 0x22FBB3CE | 2194 | - | - |
+| 0x22FBB3CE | 2194 | - | `tournament02_new` |
 | 0xB40FBDAD | 2195 | - | `tournament03` |
-| 0x1F9B9A7E | 2196 | - | - |
+| 0x1F9B9A7E | 2196 | - | `tournament03_new` |
 | 0x2A6B280E | 2197 | - | `tournament04` |
-| 0xADBB466E | 2198 | - | - |
+| 0xADBB466E | 2198 | - | `tournament04_new` |
 | 0x5D6C1898 | 2199 | - | `tournament05` |
-| 0x90DB6FDE | 2200 | - | - |
+| 0x90DB6FDE | 2200 | - | `tournament05_new` |
 | 0xC4654922 | 2201 | - | `tournament06` |
-| 0xD77B150E | 2202 | - | - |
+| 0xD77B150E | 2202 | - | `tournament06_new` |
 | 0xB36279B4 | 2203 | - | `tournament07` |
-| 0xEA1B3CBE | 2204 | - | - |
+| 0xEA1B3CBE | 2204 | - | `tournament07_new` |
 | 0x23DD6425 | 2205 | - | `tournament08` |
-| 0x684BAB6F | 2206 | - | - |
+| 0x684BAB6F | 2206 | - | `tournament08_new` |
 | 0x3EE89730 | 2220 | Checks if the story scene ev51_0500 has been seen. | `ev51_0500` |
 | 0x6D4D7131 | 2221 | - | - |
 | 0xF444208B | 2222 | - | - |
@@ -2265,22 +2265,22 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xCAEDDD90 | 2448 | - | `release_nu_ruins50` |
 | 0xCE469171 | 2449 | - | `release_nu_ruins09` |
 | 0x24E3BCBC | 2450 | - | `release_nu_ruins52` |
-| 0x65D87AF8 | 2451 | - | - |
-| 0x54306065 | 2452 | - | - |
-| 0x915BCF9A | 2453 | - | - |
-| 0xB28651BD | 2454 | - | - |
-| 0x90F95591 | 2455 | - | - |
-| 0x73BD35F9 | 2456 | - | - |
-| 0x42552F64 | 2457 | - | - |
-| 0x98DB8B45 | 2458 | - | - |
-| 0x9979114E | 2459 | - | - |
+| 0x65D87AF8 | 2451 | - | `forecast_jpn_w1_yokai` |
+| 0x54306065 | 2452 | - | `forecast_jpn_w2_yokai` |
+| 0x915BCF9A | 2453 | - | `forecast_jpn_w1_sink` |
+| 0xB28651BD | 2454 | - | `forecast_jpn_w1_bug` |
+| 0x90F95591 | 2455 | - | `forecast_jpn_w1_fish` |
+| 0x73BD35F9 | 2456 | - | `forecast_usa_w1_yokai` |
+| 0x42552F64 | 2457 | - | `forecast_usa_w2_yokai` |
+| 0x98DB8B45 | 2458 | - | `forecast_usa_w1_sink` |
+| 0x9979114E | 2459 | - | `forecast_usa_w1_fish` |
 | 0x54DFF822 | 2460 | - | `forecast_usa_w1_tornado` |
 | 0x6D52C4E7 | 2461 | - | `forecast_usa_w2_tornado` |
-| 0xE77E4448 | 2462 | - | - |
-| 0xD6965ED5 | 2463 | - | - |
-| 0x3F91BECC | 2464 | - | - |
-| 0xA99D4D55 | 2465 | - | - |
-| 0x3E3324C7 | 2466 | - | - |
+| 0xE77E4448 | 2462 | - | `forecast_past_w1_yokai` |
+| 0xD6965ED5 | 2463 | - | `forecast_past_w2_yokai` |
+| 0x3F91BECC | 2464 | - | `forecast_past_w1_sink` |
+| 0xA99D4D55 | 2465 | - | `forecast_past_w1_bug` |
+| 0x3E3324C7 | 2466 | - | `forecast_past_w1_fish` |
 | 0xC67086FC | 2467 | - | - |
 | 0x5F79D746 | 2468 | - | - |
 | 0x287EE7D0 | 2469 | - | - |
@@ -2990,7 +2990,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xF73E414E | 3305 | Checks if the story scene ev05_9550 has been seen. | `ev05_9550` |
 | 0x5AFEB63E | 3306 | - | `flg_y647000_01_first` |
 | 0x5A4C3D10 | 3307 | - | `flg_y701000_01_first` |
-| 0x582F0393 | 3308 | - | - |
+| 0x582F0393 | 3308 | - | `appear_y471000_01` |
 | 0xA17D3534 | 3309 | - | - |
 | 0x3F19A097 | 3310 | - | - |
 | 0x481E9001 | 3311 | - | - |
@@ -3015,7 +3015,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xEC061098 | 3331 | Checks if the story scene ev74_3100 has been seen. | `ev74_3100` |
 | 0xDE3162B5 | 3332 | Checks if the story scene ev60_3800 has been seen. | `ev60_3800` |
 | 0xA5563E73 | 3333 | - | - |
-| 0xB8111DB1 | 3334 | - | - |
+| 0xB8111DB1 | 3334 | - | `tlk_x611000` |
 | 0x904C5E0F | 3335 | Checks if the story scene ev03_2610 has been seen. | `ev03_2610` |
 | 0xBB610DCC | 3336 | Checks if the story scene ev03_2620 has been seen. | `ev03_2620` |
 | 0xA27A3C8D | 3337 | Checks if the story scene ev03_2630 has been seen. | `ev03_2630` |
@@ -3044,8 +3044,8 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x9D38C1D5 | 3366 | - | - |
 | 0x00667E08 (0x667E08) | 3367 | - | `t401d21` |
 | 0xD72B9BD1 | 3368 | Checks if the story scene ev60_3400 has been seen. | `ev60_3400` |
-| 0x68A1A498 | 3370 | - | - |
-| 0xFF737D10 | 3371 | - | - |
+| 0x68A1A498 | 3370 | - | `comp_handwash_m` |
+| 0xFF737D10 | 3371 | - | `comp_handwash_f` |
 | 0xF4D6388E | 3373 | Checks if the story scene ev75_8700 has been seen. | `ev75_8700` |
 | 0xF05B443C | 3374 | Checks if the story scene ev75_8100 has been seen. | `ev75_8100` |
 | 0xF21DFA65 | 3375 | Checks if the story scene ev75_8200 has been seen. | `ev75_8200` |
@@ -3215,7 +3215,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x1D5E864B | 3551 | - | - |
 | 0x6C3ED679 | 3552 | - | - |
 | 0xD551982C | 3557 | - | `ev05_kaijugame_01_lose` |
-| 0xCE758619 | 3558 | - | - |
+| 0xCE758619 | 3558 | - | `ev05_kaijugame_01` |
 | 0xED9113BE | 3559 | - | - |
 | 0xF20C30AA | 3560 | - | - |
 | 0x059CCBE2 (0x59CCBE2) | 3561 | - | - |
@@ -3433,98 +3433,98 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xB8149D38 | 3892 | - | `flg_y778000_01_first` |
 | 0x658244BD | 3893 | - | `flg_y779000_01_first` |
 | 0xB483FAA3 | 3894 | - | `flg_y780000_01_first` |
-| 0x3583C7BD | 3895 | - | - |
-| 0xE8151E38 | 3896 | - | - |
+| 0x3583C7BD | 3895 | - | `t121g00_release` |
+| 0xE8151E38 | 3896 | - | `t131g00_release` |
 | 0xAC7A1F21 | 3897 | - | `wl_t121g00_01` |
 | 0x60D01FBF | 3898 | - | `wl_t131g00_01` |
 | 0x5DF24127 | 3899 | Checks if the story scene ev51_9110 has been seen. | `ev51_9110` |
 | 0xFB24CBF6 | 3900 | - | `wanted_complete` |
 | 0x63036BF8 | 3901 | Checks if you've gotten the reward for that week's Yo-criminal. | `week_get_wanted_reward` |
-| 0xD929B64E | 3902 | - | - |
-| 0x9E89CC9E | 3903 | - | - |
-| 0xE8C1ACD3 | 3904 | - | - |
-| 0x4EB6A767 | 3905 | - | - |
-| 0x8B1199E9 | 3906 | - | - |
-| 0xCCB1E339 | 3907 | - | - |
-| 0x2D66925D | 3908 | - | - |
-| 0x6AC6E88D | 3909 | - | - |
-| 0x1C8E88C0 | 3910 | - | - |
-| 0xBAF98374 | 3911 | - | - |
-| 0x4CB1F39D | 3912 | - | - |
-| 0x0B11894D (0xB11894D) | 3913 | - | - |
-| 0x3671A0FD | 3914 | - | - |
-| 0xEAC6F829 | 3915 | - | - |
-| 0xB3F4BD64 | 3916 | - | - |
-| 0x1583B6D0 | 3917 | - | - |
-| 0x5223CC00 | 3918 | - | - |
-| 0x6F43E5B0 | 3919 | - | - |
-| 0x246BAC4D | 3920 | - | - |
-| 0x821CA7F9 | 3921 | - | - |
-| 0xC5BCDD29 | 3922 | - | - |
-| 0x47BB9977 | 3923 | - | - |
-| 0xE1CC92C3 | 3924 | - | - |
-| 0xA66CE813 | 3925 | - | - |
-| 0x9B0CC1A3 | 3926 | - | - |
-| 0xD024885E | 3927 | - | - |
-| 0x765383EA | 3928 | - | - |
-| 0x31F3F93A | 3929 | - | - |
-| 0x0C93D08A (0xC93D08A) | 3930 | - | - |
-| 0x801BF303 | 3931 | - | - |
-| 0x266CF8B7 | 3932 | - | - |
-| 0x61CC8267 | 3933 | - | - |
-| 0x3D7BBA87 | 3934 | - | - |
-| 0x9B0CB133 | 3935 | - | - |
-| 0xAAE4ABAE | 3936 | - | - |
-| 0xED44D17E | 3937 | - | - |
-| 0xD024F8CE | 3938 | - | - |
-| 0x0C93A01A (0xC93A01A) | 3939 | - | - |
-| 0xC9349E94 | 3940 | - | - |
-| 0x6F439520 | 3941 | - | - |
-| 0x5EAB8FBD | 3942 | - | - |
-| 0x190BF56D | 3943 | - | - |
-| 0x246BDCDD | 3944 | - | - |
-| 0xF8DC8409 | 3945 | - | - |
-| 0x0E94F4E0 (0xE94F4E0) | 3946 | - | - |
-| 0x49348E30 | 3947 | - | - |
-| 0xA8E3FF54 | 3948 | - | - |
-| 0xF1D1BA19 | 3949 | - | - |
-| 0xB671C0C9 | 3950 | - | - |
-| 0x8B11E979 | 3951 | - | - |
-| 0x57A6B1AD | 3952 | - | - |
-| 0x664EAB30 | 3953 | - | - |
-| 0x21EED1E0 | 3954 | - | - |
-| 0xC039A084 | 3955 | - | - |
-| 0x059E9E0A (0x59E9E0A) | 3956 | - | - |
-| 0x423EE4DA | 3957 | - | - |
-| 0xA3E995BE | 3958 | - | - |
-| 0x92018F23 | 3959 | - | - |
-| 0xD5A1F5F3 | 3960 | - | - |
-| 0x34768497 | 3961 | - | - |
-| 0xC23EF47E | 3962 | - | - |
-| 0x859E8EAE | 3963 | - | - |
-| 0x6449FFCA | 3964 | - | - |
-| 0x23E9851A | 3965 | - | - |
-| 0xFB14B300 | 3966 | - | - |
-| 0x5D63B8B4 | 3967 | - | - |
-| 0x1AC3C264 | 3968 | - | - |
-| 0x6C8BA229 | 3969 | - | - |
-| 0xCAFCA99D | 3970 | - | - |
-| 0x0F5B9713 (0xF5B9713) | 3971 | - | - |
-| 0xA92C9CA7 | 3972 | - | - |
-| 0xEE8CE677 | 3973 | - | - |
-| 0xD3ECCFC7 | 3974 | - | - |
-| 0x98C4863A | 3975 | - | - |
-| 0x3EB38D8E | 3976 | - | - |
-| 0x7913F75E | 3977 | - | - |
-| 0x4473DEEE | 3978 | - | - |
-| 0xC8FBFD67 | 3979 | - | - |
-| 0x6E8CF6D3 | 3980 | - | - |
-| 0x292C8C03 | 3981 | - | - |
-| 0x37BEB39E | 3982 | - | - |
-| 0x91C9B82A | 3983 | - | - |
-| 0xA021A2B7 | 3984 | - | - |
-| 0xE781D867 | 3985 | - | - |
-| 0x0656A903 (0x656A903) | 3986 | - | - |
+| 0xD929B64E | 3902 | - | `wanted01_1_new` |
+| 0x9E89CC9E | 3903 | - | `wanted01_2_new` |
+| 0xE8C1ACD3 | 3904 | - | `wanted02_1_new` |
+| 0x4EB6A767 | 3905 | - | `wanted03_1_new` |
+| 0x8B1199E9 | 3906 | - | `wanted04_1_new` |
+| 0xCCB1E339 | 3907 | - | `wanted04_2_new` |
+| 0x2D66925D | 3908 | - | `wanted05_1_new` |
+| 0x6AC6E88D | 3909 | - | `wanted05_2_new` |
+| 0x1C8E88C0 | 3910 | - | `wanted06_1_new` |
+| 0xBAF98374 | 3911 | - | `wanted07_1_new` |
+| 0x4CB1F39D | 3912 | - | `wanted08_1_new` |
+| 0x0B11894D (0xB11894D) | 3913 | - | `wanted08_2_new` |
+| 0x3671A0FD | 3914 | - | `wanted08_3_new` |
+| 0xEAC6F829 | 3915 | - | `wanted09_1_new` |
+| 0xB3F4BD64 | 3916 | - | `wanted10_1_new` |
+| 0x1583B6D0 | 3917 | - | `wanted11_1_new` |
+| 0x5223CC00 | 3918 | - | `wanted11_2_new` |
+| 0x6F43E5B0 | 3919 | - | `wanted11_3_new` |
+| 0x246BAC4D | 3920 | - | `wanted12_1_new` |
+| 0x821CA7F9 | 3921 | - | `wanted13_1_new` |
+| 0xC5BCDD29 | 3922 | - | `wanted13_2_new` |
+| 0x47BB9977 | 3923 | - | `wanted14_1_new` |
+| 0xE1CC92C3 | 3924 | - | `wanted15_1_new` |
+| 0xA66CE813 | 3925 | - | `wanted15_2_new` |
+| 0x9B0CC1A3 | 3926 | - | `wanted15_3_new` |
+| 0xD024885E | 3927 | - | `wanted16_1_new` |
+| 0x765383EA | 3928 | - | `wanted17_1_new` |
+| 0x31F3F93A | 3929 | - | `wanted17_2_new` |
+| 0x0C93D08A (0xC93D08A) | 3930 | - | `wanted17_3_new` |
+| 0x801BF303 | 3931 | - | `wanted18_1_new` |
+| 0x266CF8B7 | 3932 | - | `wanted19_1_new` |
+| 0x61CC8267 | 3933 | - | `wanted19_2_new` |
+| 0x3D7BBA87 | 3934 | - | `wanted20_1_new` |
+| 0x9B0CB133 | 3935 | - | `wanted21_1_new` |
+| 0xAAE4ABAE | 3936 | - | `wanted22_1_new` |
+| 0xED44D17E | 3937 | - | `wanted22_2_new` |
+| 0xD024F8CE | 3938 | - | `wanted22_3_new` |
+| 0x0C93A01A (0xC93A01A) | 3939 | - | `wanted23_1_new` |
+| 0xC9349E94 | 3940 | - | `wanted24_1_new` |
+| 0x6F439520 | 3941 | - | `wanted25_1_new` |
+| 0x5EAB8FBD | 3942 | - | `wanted26_1_new` |
+| 0x190BF56D | 3943 | - | `wanted26_2_new` |
+| 0x246BDCDD | 3944 | - | `wanted26_3_new` |
+| 0xF8DC8409 | 3945 | - | `wanted27_1_new` |
+| 0x0E94F4E0 (0xE94F4E0) | 3946 | - | `wanted28_1_new` |
+| 0x49348E30 | 3947 | - | `wanted28_2_new` |
+| 0xA8E3FF54 | 3948 | - | `wanted29_1_new` |
+| 0xF1D1BA19 | 3949 | - | `wanted30_1_new` |
+| 0xB671C0C9 | 3950 | - | `wanted30_2_new` |
+| 0x8B11E979 | 3951 | - | `wanted30_3_new` |
+| 0x57A6B1AD | 3952 | - | `wanted31_1_new` |
+| 0x664EAB30 | 3953 | - | `wanted32_1_new` |
+| 0x21EED1E0 | 3954 | - | `wanted32_2_new` |
+| 0xC039A084 | 3955 | - | `wanted33_1_new` |
+| 0x059E9E0A (0x59E9E0A) | 3956 | - | `wanted34_1_new` |
+| 0x423EE4DA | 3957 | - | `wanted34_2_new` |
+| 0xA3E995BE | 3958 | - | `wanted35_1_new` |
+| 0x92018F23 | 3959 | - | `wanted36_1_new` |
+| 0xD5A1F5F3 | 3960 | - | `wanted36_2_new` |
+| 0x34768497 | 3961 | - | `wanted37_1_new` |
+| 0xC23EF47E | 3962 | - | `wanted38_1_new` |
+| 0x859E8EAE | 3963 | - | `wanted38_2_new` |
+| 0x6449FFCA | 3964 | - | `wanted39_1_new` |
+| 0x23E9851A | 3965 | - | `wanted39_2_new` |
+| 0xFB14B300 | 3966 | - | `wanted40_1_new` |
+| 0x5D63B8B4 | 3967 | - | `wanted41_1_new` |
+| 0x1AC3C264 | 3968 | - | `wanted41_2_new` |
+| 0x6C8BA229 | 3969 | - | `wanted42_1_new` |
+| 0xCAFCA99D | 3970 | - | `wanted43_1_new` |
+| 0x0F5B9713 (0xF5B9713) | 3971 | - | `wanted44_1_new` |
+| 0xA92C9CA7 | 3972 | - | `wanted45_1_new` |
+| 0xEE8CE677 | 3973 | - | `wanted45_2_new` |
+| 0xD3ECCFC7 | 3974 | - | `wanted45_3_new` |
+| 0x98C4863A | 3975 | - | `wanted46_1_new` |
+| 0x3EB38D8E | 3976 | - | `wanted47_1_new` |
+| 0x7913F75E | 3977 | - | `wanted47_2_new` |
+| 0x4473DEEE | 3978 | - | `wanted47_3_new` |
+| 0xC8FBFD67 | 3979 | - | `wanted48_1_new` |
+| 0x6E8CF6D3 | 3980 | - | `wanted49_1_new` |
+| 0x292C8C03 | 3981 | - | `wanted49_2_new` |
+| 0x37BEB39E | 3982 | - | `wanted50_1_new` |
+| 0x91C9B82A | 3983 | - | `wanted51_1_new` |
+| 0xA021A2B7 | 3984 | - | `wanted52_1_new` |
+| 0xE781D867 | 3985 | - | `wanted52_2_new` |
+| 0x0656A903 (0x656A903) | 3986 | - | `wanted53_1_new` |
 | 0xAF32A1FE | 3988 | - | - |
 | 0x178A66F7 | 3989 | - | - |
 | 0x002A1CD0 (0x2A1CD0) | 3990 | Checks if the story scene ev60_8400 has been seen. | `ev60_8400` |
@@ -3616,16 +3616,16 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x81B5A9FC | 21 | - | `wanted_no` |
 | 0xB5891C2B | 22 | - | `wanted_phase` |
 | 0xA938C2D5 | 23 | - | `wanted_act_no` |
-| 0x9076E662 | 24 | - | - |
+| 0x9076E662 | 24 | - | `gacha_use_max` |
 | 0xAB951AD4 | 25 | - | `wanted_limit_year1` |
 | 0x329C4B6E | 26 | - | `wanted_limit_year2` |
 | 0x1EF9C219 | 27 | - | `wanted_limit_month` |
 | 0x25BD6200 | 28 | - | `wanted_limit_day` |
-| 0x42A66AF6 | 29 | - | - |
+| 0x42A66AF6 | 29 | - | `wanted_x471000_count` |
 | 0xE4ED480E | 30 | - | - |
 | 0xEC5A92F8 | 31 | - | `wanted_continuum_clear` |
 | 0xDE3AEC45 | 32 | Checks how many times the player has changed the system time. | `bad_time_change` |
-| 0x2F508D80 | 33 | - | - |
+| 0x2F508D80 | 33 | - | `gacha_next_count` |
 | 0x870695F5 | 35 | - | `best_record_rank` |
 | 0x18CACF54 | 36 | - | - |
 | 0xF19E0A16 | 37 | - | - |
@@ -3658,7 +3658,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x8AEAA401 | 65 | - | `shpN162_08` |
 | 0x63A0B57D | 66 | - | - |
 | 0x96DB972A | 67 | - | - |
-| 0xAFD49481 | 68 | - | - |
+| 0xAFD49481 | 68 | - | `trade_count` |
 | 0xD7C5200E | 69 | - | `red_box_count` |
 | 0x382C00B8 | 70 | - | - |
 | 0x90091C2B | 71 | - | `weatherScaduleContinueResion` |
@@ -3681,7 +3681,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x9949EFF9 | 88 | BBQ Negative Karma B. | `bad_boy_b_usa` |
 | 0xCFB3C384 | 89 | - | - |
 | 0x85177784 | 90 | - | `shpN125_15` |
-| 0x7659A559 | 99 | - | - |
+| 0x7659A559 | 99 | - | `cnt_clear_zombie` |
 | 0x3A1AEE45 | 100 | - | `zombie_night_01` |
 | 0xA313BFFF | 101 | - | `zombie_night_02` |
 | 0xD4148F69 | 102 | - | `zombie_night_03` |
@@ -3726,12 +3726,12 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xC754C30E | 145 | - | `flg_rqs701_01` |
 | 0xC182B4BA | 146 | - | - |
 | 0xB9C98CFE | 147 | - | - |
-| 0x82FDB31D | 148 | - | - |
+| 0x82FDB31D | 148 | - | `durian_type` |
 | 0x6F12AADD | 149 | - | - |
 | 0xF61BFB67 | 150 | - | - |
 | 0xDC1EDC71 | 151 | - | - |
 | 0x45178DCB | 152 | - | - |
-| 0x9315A1E6 | 153 | - | - |
+| 0x9315A1E6 | 153 | - | `hiyoko_type_01` |
 | 0x6DE9325E | 154 | - | - |
 | 0x6A9B7646 | 155 | - | - |
 | 0x9C545B6C | 156 | - | - |
@@ -3740,24 +3740,24 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x366050D2 | 159 | - | - |
 | 0xAF690168 | 160 | - | - |
 | 0x6F0F5E78 | 161 | - | - |
-| 0xF8BB3C06 | 187 | - | - |
-| 0x61B26DBC | 188 | - | - |
+| 0xF8BB3C06 | 187 | - | `flg_byte_android_01` |
+| 0x61B26DBC | 188 | - | `flg_byte_android_02` |
 | 0xE256E9AC | 189 | - | - |
-| 0x66792CCF | 190 | - | - |
+| 0x66792CCF | 190 | - | `flg_byte_popcorn_01` |
 | 0x8E8F175C | 191 | - | - |
-| 0x74A5D6AB | 192 | - | - |
-| 0xE3770F23 | 193 | - | - |
+| 0x74A5D6AB | 192 | - | `level_handwash_m` |
+| 0xE3770F23 | 193 | - | `level_handwash_f` |
 | 0x8E930096 | 194 | - | - |
 | 0xECF64B21 | 195 | - | - |
-| 0xED181B50 | 198 | - | - |
+| 0xED181B50 | 198 | - | `cnt_bell_t101g00_01` |
 | 0xF3388BED | 200 | - | - |
 | 0x64EA5265 | 201 | - | - |
-| 0x3C4DFAF3 | 204 | - | - |
-| 0xF4C0BCD4 | 205 | - | - |
-| 0x97F4804E | 206 | - | - |
-| 0x83929FF4 | 216 | - | - |
+| 0x3C4DFAF3 | 204 | - | `hotdog_type_01` |
+| 0xF4C0BCD4 | 205 | - | `piero_type_01` |
+| 0x97F4804E | 206 | - | `kinoko_type_01` |
+| 0x83929FF4 | 216 | - | `sweets_type_01` |
 | 0x9AB513FF | 218 | - | - |
-| 0xCDF413EB | 219 | - | - |
+| 0xCDF413EB | 219 | - | `cleaner_type_01` |
 | 0x917146DC | 220 | - | - |
 | 0xAB6255F0 | 221 | - | - |
 | 0xC7CF7491 | 225 | - | - |
@@ -3775,7 +3775,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xEAE46282 | 242 | - | - |
 | 0x7EC12A4A | 243 | - | - |
 | 0x712FAFD2 | 244 | - | - |
-| 0x8446BEBB | 245 | - | - |
+| 0x8446BEBB | 245 | - | `gym_rank_num` |
 | 0x44D2BED8 | 246 | - | - |
 | 0xBBEB9B80 | 247 | - | - |
 | 0xA0FB20AD | 248 | - | - |
@@ -3908,8 +3908,8 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x5F0F0BF7 | 387 | - | - |
 | 0x28083B61 | 388 | - | - |
 | 0x48CFB284 | 389 | - | - |
-| 0x72A2E209 | 391 | - | - |
-| 0xD340810D | 392 | - | - |
+| 0x72A2E209 | 391 | - | `debami_type_01` |
+| 0xD340810D | 392 | - | `debami_end_01` |
 | 0xB164A519 | 394 | - | - |
 | 0x428D043A | 395 | - | - |
 | 0x3B3914B9 | 396 | - | - |
@@ -4286,10 +4286,10 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xAA4B1ED3 | 710 | - | `t100d04` |
 | 0xF1407128 | 711 | - | `t001d69` |
 | 0xF9EB4A06 | 712 | - | `zombienight` |
-| 0x74F26CF1 | 772 | - | - |
-| 0xC6D66E88 | 773 | - | - |
-| 0xA8CA6F5F | 775 | - | - |
-| 0x79EF6C3B | 777 | - | - |
+| 0x74F26CF1 | 772 | - | `t001d55_11` |
+| 0xC6D66E88 | 773 | - | `t001d55_22` |
+| 0xA8CA6F5F | 775 | - | `t001d55_33` |
+| 0x79EF6C3B | 777 | - | `t001d55_44` |
 | 0x8FF10D95 | 780 | - | `t001d64` |
 | 0x1AEA4A03 | 782 | - | `t105d13` |
 | 0xF389EF36 | 783 | - | `t105d15` |
@@ -4358,19 +4358,19 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x3F4F743B | 45 | - | `confine_move` |
 | 0x54F4A235 | 46 | - | `weather_change_direct` |
 | 0xBF0FA9D4 | 47 | - | `tmp_rpg_btn_pad_intr` |
-| 0x5C71AE87 | 48 | - | - |
+| 0x5C71AE87 | 48 | - | `tmp_red_box_use` |
 | 0xF1E7285C | 49 | - | - |
 | 0xC8ED0BB8 | 50 | - | - |
 | 0x244B4B77 | 51 | - | - |
-| 0xB5F7A5F1 | 52 | - | - |
+| 0xB5F7A5F1 | 52 | - | `tmp_train_ride` |
 | 0x979CCF97 | 53 | - | - |
-| 0xD2419757 | 54 | - | - |
+| 0xD2419757 | 54 | - | `tmp_train_get_off` |
 | 0x779632A0 | 55 | - | - |
 | 0xCA1996E8 | 56 | - | - |
 | 0x4BED7A1A | 57 | - | - |
 | 0x2EB475EE | 58 | - | - |
 | 0xE1559E0C | 59 | - | - |
-| 0x662C9C64 | 60 | - | - |
+| 0x662C9C64 | 60 | - | `tmp_ppsmsg_no_appear` |
 | 0xF5F8733E | 61 | - | - |
 | 0x1464EB66 | 62 | - | - |
 | 0xB22605DC | 63 | - | `tmp_wanted_found` |
@@ -4385,18 +4385,18 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x9F29FF19 | 72 | - | `tmp_vis_ev_simple_skip` |
 | 0xC9B326BF | 73 | - | `tmp_gaya_stop` |
 | 0xC1D4315F | 74 | - | `tmp_yokaispot_battle_encount` |
-| 0x1EAA97D1 | 75 | - | - |
-| 0x49EBC157 | 76 | - | - |
-| 0x7765AB6A | 77 | - | - |
-| 0xA82A2107 | 78 | - | - |
+| 0x1EAA97D1 | 75 | - | `tmp_gate_exit` |
+| 0x49EBC157 | 76 | - | `tmp_friend_in_battle` |
+| 0x7765AB6A | 77 | - | `force_event_skip` |
+| 0xA82A2107 | 78 | - | `tmp_is_enen` |
 | 0xFCEEEA14 | 79 | - | - |
 | 0xE17FE3B6 | 80 | - | `tmp_gacha_result_yokai` |
 | 0xD26BE87F | 81 | - | `tmp_name_change_is_reset` |
 | 0x282A4E4B | 82 | - | - |
-| 0x86D42AEB | 83 | - | - |
+| 0x86D42AEB | 83 | - | `tmp_talk_after_menu` |
 | 0xD83F9214 | 84 | - | - |
 | 0xF3086A1E | 85 | - | - |
-| 0x80DDB3F7 | 86 | - | - |
+| 0x80DDB3F7 | 86 | - | `tmp_gate_ball_get` |
 | 0xB6B3F723 | 87 | - | - |
 | 0x731F6281 | 88 | - | - |
 | 0x1F596C6A | 89 | - | - |
@@ -4415,7 +4415,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x5EB4EAD4 | 103 | - | `tmp_music_03` |
 | 0xEC636EB8 | 104 | - | - |
 | 0x8324D669 | 105 | - | - |
-| 0x74E22472 | 106 | - | - |
+| 0x74E22472 | 106 | - | `tmp_return_movie_menu` |
 | 0x3D369A7E | 107 | - | - |
 | 0xEA771B02 | 108 | - | - |
 | 0xAA3C691F | 109 | - | - |
@@ -4443,7 +4443,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x4935568E | 145 | - | - |
 | 0x3E326618 | 146 | - | - |
 | 0x4B1DF9A5 | 147 | - | - |
-| 0x852EB369 | 148 | - | - |
+| 0x852EB369 | 148 | - | `is_online_play` |
 | 0xF9005B99 | 149 | - | - |
 | 0xFB8F928D | 150 | - | - |
 | 0x3BFB7FB2 | 151 | - | `tmp_flg_cart_ride_on` |
@@ -4582,7 +4582,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x4436A697 | 34 | - | - |
 | 0xF023B5B1 | 35 | - | `tmp_train_event_type` |
 | 0x1EEFFF35 | 36 | - | - |
-| 0x99DCDE6D | 37 | - | - |
+| 0x99DCDE6D | 37 | - | `tmp_train_idx` |
 | 0xECE60CF2 | 38 | - | - |
 | 0xCC2D2166 | 39 | - | - |
 | 0xC2D2D9FF | 40 | - | - |
@@ -4676,7 +4676,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x954A7A8C | 43 | - | `day_flg_y159910_01` |
 | 0x02122DCF (0x2122DCF) | 44 | - | `day_flg_y455000_01` |
 | 0x33FA3752 | 45 | - | `day_flg_y456000_01` |
-| 0xE2806642 | 46 | - | - |
+| 0xE2806642 | 46 | - | `day_flg_sangokushi_01` |
 | 0xC3BC636A | 47 | - | `day_flg_y668000_01` |
 | 0x65CB68DE | 48 | - | `day_flg_y669000_01` |
 | 0x10AF2A54 | 49 | - | `day_flg_y703000_01` |
@@ -4718,7 +4718,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x0D11370E (0xD11370E) | 86 | - | `day_flg_y673000_01` |
 | 0xF95E131D | 87 | - | `day_flg_y677000_01` |
 | 0x237625D6 | 88 | - | - |
-| 0x86FE090C | 89 | - | - |
+| 0x86FE090C | 89 | - | `day_flg_random_android` |
 | 0xF48D394C | 90 | - | `day_flg_y279000_01` |
 | 0x77D114FE | 91 | - | `day_flg_y647000_01` |
 | 0x87303B7D | 92 | - | `day_flg_y701000_01` |
@@ -4735,7 +4735,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x6EC10234 | 103 | - | `day_flg_y675000_01` |
 | 0x0F1663F4 (0xF1663F4) | 104 | - | `day_flg_y678000_01` |
 | 0x5F2918A9 | 105 | - | `day_flg_y676000_01` |
-| 0x7B8937F8 | 106 | - | - |
+| 0x7B8937F8 | 106 | - | `day_flg_sangokushi_02` |
 | 0x508D79D3 | 107 | - | `day_flg_y728000_01` |
 | 0xA1801697 | 108 | - | `day_flg_y236900_01` |
 | 0x1A9C71C6 | 109 | - | `day_flg_y698000_01` |
@@ -4835,10 +4835,10 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xA22CE3BB | 8 | - | - |
 | 0xD52BD32D | 9 | - | - |
 | 0x29BB34F1 | 11 | - | - |
-| 0xB55DC308 | 12 | - | - |
-| 0x228F1A80 | 13 | - | - |
-| 0x325B18DA | 14 | - | - |
-| 0xA589C152 | 15 | - | - |
+| 0xB55DC308 | 12 | - | `halfday_dentifrice_japan_m` |
+| 0x228F1A80 | 13 | - | `halfday_dentifrice_japan_f` |
+| 0x325B18DA | 14 | - | `halfday_handwash_japan_m` |
+| 0xA589C152 | 15 | - | `halfday_handwash_japan_f` |
 | 0x6559C077 | 16 | - | - |
 | 0x60FB984F | 17 | - | - |
 

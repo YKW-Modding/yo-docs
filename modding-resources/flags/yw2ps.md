@@ -34,8 +34,8 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xA5011B7E | 18 | Checks if crosswalk events are enabled. | `enable_cross_walk` |
 | 0xB443AA77 | 19 | Checks if Terror Time has been unlocked. | `enable_orge_time` |
 | 0x0B87DB54 (0xB87DB54) | 20 | Checks if Terror Time is active. | `in_orge_time` |
-| 0x63C11B45 | 21 | - | - |
-| 0x40BA71A2 | 22 | - | - |
+| 0x63C11B45 | 21 | - | `watch_zero_release` |
+| 0x40BA71A2 | 22 | - | `friendbook_new_notice` |
 | 0x0CC4EC4E (0xCC4EC4E) | 23 | Checks if befriending Yo-kai after battle is disabled. | `not_add_member` |
 | 0xABCB4EE6 | 24 | Checks if befriending Yo-kai after battle is guaranteed. | `compulsory_add_member` |
 | 0xEB671121 | 25 | Checks if your Yo-kai dying is disabled. | `never_die` |
@@ -74,22 +74,22 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x9B0A23F4 | 58 | Checks if Yo-kai icons are disabled on the map. | `watch_map_yokai_off` |
 | 0x4DBB6FD4 | 59 | - | - |
 | 0x4B11E6C9 | 60 | Checks if rare bugs are unlocked. | `rare_insect_release` |
-| 0x053DA610 (0x53DA610) | 61 | This flag is set to 1 when the game says you've unlocked story after Key Quests, but is set to 0 once you do the unlocked story. The purpose of this flag is currently unknown. | - |
-| 0x8BAAE62D | 62 | Typhoon: Advisory Active (Story Weather Event) | - |
-| 0x8CA83098 | 63 | Wicked Yo-kai: Warning Active (Story Weather Event) | - |
+| 0x053DA610 (0x53DA610) | 61 | Checks if you can advance the story after doing enough Key Quests. | - |
+| 0x8BAAE62D | 62 | Typhoon: Advisory Active (Story Weather Event) | `in_typhoon_time` |
+| 0x8CA83098 | 63 | Wicked Yo-kai: Warning Active (Story Weather Event) | `in_darkness_time` |
 | 0x4152B1B4 | 64 | Checks if Fusion is unlocked. | `fusion_release` |
 | 0x23129852 | 65 | Checks if Soulcery has been unlocked. | `kon_release` |
 | 0x22BEF6EF | 66 | Checks if the Yo-kai Spots app is unlocked. | `apps_y_spot_release` |
 | 0x1D0822F7 | 67 | Checks if the Medals app is unlocked. | `medal_release` |
 | 0x7F2211BC | 68 | Checks if the Medallium has been unlocked. | `dictionary_release` |
 | 0x066351C6 (0x66351C6) | 69 | Checks if the Yo-Criminals app is unlocked. | `enable_wanted` |
-| 0xE2B828E5 | 70 | Checks if the Critter Collection app is unlocked. | - |
+| 0xE2B828E5 | 70 | Checks if the Critter Collection app is unlocked. | `apps_nature_guide_release` |
 | 0x21EFC7C8 | 71 | Checks if the Music app is unlocked. | `apps_sound_release` |
 | 0xA68AEF18 | 72 | Checks if the Movies app is unlocked. | `apps_event_release` |
 | 0xDA23D924 | 73 | Check if the Summon app is unlocked. | `apps_watch_release` |
-| 0x5473D9AE | 74 | - | - |
+| 0x5473D9AE | 74 | - | `apps_watch_zero_release` |
 | 0x167470F5 | 75 | Checks if the Blasters app is unlocked. | `apps_hunter_release` |
-| 0x10D06EA0 | 76 | Checks if the Yo-kai Cam app is unlocked. | - |
+| 0x10D06EA0 | 76 | Checks if the Yo-kai Cam app is unlocked. | `apps_magical_lens_release` |
 | 0x794B1F0D | 77 | Checks if the Battle app is unlocked. | `apps_vs_release` |
 | 0xD05D1E41 | 78 | Checks if the Medal Swap app is unlocked. | `apps_trade_release` |
 | 0x6826BCB0 | 79 | Checks if the Weather app is unlocked. | `apps_weather_release` |
@@ -99,8 +99,8 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x187D3371 | 83 | - | - |
 | 0x7D2EC7B5 | 84 | - | - |
 | 0x5EDE5FB0 | 85 | Checks if you have fought players locally or online. | `vs_release` |
-| 0xAFF78D0C | 86 | - | - |
-| 0xAB5B9E4E | 87 | - | - |
+| 0xAFF78D0C | 86 | - | `new_trophy_notice_icon` |
+| 0xAB5B9E4E | 87 | - | `new_trophy_notice` |
 | 0x7FA66054 | 88 | Checks if you have completed the Music App. | `sound_comp_notice` |
 | 0x04FA47F4 (0x4FA47F4) | 89 | Checks if you have completed the Movies App. | `event_comp_notice` |
 | 0x8A81D006 | 90 | Checks if the Yo-kai Medallium has been completed. | `dictionary_comp_notice` |
@@ -109,7 +109,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x1600AB7C | 93 | Checks if all the Yo-kai Spots have been found. | `yspot_comp_notice` |
 | 0x33F7918D | 94 | - | - |
 | 0xF831790F | 95 | - | - |
-| 0xA01C925D | 96 | - | - |
+| 0xA01C925D | 96 | - | `enen_tunnel_release` |
 | 0x1199B0B7 | 97 | - | - |
 | 0x768A8E93 | 98 | - | `weatherScaduleContinue` |
 | 0x6BD9104B | 99 | Checks if the story scene ev01_0100 has been seen. | `ev01_0100` |
@@ -349,7 +349,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x953F3DC8 | 334 | Checks if the story scene ev09_3100 has been seen. | `ev09_3100` |
 | 0x97798391 | 335 | Checks if the story scene ev09_3200 has been seen. | `ev09_3200` |
 | 0x2553375D | 336 | Checks if the story scene ev09_9990 has been seen. | `ev09_9990` |
-| 0x42E62584 | 337 | - | - |
+| 0x42E62584 | 337 | - | `ev10_3100_yes` |
 | 0x06F2C85A (0x6F2C85A) | 338 | Checks if the story scene ev10_0100 has been seen. | `ev10_0100` |
 | 0x04B47603 (0x4B47603) | 339 | Checks if the story scene ev10_0200 has been seen. | `ev10_0200` |
 | 0x05761C34 (0x5761C34) | 340 | Checks if the story scene ev10_0300 has been seen. | `ev10_0300` |
@@ -567,7 +567,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x499912CF | 552 | - | - |
 | 0xE20BB187 | 553 | - | - |
 | 0xEB830C18 | 554 | - | - |
-| 0x9E85DA6E | 555 | - | - |
+| 0x9E85DA6E | 555 | - | `t101g00_net_off` |
 | 0xF7A44F65 | 556 | Checks if the story scene ev03_2450 has been seen. | `ev03_2450` |
 | 0x96A7E1E2 | 557 | Checks if the story scene ev51_2600 has been seen. | `ev51_2600` |
 | 0xBC3346B6 | 558 | - | - |
@@ -625,27 +625,27 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xDDC84EEB | 610 | - | `t106d32_04` |
 | 0xAACF7E7D | 611 | - | `t106d32_05` |
 | 0xA5EC8142 | 612 | - | - |
-| 0x27BE65F7 | 613 | - | - |
+| 0x27BE65F7 | 613 | - | `flg_t121d11_01` |
 | 0x4FC10192 | 614 | - | - |
-| 0x933454B5 | 615 | - | - |
-| 0xD4A059ED | 616 | - | - |
-| 0xC3DB4DAE | 617 | - | - |
-| 0xFA56716B | 618 | - | - |
-| 0x98BE6878 | 619 | - | - |
-| 0x01B739C2 (0x1B739C2) | 620 | - | - |
-| 0x76B00954 | 621 | - | - |
-| 0xE60F14C5 | 622 | - | - |
-| 0x91082453 | 623 | - | - |
-| 0x080175E9 (0x80175E9) | 624 | - | - |
-| 0x7F06457F | 625 | - | - |
-| 0xE162D0DC | 626 | - | - |
-| 0x9665E04A | 627 | - | - |
-| 0x0F6CB1F0 (0xF6CB1F0) | 628 | - | - |
-| 0x786B8166 | 629 | - | - |
-| 0xF5638C93 | 630 | - | - |
-| 0x8264BC05 | 631 | - | - |
-| 0x1B6DEDBF | 632 | - | - |
-| 0x6C6ADD29 | 633 | - | - |
+| 0x933454B5 | 615 | - | `t100s19_release` |
+| 0xD4A059ED | 616 | - | `t100s20_release` |
+| 0xC3DB4DAE | 617 | - | `t100s21_release` |
+| 0xFA56716B | 618 | - | `t100s22_release` |
+| 0x98BE6878 | 619 | - | `t200d00_e` |
+| 0x01B739C2 (0x1B739C2) | 620 | - | `t200d00_f` |
+| 0x76B00954 | 621 | - | `t200d00_g` |
+| 0xE60F14C5 | 622 | - | `t200d00_h` |
+| 0x91082453 | 623 | - | `t200d00_i` |
+| 0x080175E9 (0x80175E9) | 624 | - | `t200d00_j` |
+| 0x7F06457F | 625 | - | `t200d00_k` |
+| 0xE162D0DC | 626 | - | `t200d00_l` |
+| 0x9665E04A | 627 | - | `t200d00_m` |
+| 0x0F6CB1F0 (0xF6CB1F0) | 628 | - | `t200d00_n` |
+| 0x786B8166 | 629 | - | `t200d00_o` |
+| 0xF5638C93 | 630 | - | `t200d00_p` |
+| 0x8264BC05 | 631 | - | `t200d00_q` |
+| 0x1B6DEDBF | 632 | - | `t200d00_r` |
+| 0x6C6ADD29 | 633 | - | `t200d00_r` |
 | 0xA3E4A264 | 634 | Checks if the story scene mv_photo85/ev06_2250 has been seen. | `ev06_2250` |
 | 0xC3A8DE90 | 635 | Checks if the story scene ev50_5400 has been seen. | `ev50_5400` |
 | 0xCDAF963C | 636 | Checks if the story scene mv_photo86/ev10_0380 has been seen. | `ev10_0380` |
@@ -1160,13 +1160,13 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x18999AC0 | 1145 | Checks if the password THR0WSH@D3 has been entered. | `pass_colb_07` |
 | 0x88268751 | 1146 | Checks if the password D@RK&E3RI3 has been entered. | `pass_colb_08` |
 | 0xFF21B7C7 | 1147 | Checks if the password SL1PPYSL0P has been entered. | `pass_colb_09` |
-| 0x83DD78BF | 1148 | Checks if the password friends has been entered. | - |
-| 0x55274E2D | 1149 | Checks if the password MYFR13NDS! has been entered. | - |
-| 0xCC2E1F97 | 1150 | Checks if the password 5P01NTST@R has been entered. | - |
-| 0xBB292F01 | 1151 | Checks if the password NY@N15M30W has been entered. | - |
-| 0x254DBAA2 | 1152 | Checks if the password LCK2WH15PR has been entered. | - |
-| 0x524A8A34 | 1153 | Checks if the password J1B@NY@N! has been entered. | - |
-| 0xCB43DB8E | 1154 | Checks if the password 3V3RYWH3R3 has been entered. | - |
+| 0x83DD78BF | 1148 | Checks if the password friends has been entered. | `pass_colb_clear` |
+| 0x55274E2D | 1149 | Checks if the password MYFR13NDS! has been entered. | `pass_colb_star5_01` |
+| 0xCC2E1F97 | 1150 | Checks if the password 5P01NTST@R has been entered. | `pass_colb_star5_02` |
+| 0xBB292F01 | 1151 | Checks if the password NY@N15M30W has been entered. | `pass_colb_star5_03` |
+| 0x254DBAA2 | 1152 | Checks if the password LCK2WH15PR has been entered. | `pass_colb_star5_04` |
+| 0x524A8A34 | 1153 | Checks if the password J1B@NY@N! has been entered. | `pass_colb_star5_05` |
+| 0xCB43DB8E | 1154 | Checks if the password 3V3RYWH3R3 has been entered. | `pass_colb_star5_06` |
 | 0xD7AE6568 | 1155 | - | `ec_data_get_01` |
 | 0x4EA734D2 | 1156 | - | `ec_data_get_02` |
 | 0x39A00444 | 1157 | - | `ec_data_get_03` |
@@ -1184,7 +1184,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xC9D89030 | 1169 | - | `ec_data_get_15` |
 | 0x50D1C18A | 1170 | - | `ec_data_get_16` |
 | 0x979F19B1 | 1171 | - | `btl_qs0003_01` |
-| 0x61AB3BA7 | 1172 | - | - |
+| 0x61AB3BA7 | 1172 | - | `ev_qs0006_01` |
 | 0xC834150D | 1173 | - | `btl_qs0025_01` |
 | 0x513D44B7 | 1174 | - | `btl_qs0025_02` |
 | 0x263A7421 | 1175 | - | `btl_qs0025_03` |
@@ -1221,16 +1221,16 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xC6C3151D | 1206 | Checks if the story scene ev70_1210 has been seen. | `ev70_1210` |
 | 0xEDEE46DE | 1207 | Checks if the story scene ev70_1220 has been seen. | `ev70_1220` |
 | 0x925152B3 | 1208 | - | `ev05_btl0020` |
-| 0x9E72F21A | 1209 | - | - |
+| 0x9E72F21A | 1209 | - | `mesh_qs0054_01` |
 | 0x8DDEE2A3 | 1210 | - | `flg_diary_01` |
 | 0x14D7B319 | 1211 | - | `flg_diary_02` |
 | 0x63D0838F | 1212 | - | `flg_diary_03` |
 | 0xFDB4162C | 1213 | - | `flg_diary_04` |
 | 0x8AB326BA | 1214 | - | `flg_diary_05` |
 | 0x13BA7700 | 1215 | - | `flg_diary_06` |
-| 0xAD0A76B3 | 1216 | - | - |
-| 0x68AD483D | 1217 | - | - |
-| 0xCEDA4389 | 1218 | - | - |
+| 0xAD0A76B3 | 1216 | - | `flg_t001d43_clear` |
+| 0x68AD483D | 1217 | - | `flg_t001d44_clear` |
+| 0xCEDA4389 | 1218 | - | `flg_t001d45_clear` |
 | 0x3AB0A76C | 1219 | - | - |
 | 0xCBB92C9B | 1220 | - | `tlk_qs0114_01` |
 | 0x52B07D21 | 1221 | - | `tlk_qs0114_02` |
@@ -1266,8 +1266,8 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xCD879F14 | 1251 | - | `quest_ev_flg_07` |
 | 0x5D388285 | 1252 | - | `quest_ev_flg_08` |
 | 0x2A3FB213 | 1253 | - | `quest_ev_flg_09` |
-| 0xC3392454 | 1254 | - | - |
-| 0x5A3075EE | 1255 | - | - |
+| 0xC3392454 | 1254 | - | `door_t001d09_01` |
+| 0x5A3075EE | 1255 | - | `door_t001d09_02` |
 | 0x0F3D7429 (0xF3D7429) | 1256 | Checks if a locked door in the Springdale Underground Waterway has been unlocked. | `door_t100d00_01` |
 | 0x96342593 | 1257 | Checks if a locked door in the Springdale Underground Waterway has been unlocked. | `door_t100d00_02` |
 | 0xE1331505 | 1258 | Checks if a locked door in the Springdale Underground Waterway has been unlocked. | `door_t100d00_03` |
@@ -1294,7 +1294,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xC9DDB52F | 1279 | Checks if a lever in the Springdale Underground Waterway has been pulled. | `rever_t100d00_03` |
 | 0x98CFF92C | 1280 | Checks if the door to Awevil in the Springdale Underground Waterway has been opened. | `door_t100d00_boss` |
 | 0x075DE8E9 (0x75DE8E9) | 1281 | Checks if a locked door in Sunset Manufacturing Co. has been unlocked. | `door_t201d23_boss` |
-| 0x23FCC8FA | 1282 | - | - |
+| 0x23FCC8FA | 1282 | - | `tlk_qs0060_quiz` |
 | 0x7EC3A734 | 1283 | Checks if the shortcut in Infinite Inferno 1st Circle has been enabled. | `gimic_t103d41_tatami` |
 | 0x3CE6A049 | 1284 | Checks if the shortcut in Infinite Inferno 3rd Circle has been enabled. | `gimic_t103d43_tatami` |
 | 0xFA89A9CE | 1285 | Checks if the shortcut in Infinite Inferno 5th Circle has been enabled. | `gimic_t103d45_tatami` |
@@ -1335,23 +1335,23 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xF637FAF2 | 1320 | - | `enc_ura_04_101` |
 | 0x6F3EAB48 | 1321 | - | `enc_ura_04_102` |
 | 0xC5C25E05 | 1322 | Checks if the Infinite Inferno has been cleared. | `ev50_btl0180` |
-| 0x2D374578 | 1323 | - | - |
+| 0x2D374578 | 1323 | - | `door_t001d09_03` |
 | 0x3997F743 | 1324 | Checks if the story scene mv_photo102/ev50_2640 has been seen. | `ev50_2640` |
-| 0x6E5ED0A9 | 1325 | Checks if you have slept to the next morning during the Bear Boy questline. | - |
-| 0xF7578113 | 1326 | Checks if you have slept to the next morning during the Hangout Havoc questline. | - |
-| 0x8050B185 | 1327 | Checks if you have slept to the next morning during the Treasure Hunters questline. | - |
-| 0x1E342426 | 1328 | Checks if you have slept to the next morning during the Secret Base questline. | - |
-| 0x693314B0 | 1329 | Checks if you have slept to the next morning during the Ghost Club questline. | - |
-| 0xF03A450A | 1330 | Checks if you have slept to the next morning during the Independent Study questline. | - |
-| 0x873D759C | 1331 | - | - |
-| 0x1782680D | 1332 | Checks if you have slept to the next morning during the Makeover Takeover questline. | - |
-| 0x6085589B | 1333 | Appears to be an unused ingame day reset checker for the Makeover Takeover questline. | - |
-| 0x0042D17E (0x42D17E) | 1334 | Checks if you have slept to the next morning during the Springdale Star questline | - |
-| 0x7745E1E8 | 1335 | Appears to be an unused ingame day reset checker for the Catchy Fandom questline. | - |
-| 0xEE4CB052 | 1336 | Appears to be an unused ingame day reset checker for the Catchy Fandom questline. | - |
-| 0x994B80C4 | 1337 | - | - |
-| 0x072F1567 (0x72F1567) | 1338 | - | - |
-| 0xBC44EB18 | 1339 | Checks if the password ST0P0NR3D! has been entered. | - |
+| 0x6E5ED0A9 | 1325 | Checks if you have slept to the next morning during the Bear Boy questline. | `flg_quest_npc_reset_01` |
+| 0xF7578113 | 1326 | Checks if you have slept to the next morning during the Hangout Havoc questline. | `flg_quest_npc_reset_02` |
+| 0x8050B185 | 1327 | Checks if you have slept to the next morning during the Treasure Hunters questline. | `flg_quest_npc_reset_03` |
+| 0x1E342426 | 1328 | Checks if you have slept to the next morning during the Secret Base questline. | `flg_quest_npc_reset_04` |
+| 0x693314B0 | 1329 | Checks if you have slept to the next morning during the Ghost Club questline. | `flg_quest_npc_reset_05` |
+| 0xF03A450A | 1330 | Checks if you have slept to the next morning during the Independent Study questline. | `flg_quest_npc_reset_06` |
+| 0x873D759C | 1331 | Checks if Quest NPCs stay in place after completing Gourmet Grand Prix. | `flg_quest_npc_reset_07` |
+| 0x1782680D | 1332 | Checks if you have slept to the next morning during the Makeover Takeover questline. | `flg_quest_npc_reset_08` |
+| 0x6085589B | 1333 | Checks if you have slept to the next morning during the Makeover Takeover questline. | `flg_quest_npc_reset_09` |
+| 0x0042D17E (0x42D17E) | 1334 | Checks if you have slept to the next morning during the Springdale Star questline | `flg_quest_npc_reset_10` |
+| 0x7745E1E8 | 1335 | Checks if Quest NPCs stay in place after completing A Card-Carrying Liar. | `flg_quest_npc_reset_11` |
+| 0xEE4CB052 | 1336 | Checks if Quest NPCs stay in place after completing A Card-Carrying Liar. | `flg_quest_npc_reset_12` |
+| 0x994B80C4 | 1337 | - | `flg_quest_npc_reset_13` |
+| 0x072F1567 (0x72F1567) | 1338 | Checks if Quest NPCs stay in place after completing Little Grandma's Helper. | `flg_quest_npc_reset_14` |
+| 0xBC44EB18 | 1339 | Checks if the password ST0P0NR3D! has been entered. | `pass_colb_star5_07` |
 | 0x7FDBA6D3 | 1340 | - | - |
 | 0x0943CAFB (0x943CAFB) | 1341 | - | - |
 | 0xB98DE4CE | 1342 | Checks if the story scene ev70_8110 has been seen. | `ev70_8110` |
@@ -1373,44 +1373,44 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x71DB7982 | 1358 | - | `t104i35` |
 | 0x81A3EDF6 | 1359 | - | `t104i23` |
 | 0x32B75C2A | 1360 | - | `t107g00` |
-| 0x2CFBF689 | 1361 | Checks if the password C@PSUL3GET has been entered. | - |
+| 0x2CFBF689 | 1361 | Checks if the password C@PSUL3GET has been entered. | `pass_colb_star5_08` |
 | 0x9FE63E22 | 1362 | Checks if the password NY@ND3RFUL has been entered. | `pass_colb_10` |
 | 0xE8E10EB4 | 1363 | Checks if the password SP@RKL1NG! has been entered. | `pass_colb_11` |
 | 0x71E85F0E | 1364 | Checks if the password GL1TZYGL@M has been entered. | `pass_colb_12` |
 | 0x29008C38 | 1365 | Checks if Hungorge has been fused. (Applies to normal and Type Rare forms) | `combine_66` |
-| 0x7C2C3E18 | 1366 | - | - |
-| 0xE5256FA2 | 1367 | - | - |
-| 0x414C17A8 | 1368 | - | - |
-| 0xD8454612 | 1369 | - | - |
-| 0xF36CCBB8 | 1370 | - | - |
-| 0xCE0CE208 | 1371 | - | - |
-| 0x89AC98D8 | 1372 | - | - |
-| 0x10A5C962 | 1373 | - | - |
-| 0x67A2F9F4 | 1374 | - | - |
-| 0xF9C66C57 | 1375 | - | - |
-| 0xB4CCB168 | 1376 | - | - |
-| 0x2DC5E0D2 | 1377 | - | - |
-| 0x369C26B9 | 1378 | - | - |
-| 0x0BFC0F09 (0xBFC0F09) | 1379 | - | - |
-| 0xCDB0BEDD | 1380 | - | - |
-| 0xB770EDBD | 1381 | - | - |
-| 0x2E79BC07 | 1382 | - | - |
-| 0x597E8C91 | 1383 | - | - |
-| 0x8A10C40D | 1384 | - | - |
-| 0x131995B7 | 1385 | - | - |
-| 0x641EA521 | 1386 | - | - |
-| 0x055031AD (0x55031AD) | 1387 | - | - |
-| 0x9C596017 | 1388 | - | - |
-| 0xEB5E5081 | 1389 | - | - |
-| 0xFDC0F51C | 1390 | - | - |
-| 0x0C84B6A3 (0xC84B6A3) | 1391 | - | - |
-| 0xBEA46AB3 | 1392 | - | - |
-| 0x4634AE02 | 1393 | - | - |
-| 0xC7D86506 | 1394 | - | - |
-| 0x75F8B916 | 1395 | - | - |
-| 0x8D687DA7 | 1396 | - | - |
-| 0xE7BD7C0E | 1397 | - | - |
-| 0xDADD55BE | 1398 | - | - |
+| 0x7C2C3E18 | 1366 | - | `btl_ysp_020_01` |
+| 0xE5256FA2 | 1367 | - | `btl_ysp_020_02` |
+| 0x414C17A8 | 1368 | - | `btl_ysp_030_01` |
+| 0xD8454612 | 1369 | - | `btl_ysp_030_02` |
+| 0xF36CCBB8 | 1370 | - | `btl_ysp_040_01` |
+| 0xCE0CE208 | 1371 | - | `btl_ysp_050_01` |
+| 0x89AC98D8 | 1372 | - | `btl_ysp_060_01` |
+| 0x10A5C962 | 1373 | - | `btl_ysp_060_02` |
+| 0x67A2F9F4 | 1374 | - | `btl_ysp_060_03` |
+| 0xF9C66C57 | 1375 | - | `btl_ysp_060_04` |
+| 0xB4CCB168 | 1376 | - | `btl_ysp_070_01` |
+| 0x2DC5E0D2 | 1377 | - | `btl_ysp_070_02` |
+| 0x369C26B9 | 1378 | - | `btl_ysp_080_01` |
+| 0x0BFC0F09 (0xBFC0F09) | 1379 | - | `btl_ysp_090_01` |
+| 0xCDB0BEDD | 1380 | - | `btl_ysp_100_01` |
+| 0xB770EDBD | 1381 | - | `btl_ysp_120_01` |
+| 0x2E79BC07 | 1382 | - | `btl_ysp_120_02` |
+| 0x597E8C91 | 1383 | - | `btl_ysp_120_03` |
+| 0x8A10C40D | 1384 | - | `btl_ysp_130_01` |
+| 0x131995B7 | 1385 | - | `btl_ysp_130_02` |
+| 0x641EA521 | 1386 | - | `btl_ysp_130_03` |
+| 0x055031AD (0x55031AD) | 1387 | - | `btl_ysp_150_01` |
+| 0x9C596017 | 1388 | - | `btl_ysp_150_02` |
+| 0xEB5E5081 | 1389 | - | `btl_ysp_150_03` |
+| 0xFDC0F51C | 1390 | - | `btl_ysp_180_01` |
+| 0x0C84B6A3 (0xC84B6A3) | 1391 | - | `btl_ysp_230_01` |
+| 0xBEA46AB3 | 1392 | - | `btl_ysp_240_01` |
+| 0x4634AE02 | 1393 | - | `btl_ysp_290_01` |
+| 0xC7D86506 | 1394 | - | `btl_ysp_330_01` |
+| 0x75F8B916 | 1395 | - | `btl_ysp_340_01` |
+| 0x8D687DA7 | 1396 | - | `btl_ysp_390_01` |
+| 0xE7BD7C0E | 1397 | - | `btl_ysp_420_01` |
+| 0xDADD55BE | 1398 | - | `btl_ysp_430_01` |
 | 0x0EEF3065 (0xEEF3065) | 1399 | - | `flg_qs0122_08` |
 | 0xE7A51C84 | 1400 | Checks if the bonus quest scene mv_photo17/yw2_evec_0100 has been seen. | `yw2_evec_0100` |
 | 0xE5E3A2DD | 1401 | Checks if the bonus quest scene mv_photo20/yw2_evec_0200 has been seen. | `yw2_evec_0200` |
@@ -1516,7 +1516,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xC27065E9 | 1501 | Checks if Pandanoko has been sent to someone else via StreetPass. | `passcomm_ex_send` |
 | 0x3CDB0D89 | 1502 | Checks if Pandanoko has been received via StreetPass. | `passcomm_ex_recv` |
 | 0xEB87E5AB | 1503 | Checks if you have registered for StreetPass. | `passcomm_regist` |
-| 0x5BFCC61F | 1504 | Checks if the password RUCH1CK3N? has been entered. | - |
+| 0x5BFCC61F | 1504 | Checks if the password RUCH1CK3N? has been entered. | `pass_colb_star5_09` |
 | 0x278F7E9D | 1505 | Checks if a Yo-kai has appeared in Room 101. | `appear_sasurai_npc00` |
 | 0x50884E0B | 1506 | Checks if a Yo-kai has appeared in Room 102. | `appear_sasurai_npc01` |
 | 0xC9811FB1 | 1507 | Checks if a Yo-kai has appeared in Room 103. | `appear_sasurai_npc02` |
@@ -1526,7 +1526,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xCEECDBA8 | 1511 | Checks if a Yo-kai has appeared in Room 202. | `appear_sasurai_npc06` |
 | 0xB9EBEB3E | 1512 | Checks if a Yo-kai has appeared in Room 203. | `appear_sasurai_npc07` |
 | 0x2954F6AF | 1513 | Checks if a Yo-kai has appeared in Room 204. | `appear_sasurai_npc08` |
-| 0x3B3B4FFA | 1514 | Checks if the password BUCH1NY@N! has been entered. | - |
+| 0x3B3B4FFA | 1514 | Checks if the password BUCH1NY@N! has been entered. | `pass_colb_star5_10` |
 | 0xD7400A83 | 1515 | - | - |
 | 0x3187334A | 1516 | - | - |
 | 0x8F67980F | 1517 | - | - |
@@ -1549,8 +1549,8 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xEAFA9FA0 | 1534 | Checks if the Sparking Soul has been made. | `combine_soul_011` |
 | 0x73F3CE1A | 1535 | Checks if the Spacedust Soul has been made. | `combine_soul_012` |
 | 0x04F4FE8C (0x4F4FE8C) | 1536 | Checks if the Subzero Soul has been made. | `combine_soul_013` |
-| 0x4C3C7F6C | 1537 | Checks if the password W1K1BUTL3R has been entered. | - |
-| 0xD5352ED6 | 1538 | Checks if the password W0LF1TD0WN has been entered. | - |
+| 0x4C3C7F6C | 1537 | Checks if the password W1K1BUTL3R has been entered. | `pass_colb_star5_11` |
+| 0xD5352ED6 | 1538 | Checks if the password W0LF1TD0WN has been entered. | `pass_colb_star5_12` |
 | 0x6FFD3FD4 | 1539 | - | `yspot_find_183` |
 | 0xF199AA77 | 1540 | - | `yspot_find_184` |
 | 0x869E9AE1 | 1541 | - | `yspot_find_185` |
@@ -2008,81 +2008,81 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x8411BFA3 | 1993 | - | - |
 | 0xA8457222 | 1994 | - | `eraberu_use_ex` |
 | 0xCF1DBA9B | 1995 | - | `eraberu_use_ex2` |
-| 0xD929B64E | 1996 | - | - |
-| 0xE8C1ACD3 | 1997 | - | - |
+| 0xD929B64E | 1996 | - | `wanted01_1_new` |
+| 0xE8C1ACD3 | 1997 | - | `wanted02_1_new` |
 | 0x28531D51 | 1998 | - | `ev71_2530` |
-| 0x4EB6A767 | 1999 | - | - |
+| 0x4EB6A767 | 1999 | - | `wanted03_1_new` |
 | 0x67128B96 | 2000 | - | `ev71_2540` |
 | 0x7E09BAD7 | 2001 | - | `ev71_2550` |
-| 0x8B1199E9 | 2002 | - | - |
-| 0x2D66925D | 2003 | - | - |
-| 0x1C8E88C0 | 2004 | - | - |
-| 0xBAF98374 | 2005 | - | - |
-| 0x4CB1F39D | 2006 | - | - |
-| 0xEAC6F829 | 2007 | - | - |
-| 0xB3F4BD64 | 2008 | - | - |
-| 0x1583B6D0 | 2009 | - | - |
-| 0x246BAC4D | 2010 | - | - |
-| 0x821CA7F9 | 2011 | - | - |
-| 0x47BB9977 | 2012 | - | - |
-| 0xE1CC92C3 | 2013 | - | - |
-| 0xD024885E | 2014 | - | - |
-| 0x765383EA | 2015 | - | - |
-| 0x801BF303 | 2016 | - | - |
-| 0x266CF8B7 | 2017 | - | - |
-| 0x3D7BBA87 | 2018 | - | - |
-| 0x9B0CB133 | 2019 | - | - |
-| 0xAAE4ABAE | 2020 | - | - |
-| 0x0C93A01A (0xC93A01A) | 2021 | - | - |
-| 0xC9349E94 | 2022 | - | - |
-| 0x6F439520 | 2023 | - | - |
-| 0x5EAB8FBD | 2024 | - | - |
-| 0xF8DC8409 | 2025 | - | - |
-| 0x0E94F4E0 (0xE94F4E0) | 2026 | - | - |
-| 0xA8E3FF54 | 2027 | - | - |
-| 0xF1D1BA19 | 2028 | - | - |
-| 0x57A6B1AD | 2029 | - | - |
-| 0x664EAB30 | 2030 | - | - |
-| 0xC039A084 | 2031 | - | - |
-| 0x059E9E0A (0x59E9E0A) | 2032 | - | - |
-| 0xA3E995BE | 2033 | - | - |
-| 0x92018F23 | 2034 | - | - |
-| 0x34768497 | 2035 | - | - |
-| 0xC23EF47E | 2036 | - | - |
-| 0x6449FFCA | 2037 | - | - |
-| 0xFB14B300 | 2038 | - | - |
-| 0x5D63B8B4 | 2039 | - | - |
-| 0x6C8BA229 | 2040 | - | - |
-| 0xCAFCA99D | 2041 | - | - |
-| 0x0F5B9713 (0xF5B9713) | 2042 | - | - |
-| 0xA92C9CA7 | 2043 | - | - |
-| 0x98C4863A | 2044 | - | - |
-| 0x3EB38D8E | 2045 | - | - |
-| 0xC8FBFD67 | 2046 | - | - |
-| 0x6E8CF6D3 | 2047 | - | - |
-| 0x37BEB39E | 2048 | - | - |
-| 0x91C9B82A | 2049 | - | - |
-| 0xA021A2B7 | 2050 | - | - |
-| 0xFD59F9A4 | 2051 | - | - |
-| 0x5223CC00 | 2052 | - | - |
-| 0x001BE3A7 (0x1BE3A7) | 2053 | - | - |
-| 0xC7BB89D3 | 2054 | - | - |
-| 0xED44D17E | 2055 | - | - |
-| 0x28E3EFF0 | 2056 | - | - |
-| 0xEF438584 | 2057 | - | - |
-| 0x8799DA54 | 2058 | - | - |
-| 0x73D6FE47 | 2059 | - | - |
-| 0x1AC3C264 | 2060 | - | - |
-| 0x48FBEDC3 | 2061 | - | - |
-| 0x8F5B87B7 | 2062 | - | - |
-| 0xE781D867 | 2063 | - | - |
-| 0x6F43E5B0 | 2064 | - | - |
-| 0x3D7BCA17 | 2065 | - | - |
-| 0xFADBA063 | 2066 | - | - |
-| 0x1583C640 | 2067 | - | - |
-| 0xD223AC34 | 2068 | - | - |
-| 0xBAF9F3E4 | 2069 | - | - |
-| 0xB23BAE07 | 2070 | - | - |
+| 0x8B1199E9 | 2002 | - | `wanted04_1_new` |
+| 0x2D66925D | 2003 | - | `wanted05_1_new` |
+| 0x1C8E88C0 | 2004 | - | `wanted06_1_new` |
+| 0xBAF98374 | 2005 | - | `wanted07_1_new` |
+| 0x4CB1F39D | 2006 | - | `wanted08_1_new` |
+| 0xEAC6F829 | 2007 | - | `wanted09_1_new` |
+| 0xB3F4BD64 | 2008 | - | `wanted10_1_new` |
+| 0x1583B6D0 | 2009 | - | `wanted11_1_new` |
+| 0x246BAC4D | 2010 | - | `wanted12_1_new` |
+| 0x821CA7F9 | 2011 | - | `wanted13_1_new` |
+| 0x47BB9977 | 2012 | - | `wanted14_1_new` |
+| 0xE1CC92C3 | 2013 | - | `wanted15_1_new` |
+| 0xD024885E | 2014 | - | `wanted16_1_new` |
+| 0x765383EA | 2015 | - | `wanted17_1_new` |
+| 0x801BF303 | 2016 | - | `wanted18_1_new` |
+| 0x266CF8B7 | 2017 | - | `wanted19_1_new` |
+| 0x3D7BBA87 | 2018 | - | `wanted20_1_new` |
+| 0x9B0CB133 | 2019 | - | `wanted21_1_new` |
+| 0xAAE4ABAE | 2020 | - | `wanted22_1_new` |
+| 0x0C93A01A (0xC93A01A) | 2021 | - | `wanted23_1_new` |
+| 0xC9349E94 | 2022 | - | `wanted24_1_new` |
+| 0x6F439520 | 2023 | - | `wanted25_1_new` |
+| 0x5EAB8FBD | 2024 | - | `wanted26_1_new` |
+| 0xF8DC8409 | 2025 | - | `wanted27_1_new` |
+| 0x0E94F4E0 (0xE94F4E0) | 2026 | - | `wanted28_1_new` |
+| 0xA8E3FF54 | 2027 | - | `wanted29_1_new` |
+| 0xF1D1BA19 | 2028 | - | `wanted30_1_new` |
+| 0x57A6B1AD | 2029 | - | `wanted31_1_new` |
+| 0x664EAB30 | 2030 | - | `wanted32_1_new` |
+| 0xC039A084 | 2031 | - | `wanted33_1_new` |
+| 0x059E9E0A (0x59E9E0A) | 2032 | - | `wanted34_1_new` |
+| 0xA3E995BE | 2033 | - | `wanted35_1_new` |
+| 0x92018F23 | 2034 | - | `wanted36_1_new` |
+| 0x34768497 | 2035 | - | `wanted37_1_new` |
+| 0xC23EF47E | 2036 | - | `wanted38_1_new` |
+| 0x6449FFCA | 2037 | - | `wanted39_1_new` |
+| 0xFB14B300 | 2038 | - | `wanted40_1_new` |
+| 0x5D63B8B4 | 2039 | - | `wanted41_1_new` |
+| 0x6C8BA229 | 2040 | - | `wanted42_1_new` |
+| 0xCAFCA99D | 2041 | - | `wanted43_1_new` |
+| 0x0F5B9713 (0xF5B9713) | 2042 | - | `wanted44_1_new` |
+| 0xA92C9CA7 | 2043 | - | `wanted45_1_new` |
+| 0x98C4863A | 2044 | - | `wanted46_1_new` |
+| 0x3EB38D8E | 2045 | - | `wanted47_1_new` |
+| 0xC8FBFD67 | 2046 | - | `wanted48_1_new` |
+| 0x6E8CF6D3 | 2047 | - | `wanted49_1_new` |
+| 0x37BEB39E | 2048 | - | `wanted50_1_new` |
+| 0x91C9B82A | 2049 | - | `wanted51_1_new` |
+| 0xA021A2B7 | 2050 | - | `wanted52_1_new` |
+| 0xFD59F9A4 | 2051 | - | `wanted07_2_new` |
+| 0x5223CC00 | 2052 | - | `wanted11_2_new` |
+| 0x001BE3A7 (0x1BE3A7) | 2053 | - | `wanted14_2_new` |
+| 0xC7BB89D3 | 2054 | - | `wanted18_2_new` |
+| 0xED44D17E | 2055 | - | `wanted22_2_new` |
+| 0x28E3EFF0 | 2056 | - | `wanted25_2_new` |
+| 0xEF438584 | 2057 | - | `wanted29_2_new` |
+| 0x8799DA54 | 2058 | - | `wanted33_2_new` |
+| 0x73D6FE47 | 2059 | - | `wanted37_2_new` |
+| 0x1AC3C264 | 2060 | - | `wanted41_2_new` |
+| 0x48FBEDC3 | 2061 | - | `wanted44_2_new` |
+| 0x8F5B87B7 | 2062 | - | `wanted48_2_new` |
+| 0xE781D867 | 2063 | - | `wanted52_2_new` |
+| 0x6F43E5B0 | 2064 | - | `wanted11_3_new` |
+| 0x3D7BCA17 | 2065 | - | `wanted14_3_new` |
+| 0xFADBA063 | 2066 | - | `wanted18_3_new` |
+| 0x1583C640 | 2067 | - | `wanted25_3_new` |
+| 0xD223AC34 | 2068 | - | `wanted29_3_new` |
+| 0xBAF9F3E4 | 2069 | - | `wanted33_3_new` |
+| 0xB23BAE07 | 2070 | - | `wanted48_3_new` |
 | 0xCE2CD4FD | 2071 | - | - |
 | 0x63036BF8 | 2072 | Checks if you've gotten the reward for that week's Yo-criminal. | `week_get_wanted_reward` |
 | 0xFB24CBF6 | 2073 | - | `wanted_complete` |
@@ -2191,14 +2191,14 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xFC551703 | 2176 | Checks if the story scene ev51_8100 has been seen. | `ev51_8100` |
 | 0x501BCF22 | 2177 | - | - |
 | 0xC9129E98 | 2178 | - | - |
-| 0x7C006073 | 2179 | - | - |
-| 0xEC83FF55 | 2180 | - | - |
-| 0xAA654A00 | 2181 | - | - |
-| 0x863F4960 | 2182 | - | - |
-| 0xD7CD3CCD | 2183 | - | - |
-| 0xF2A42713 | 2184 | - | - |
-| 0x5131AE05 | 2185 | Has spoken to Dimmy (Secrecy; Bony Spirits) in Yo-kai World - Liar Mountain | - |
-| 0xD16562A1 | 2186 | - | - |
+| 0x7C006073 | 2179 | - | `flg_t101g00_npc_038_01` |
+| 0xEC83FF55 | 2180 | - | `flg_t101g00_npc_067_01` |
+| 0xAA654A00 | 2181 | - | `flg_t101i53_c347000_01` |
+| 0x863F4960 | 2182 | - | `flg_t100s01_npc_006_01` |
+| 0xD7CD3CCD | 2183 | - | `flg_t100s15_npc_002_01` |
+| 0xF2A42713 | 2184 | - | `flg_t100s20_npc_002_01` |
+| 0x5131AE05 | 2185 | Has spoken to Dimmy (Secrecy; Bony Spirits) in Yo-kai World - Liar Mountain | `flg_t001d43_y197000_01_01` |
+| 0xD16562A1 | 2186 | - | `flg_bit_c389000` |
 | 0xD296EFB1 | 2187 | - | - |
 | 0x3F811D6A | 2188 | - | `title_reward_relese02` |
 | 0x48862DFC | 2189 | - | `title_reward_relese03` |
@@ -2294,18 +2294,18 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x6F7C1186 | 2279 | - | - |
 | 0x187B2110 | 2280 | - | - |
 | 0x817270AA | 2281 | - | - |
-| 0x97C0A8DB | 2282 | Yo-kai Advisory Active (Weather Event; Overrided by the Warning flag) | - |
-| 0x0EC9F961 (0xEC9F961) | 2283 | Yo-kai Warning Active (Weather Event; Overrides the Warning flag) | - |
-| 0x79CEC9F7 | 2284 | Tripping Advisory Active (Weather Event) | - |
-| 0xE7AA5C54 | 2285 | Bugs: Swarming! Active (Weather Event) | - |
-| 0x90AD6CC2 | 2286 | Fish: Good fishing! Active (Weather Event) | - |
-| 0xE8A2453B | 2287 | - | - |
+| 0x97C0A8DB | 2282 | Yo-kai Advisory Active (Weather Event; Overrided by the Warning flag) | `pres_forecast01` |
+| 0x0EC9F961 (0xEC9F961) | 2283 | Yo-kai Warning Active (Weather Event; Overrides the Warning flag) | `pres_forecast02` |
+| 0x79CEC9F7 | 2284 | Tripping Advisory Active (Weather Event) | `pres_forecast03` |
+| 0xE7AA5C54 | 2285 | Bugs: Swarming! Active (Weather Event) | `pres_forecast04` |
+| 0x90AD6CC2 | 2286 | Fish: Good fishing! Active (Weather Event) | `pres_forecast05` |
+| 0xE8A2453B | 2287 | - | `flg_makie_first` |
 | 0x8B10A06F | 2288 | - | `day_flg_makie` |
-| 0xED6921E4 | 2289 | - | - |
-| 0x7460705E | 2290 | - | - |
-| 0x036740C8 (0x36740C8) | 2291 | - | - |
-| 0x9D03D56B | 2292 | - | - |
-| 0xEA04E5FD | 2293 | - | - |
+| 0xED6921E4 | 2289 | Yo-kai Advisory, Past era | `past_forecast01` |
+| 0x7460705E | 2290 | Yo-kai Warning, Past era | `past_forecast02` |
+| 0x036740C8 (0x36740C8) | 2291 | Tripping Advisory, Past era | `past_forecast03` |
+| 0x9D03D56B | 2292 | Bugs: Swarming! Past era | `past_forecast04` |
+| 0xEA04E5FD | 2293 | Fish: Good fishing! Past era | `past_forecast05` |
 | 0x5B35D2E5 | 2294 | - | - |
 | 0x422EE3A4 | 2295 | - | - |
 | 0x6788DA97 | 2296 | - | - |
@@ -2383,61 +2383,61 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x2A226C71 | 2368 | - | `mission33` |
 | 0xB446F9D2 | 2369 | - | `mission34` |
 | 0xC341C944 | 2370 | - | `mission35` |
-| 0x655BC91E | 2371 | - | - |
-| 0x22FBB3CE | 2372 | - | - |
-| 0x1F9B9A7E | 2373 | - | - |
-| 0xADBB466E | 2374 | - | - |
-| 0x90DB6FDE | 2375 | - | - |
-| 0xD77B150E | 2376 | - | - |
-| 0xEA1B3CBE | 2377 | - | - |
-| 0x684BAB6F | 2378 | - | - |
-| 0x552B82DF | 2379 | - | - |
-| 0x9367330B | 2380 | - | - |
-| 0xEC660928 | 2381 | - | - |
-| 0xABC673F8 | 2382 | - | - |
-| 0x96A65A48 | 2383 | - | - |
-| 0x24868658 | 2384 | - | - |
-| 0x19E6AFE8 | 2385 | - | - |
-| 0x5E46D538 | 2386 | - | - |
-| 0x6326FC88 | 2387 | - | - |
-| 0xE1766B59 | 2388 | - | - |
-| 0xDC1642E9 | 2389 | - | - |
-| 0x1A5AF33D | 2390 | - | - |
-| 0x349B063A | 2391 | - | - |
-| 0x733B7CEA | 2392 | - | - |
-| 0x4E5B555A | 2393 | - | - |
-| 0xFC7B894A | 2394 | - | - |
-| 0xC11BA0FA | 2395 | - | - |
-| 0x86BBDA2A | 2396 | - | - |
-| 0xBBDBF39A | 2397 | - | - |
-| 0x398B644B | 2398 | - | - |
-| 0x04EB4DFB (0x4EB4DFB) | 2399 | - | - |
-| 0xC2A7FC2F | 2400 | - | - |
-| 0xFFC7D59F | 2401 | - | - |
-| 0xB867AF4F | 2402 | - | - |
-| 0x850786FF | 2403 | - | - |
-| 0x37275AEF | 2404 | - | - |
-| 0x0A47735F (0xA47735F) | 2405 | - | - |
-| 0x4DE7098F | 2406 | - | - |
-| 0x7087203F | 2407 | - | - |
-| 0xF2D7B7EE | 2408 | - | - |
-| 0xCFB79E5E | 2409 | - | - |
-| 0x44338E81 | 2410 | - | - |
-| 0x7953A731 | 2411 | - | - |
-| 0x3EF3DDE1 | 2412 | - | - |
-| 0x0393F451 (0x393F451) | 2413 | - | - |
-| 0xB1B32841 | 2414 | - | - |
-| 0x8CD301F1 | 2415 | - | - |
-| 0xCB737B21 | 2416 | - | - |
-| 0xF6135291 | 2417 | - | - |
-| 0x7443C540 | 2418 | - | - |
-| 0x4923ECF0 | 2419 | - | - |
-| 0x8F6F5D24 | 2420 | - | - |
-| 0xB20F7494 | 2421 | - | - |
-| 0xF5AF0E44 | 2422 | - | - |
-| 0xC8CF27F4 | 2423 | - | - |
-| 0x7AEFFBE4 | 2424 | - | - |
-| 0x478FD254 | 2425 | - | - |
+| 0x655BC91E | 2371 | - | `tournament01_new` |
+| 0x22FBB3CE | 2372 | - | `tournament02_new` |
+| 0x1F9B9A7E | 2373 | - | `tournament03_new` |
+| 0xADBB466E | 2374 | - | `tournament04_new` |
+| 0x90DB6FDE | 2375 | - | `tournament05_new` |
+| 0xD77B150E | 2376 | - | `tournament06_new` |
+| 0xEA1B3CBE | 2377 | - | `tournament07_new` |
+| 0x684BAB6F | 2378 | - | `tournament08_new` |
+| 0x552B82DF | 2379 | - | `tournament09_new` |
+| 0x9367330B | 2380 | - | `tournament10_new` |
+| 0xEC660928 | 2381 | - | `bossrush01_new` |
+| 0xABC673F8 | 2382 | - | `bossrush02_new` |
+| 0x96A65A48 | 2383 | - | `bossrush03_new` |
+| 0x24868658 | 2384 | - | `bossrush04_new` |
+| 0x19E6AFE8 | 2385 | - | `bossrush05_new` |
+| 0x5E46D538 | 2386 | - | `bossrush06_new` |
+| 0x6326FC88 | 2387 | - | `bossrush07_new` |
+| 0xE1766B59 | 2388 | - | `bossrush08_new` |
+| 0xDC1642E9 | 2389 | - | `bossrush09_new` |
+| 0x1A5AF33D | 2390 | - | `bossrush10_new` |
+| 0x349B063A | 2391 | - | `mission01_new` |
+| 0x733B7CEA | 2392 | - | `mission02_new` |
+| 0x4E5B555A | 2393 | - | `mission03_new` |
+| 0xFC7B894A | 2394 | - | `mission04_new` |
+| 0xC11BA0FA | 2395 | - | `mission05_new` |
+| 0x86BBDA2A | 2396 | - | `mission06_new` |
+| 0xBBDBF39A | 2397 | - | `mission07_new` |
+| 0x398B644B | 2398 | - | `mission08_new` |
+| 0x04EB4DFB (0x4EB4DFB) | 2399 | - | `mission09_new` |
+| 0xC2A7FC2F | 2400 | - | `mission10_new` |
+| 0xFFC7D59F | 2401 | - | `mission11_new` |
+| 0xB867AF4F | 2402 | - | `mission12_new` |
+| 0x850786FF | 2403 | - | `mission13_new` |
+| 0x37275AEF | 2404 | - | `mission14_new` |
+| 0x0A47735F (0xA47735F) | 2405 | - | `mission15_new` |
+| 0x4DE7098F | 2406 | - | `mission16_new` |
+| 0x7087203F | 2407 | - | `mission17_new` |
+| 0xF2D7B7EE | 2408 | - | `mission18_new` |
+| 0xCFB79E5E | 2409 | - | `mission19_new` |
+| 0x44338E81 | 2410 | - | `mission20_new` |
+| 0x7953A731 | 2411 | - | `mission21_new` |
+| 0x3EF3DDE1 | 2412 | - | `mission22_new` |
+| 0x0393F451 (0x393F451) | 2413 | - | `mission23_new` |
+| 0xB1B32841 | 2414 | - | `mission24_new` |
+| 0x8CD301F1 | 2415 | - | `mission25_new` |
+| 0xCB737B21 | 2416 | - | `mission26_new` |
+| 0xF6135291 | 2417 | - | `mission27_new` |
+| 0x7443C540 | 2418 | - | `mission28_new` |
+| 0x4923ECF0 | 2419 | - | `mission29_new` |
+| 0x8F6F5D24 | 2420 | - | `mission30_new` |
+| 0xB20F7494 | 2421 | - | `mission31_new` |
+| 0xF5AF0E44 | 2422 | - | `mission32_new` |
+| 0xC8CF27F4 | 2423 | - | `mission33_new` |
+| 0x7AEFFBE4 | 2424 | - | `mission34_new` |
+| 0x478FD254 | 2425 | - | `mission35_new` |
 | 0x4562A041 | 2426 | Checks if the story scene ev11_1220 has been seen. | `ev11_1220` |
 | 0x5C799100 | 2427 | Checks if the story scene ev11_1230 has been seen. | `ev11_1230` |
 | 0x133807C7 | 2428 | Checks if the story scene ev11_1240 has been seen. | `ev11_1240` |
@@ -2463,8 +2463,8 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x5A7E1E58 | 2448 | - | `eraberu_add_ex` |
 | 0x7F3F19D5 | 2449 | - | `eraberu_add_ex2` |
 | 0x0D6F7563 (0xD6F7563) | 2450 | - | - |
-| 0xC82B69C1 | 2451 | - | - |
-| 0x5122387B | 2452 | - | - |
+| 0xC82B69C1 | 2451 | - | `flg_y191010_first_01` |
+| 0x5122387B | 2452 | - | `flg_y191010_first_02` |
 | 0x4F4C0918 | 2453 | Neighfarious End Flag. The exact purpose is unknown. | `flg_y191010_end` |
 | 0x90FFEE66 | 2454 | Checks if you have met Hovernyan. | `flg_y236000_first` |
 | 0x2B8A17F0 | 2455 | Checks if you have met Darknyan. | `flg_y342000_first` |
@@ -2516,7 +2516,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x2882A63D | 2501 | - | - |
 | 0xE6392FD7 | 2502 | - | - |
 | 0x404E2463 | 2503 | Checks if you have unlocked Groovalicious in the Friends/Contacts app. | - |
-| 0xB2E1EF95 | 2504 | - | - |
+| 0xB2E1EF95 | 2504 | - | `flg_dinner` |
 | 0x4EF18959 | 2505 | - | - |
 | 0x0112CCBA (0x112CCBA) | 2506 | - | `ev75_0420` |
 | 0x93BD8617 | 2507 | - | - |
@@ -2529,12 +2529,12 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x76F4EDA1 | 2514 | Checks if you have climbed the pole today. | `day_flg_climb_pole` |
 | 0x298C46BA | 2515 | Checks if you have fought Corptain today. | `day_flg_qs0073` |
 | 0x5F4D2E4D | 2516 | - | - |
-| 0xA33047EA | 2517 | - | - |
-| 0x5BBDD171 | 2518 | - | - |
-| 0xE002768C | 2519 | - | - |
-| 0x06C03313 (0x6C03313) | 2520 | - | - |
-| 0xBE7C5476 | 2521 | - | - |
-| 0x758AAEEF | 2522 | - | - |
+| 0xA33047EA | 2517 | - | `flg_t103g00_npc_024_01` |
+| 0x5BBDD171 | 2518 | - | `flg_t105g00_npc_013_01` |
+| 0xE002768C | 2519 | - | `flg_t131g00_npc_005_01` |
+| 0x06C03313 (0x6C03313) | 2520 | - | `flg_t101g00_npc_018_01` |
+| 0xBE7C5476 | 2521 | - | `flg_t101g00_npc_019_01` |
+| 0x758AAEEF | 2522 | - | `flg_t101g00_npc_067_02` |
 | 0x2CEC9DE6 | 2523 | Checks if you have fought Neighfarious today. | `day_flg_y191010` |
 | 0x5510BEB5 | 2524 | - | `day_flg_t121i10_01` |
 | 0xCC19EF0F | 2525 | - | `day_flg_t121i10_02` |
@@ -2600,7 +2600,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x81B5A9FC | 21 | - | `wanted_no` |
 | 0xB5891C2B | 22 | - | `wanted_phase` |
 | 0xA938C2D5 | 23 | The specific number changes which Yo-criminal spawns and where. For example 1-6 makes an Uptown Springdale Yo-criminal appear, 0 makes None. | `wanted_act_no` |
-| 0x9076E662 | 24 | - | - |
+| 0x9076E662 | 24 | - | `gacha_use_max` |
 | 0xAB951AD4 | 25 | First 2 digits of the year section of the Date where the Wanted Yo-criminal leaves. | `wanted_limit_year1` |
 | 0x329C4B6E | 26 | Last 2 digits of the year section of the Date where the Wanted Yo-criminal leaves. | `wanted_limit_year2` |
 | 0x1EF9C219 | 27 | Month section of the Date where the Wanted Yo-criminal leaves. | `wanted_limit_month` |
@@ -2609,7 +2609,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xEC5A92F8 | 30 | - | `wanted_continuum_clear` |
 | 0x0D6B2DF9 (0xD6B2DF9) | 31 | - | - |
 | 0xDE3AEC45 | 32 | Checks how many times the player has changed the system time. | `bad_time_change` |
-| 0x2F508D80 | 33 | - | - |
+| 0x2F508D80 | 33 | - | `gacha_next_count` |
 | 0xC86C09D6 | 34 | - | `quest_t106d45` |
 | 0x870695F5 | 35 | - | `best_record_rank` |
 | 0x18CACF54 | 36 | - | - |
@@ -2637,9 +2637,9 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xC985A65D | 62 | - | `shpN039_03` |
 | 0xE18C4284 | 63 | - | `shpN036_06` |
 | 0xBC694B53 | 64 | - | `nazo_t102g00_02_cnt` |
-| 0xAFD49481 | 65 | - | - |
+| 0xAFD49481 | 65 | - | `trade_count` |
 | 0xD7C5200E | 66 | - | `red_box_count` |
-| 0x677CF8CA | 67 | - | - |
+| 0x677CF8CA | 67 | - | `orge_stage_open` |
 | 0x90091C2B | 68 | - | `weatherScaduleContinueResion` |
 | 0x4463988F | 71 | Positive Karma | `good_boy` |
 | 0x3DDE318A | 72 | Negative Karma | `bad_boy` |
@@ -2648,7 +2648,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xABD3BC2C | 77 | - | - |
 | 0x0CE98A12 (0xCE98A12) | 78 | - | `talk_y152000` |
 | 0xA5CA6888 | 79 | - | `posi_y152000` |
-| 0x9B2A9EC6 | 80 | - | - |
+| 0x9B2A9EC6 | 80 | - | `flg_byte_c389000` |
 | 0x0DF1B999 (0xDF1B999) | 81 | - | - |
 | 0x26B6A60C | 91 | - | `new_yspot_00` |
 | 0x51B1969A | 92 | - | `new_yspot_01` |
@@ -2679,190 +2679,190 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xBE087447 | 119 | - | `cnt_qr0019` |
 | 0xECF99F20 | 120 | - | `cnt_qr0020` |
 | 0x505BAC55 | 128 | - | `tboxp_pop_f_begin` |
-| 0xB454A65C | 129 | - | - |
-| 0x2D5DF7E6 | 130 | - | - |
-| 0x5A5AC770 | 131 | - | - |
-| 0xC43E52D3 | 132 | - | - |
-| 0xB3396245 | 133 | - | - |
-| 0x2A3033FF | 134 | - | - |
-| 0x5D370369 | 135 | - | - |
-| 0xCD881EF8 | 136 | - | - |
-| 0xBA8F2E6E | 137 | - | - |
-| 0xDA48A78B | 138 | - | - |
-| 0xF187721A | 139 | - | - |
-| 0xBC4FD311 | 140 | - | - |
-| 0x6A16300C | 141 | - | - |
-| 0x8DD99A99 | 142 | - | - |
-| 0x14D0CB23 | 143 | - | - |
-| 0x63D7FBB5 | 144 | - | - |
-| 0xFDB36E16 | 145 | - | - |
-| 0x8AB45E80 | 146 | - | - |
-| 0x13BD0F3A | 147 | - | - |
-| 0x64BA3FAC | 148 | - | - |
-| 0xF405223D | 149 | - | - |
-| 0x830212AB | 150 | - | - |
-| 0xE3C59B4E | 151 | - | - |
-| 0xC80A4EDF | 152 | - | - |
-| 0x51031F65 | 153 | - | - |
-| 0x26042FF3 | 154 | - | - |
-| 0x4E9E3C71 | 155 | - | - |
-| 0x85C2EFD4 | 156 | - | - |
-| 0x1CCBBE6E | 157 | - | - |
-| 0x6BCC8EF8 | 158 | - | - |
-| 0x9AA28EDA | 159 | - | - |
-| 0x03ABDF60 (0x3ABDF60) | 160 | - | - |
-| 0x74ACEFF6 | 161 | - | - |
-| 0xEAC87A55 | 162 | - | - |
-| 0x9DCF4AC3 | 163 | - | - |
-| 0x04C61B79 (0x4C61B79) | 164 | - | - |
-| 0x73C12BEF | 165 | - | - |
-| 0xE37E367E | 166 | - | - |
-| 0x947906E8 | 167 | - | - |
-| 0xF4BE8F0D | 168 | - | - |
-| 0x83B9BF9B | 169 | - | - |
-| 0x1AB0EE21 | 170 | - | - |
-| 0x6DB7DEB7 | 171 | - | - |
-| 0xDF715A9C | 172 | - | - |
-| 0x92B9FB97 | 173 | - | - |
-| 0x79065128 | 174 | - | - |
-| 0xE00F0092 | 175 | - | - |
-| 0xFEC3E313 | 176 | - | - |
-| 0x67CAB2A9 | 177 | - | - |
-| 0x10CD823F | 178 | - | - |
-| 0x8EA9179C | 179 | - | - |
-| 0xF9AE270A | 180 | - | - |
-| 0x60A776B0 | 181 | - | - |
-| 0x17A04626 | 182 | - | - |
-| 0x871F5BB7 | 183 | - | - |
-| 0xF0186B21 | 184 | - | - |
-| 0x90DFE2C4 | 185 | - | - |
-| 0xE7D8D252 | 186 | - | - |
-| 0x7ED183E8 | 187 | - | - |
-| 0xBB103755 | 188 | - | - |
-| 0x221966EF | 189 | - | - |
-| 0xF6D8965E | 190 | - | - |
-| 0x20817543 | 191 | - | - |
-| 0xE9B8F750 | 192 | - | - |
-| 0x70B1A6EA | 193 | - | - |
-| 0x07B6967C (0x7B6967C) | 194 | - | - |
-| 0x99D203DF | 195 | - | - |
-| 0xEED53349 | 196 | - | - |
-| 0x77DC62F3 | 197 | - | - |
-| 0x00DB5265 (0xDB5265) | 198 | - | - |
-| 0x90644FF4 | 199 | - | - |
-| 0xE7637F62 | 200 | - | - |
-| 0x87A4F687 | 201 | - | - |
-| 0xF0A3C611 | 202 | - | - |
-| 0x69AA97AB | 203 | - | - |
-| 0xAC6B2316 | 204 | - | - |
-| 0xD035CB95 | 205 | - | - |
-| 0x493C9A2F | 206 | - | - |
-| 0x3E3BAAB9 | 207 | - | - |
-| 0xA05F3F1A | 208 | - | - |
-| 0xD7580F8C | 209 | - | - |
-| 0x4E515E36 | 210 | - | - |
-| 0x39566EA0 | 211 | - | - |
-| 0xA9E97331 | 212 | - | - |
-| 0xDEEE43A7 | 213 | - | - |
-| 0xBE29CA42 | 214 | - | - |
-| 0xC92EFAD4 | 215 | - | - |
-| 0x5027AB6E | 216 | - | - |
-| 0xC74EDFD6 | 217 | - | - |
-| 0x5E478E6C | 218 | - | - |
-| 0x2940BEFA | 219 | - | - |
-| 0xB7242B59 | 220 | - | - |
-| 0xC0231BCF | 221 | - | - |
-| 0x592A4A75 | 222 | - | - |
-| 0x5F631D5F | 223 | - | - |
-| 0xC66A4CE5 | 224 | - | - |
-| 0xB16D7C73 | 225 | - | - |
-| 0x2F09E9D0 | 226 | - | - |
-| 0x580ED946 | 227 | - | - |
-| 0xC10788FC | 228 | - | - |
-| 0xB600B86A | 229 | - | - |
-| 0x26BFA5FB | 230 | - | - |
-| 0x51B8956D | 231 | - | - |
-| 0x317F1C88 | 232 | - | - |
-| 0x46782C1E | 233 | - | - |
-| 0xDF717DA4 | 234 | - | - |
-| 0xA8764D32 | 235 | - | - |
-| 0x1AB0C919 | 236 | - | - |
-| 0x66EE219A | 237 | - | - |
-| 0xFFE77020 | 238 | - | - |
-| 0x88E040B6 | 239 | - | - |
-| 0xF572A227 | 240 | - | - |
-| 0xB8BA032C | 241 | - | - |
-| 0x21B35296 | 242 | - | - |
-| 0xB0A17661 | 243 | - | - |
-| 0x29A827DB | 244 | - | - |
-| 0x5EAF174D | 245 | - | - |
-| 0xC0CB82EE | 246 | - | - |
-| 0xB7CCB278 | 247 | - | - |
-| 0x2EC5E3C2 | 248 | - | - |
-| 0x59C2D354 | 249 | - | - |
-| 0xC97DCEC5 | 250 | - | - |
-| 0xBE7AFE53 | 251 | - | - |
-| 0xDEBD77B6 | 252 | - | - |
-| 0xA9BA4720 | 253 | - | - |
-| 0x30B3169A | 254 | - | - |
-| 0x2DB6C05D | 255 | - | - |
-| 0xB4BF91E7 | 256 | - | - |
-| 0xC3B8A171 | 257 | - | - |
-| 0x5DDC34D2 | 258 | - | - |
-| 0x2ADB0444 | 259 | - | - |
-| 0xB3D255FE | 260 | - | - |
-| 0xC4D56568 | 261 | - | - |
-| 0x546A78F9 | 262 | - | - |
-| 0x236D486F | 263 | - | - |
-| 0x43AAC18A | 264 | - | - |
-| 0x6865141B | 265 | - | - |
-| 0x25ADB510 | 266 | - | - |
-| 0xBCA4E4AA | 267 | - | - |
-| 0x143BFC98 | 268 | - | - |
-| 0x8D32AD22 | 269 | - | - |
-| 0x49D7AD94 | 270 | - | - |
-| 0xD0DEFC2E | 271 | - | - |
-| 0xC6817B5E | 272 | - | - |
-| 0x5F882AE4 | 273 | - | - |
-| 0x288F1A72 | 274 | - | - |
-| 0xB6EB8FD1 | 275 | - | - |
-| 0xC1ECBF47 | 276 | - | - |
-| 0x58E5EEFD | 277 | - | - |
-| 0x2FE2DE6B | 278 | - | - |
-| 0xBF5DC3FA | 279 | - | - |
-| 0xC85AF36C | 280 | - | - |
-| 0xA89D7A89 | 281 | - | - |
-| 0x8352AF18 | 282 | - | - |
-| 0xFF0C479B | 283 | - | - |
-| 0x66051621 | 284 | - | - |
-| 0x62EDB30E | 285 | - | - |
-| 0x2F251205 | 286 | - | - |
-| 0xB4B45013 | 287 | - | - |
-| 0xC49AB8BA | 288 | - | - |
-| 0x895219B1 | 289 | - | - |
-| 0x105B480B | 290 | - | - |
-| 0xAD4F971D | 291 | - | - |
-| 0x017A3DFA (0x17A3DFA) | 292 | - | - |
-| 0x98736C40 | 293 | - | - |
-| 0xEF745CD6 | 294 | - | - |
-| 0x1C7F0D42 | 295 | - | - |
-| 0x85765CF8 | 296 | - | - |
-| 0xEC381F9D | 297 | - | - |
-| 0x75314E27 | 298 | - | - |
-| 0x02367EB1 (0x2367EB1) | 299 | - | - |
-| 0x9C52EB12 | 300 | - | - |
-| 0xD5B52358 | 301 | - | - |
-| 0x4CBC72E2 | 302 | - | - |
-| 0x3BBB4274 | 303 | - | - |
-| 0xA5DFD7D7 | 304 | - | - |
-| 0x38F7013F | 305 | - | - |
-| 0xA1FE5085 | 306 | - | - |
-| 0xD6F96013 | 307 | - | - |
-| 0x489DF5B0 | 308 | - | - |
-| 0x25F23187 | 309 | - | - |
-| 0xBCFB603D | 310 | - | - |
-| 0xCBFC50AB | 311 | - | - |
-| 0x5598C508 | 312 | - | - |
+| 0xB454A65C | 129 | - | `tp_t101g00_b_01` |
+| 0x2D5DF7E6 | 130 | - | `tp_t101g00_b_02` |
+| 0x5A5AC770 | 131 | - | `tp_t101g00_b_03` |
+| 0xC43E52D3 | 132 | - | `tp_t101g00_b_04` |
+| 0xB3396245 | 133 | - | `tp_t101g00_b_05` |
+| 0x2A3033FF | 134 | - | `tp_t101g00_b_06` |
+| 0x5D370369 | 135 | - | `tp_t101g00_b_07` |
+| 0xCD881EF8 | 136 | - | `tp_t101g00_b_08` |
+| 0xBA8F2E6E | 137 | - | `tp_t101g00_b_09` |
+| 0xDA48A78B | 138 | - | `tp_t101g00_b_10` |
+| 0xF187721A | 139 | - | `tp_t101d01_b_01` |
+| 0xBC4FD311 | 140 | - | `tp_t101d03_b_01` |
+| 0x6A16300C | 141 | - | `tp_t101d05_b_01` |
+| 0x8DD99A99 | 142 | - | `tp_t102g00_b_01` |
+| 0x14D0CB23 | 143 | - | `tp_t102g00_b_02` |
+| 0x63D7FBB5 | 144 | - | `tp_t102g00_b_03` |
+| 0xFDB36E16 | 145 | - | `tp_t102g00_b_04` |
+| 0x8AB45E80 | 146 | - | `tp_t102g00_b_05` |
+| 0x13BD0F3A | 147 | - | `tp_t102g00_b_06` |
+| 0x64BA3FAC | 148 | - | `tp_t102g00_b_07` |
+| 0xF405223D | 149 | - | `tp_t102g00_b_08` |
+| 0x830212AB | 150 | - | `tp_t102g00_b_09` |
+| 0xE3C59B4E | 151 | - | `tp_t102g00_b_10` |
+| 0xC80A4EDF | 152 | - | `tp_t102d01_b_01` |
+| 0x51031F65 | 153 | - | `tp_t102d01_b_02` |
+| 0x26042FF3 | 154 | - | `tp_t102d01_b_03` |
+| 0x4E9E3C71 | 155 | - | `tp_t102d02_b_01` |
+| 0x85C2EFD4 | 156 | - | `tp_t102d03_b_01` |
+| 0x1CCBBE6E | 157 | - | `tp_t102d03_b_02` |
+| 0x6BCC8EF8 | 158 | - | `tp_t102d03_b_03` |
+| 0x9AA28EDA | 159 | - | `tp_t103g00_b_01` |
+| 0x03ABDF60 (0x3ABDF60) | 160 | - | `tp_t103g00_b_02` |
+| 0x74ACEFF6 | 161 | - | `tp_t103g00_b_03` |
+| 0xEAC87A55 | 162 | - | `tp_t103g00_b_04` |
+| 0x9DCF4AC3 | 163 | - | `tp_t103g00_b_05` |
+| 0x04C61B79 (0x4C61B79) | 164 | - | `tp_t103g00_b_06` |
+| 0x73C12BEF | 165 | - | `tp_t103g00_b_07` |
+| 0xE37E367E | 166 | - | `tp_t103g00_b_08` |
+| 0x947906E8 | 167 | - | `tp_t103g00_b_09` |
+| 0xF4BE8F0D | 168 | - | `tp_t103g00_b_10` |
+| 0x83B9BF9B | 169 | - | `tp_t103g00_b_11` |
+| 0x1AB0EE21 | 170 | - | `tp_t103g00_b_12` |
+| 0x6DB7DEB7 | 171 | - | `tp_t103g00_b_13` |
+| 0xDF715A9C | 172 | - | `tp_t103d01_b_01` |
+| 0x92B9FB97 | 173 | - | `tp_t103d03_b_01` |
+| 0x79065128 | 174 | - | `tp_t103d11_b_01` |
+| 0xE00F0092 | 175 | - | `tp_t103d11_b_02` |
+| 0xFEC3E313 | 176 | - | `tp_t104g00_b_01` |
+| 0x67CAB2A9 | 177 | - | `tp_t104g00_b_02` |
+| 0x10CD823F | 178 | - | `tp_t104g00_b_03` |
+| 0x8EA9179C | 179 | - | `tp_t104g00_b_04` |
+| 0xF9AE270A | 180 | - | `tp_t104g00_b_05` |
+| 0x60A776B0 | 181 | - | `tp_t104g00_b_06` |
+| 0x17A04626 | 182 | - | `tp_t104g00_b_07` |
+| 0x871F5BB7 | 183 | - | `tp_t104g00_b_08` |
+| 0xF0186B21 | 184 | - | `tp_t104g00_b_09` |
+| 0x90DFE2C4 | 185 | - | `tp_t104g00_b_10` |
+| 0xE7D8D252 | 186 | - | `tp_t104g00_b_11` |
+| 0x7ED183E8 | 187 | - | `tp_t104g00_b_12` |
+| 0xBB103755 | 188 | - | `tp_t104d01_b_01` |
+| 0x221966EF | 189 | - | `tp_t104d01_b_02` |
+| 0xF6D8965E | 190 | - | `tp_t104d03_b_01` |
+| 0x20817543 | 191 | - | `tp_t104d05_b_01` |
+| 0xE9B8F750 | 192 | - | `tp_t105g00_b_01` |
+| 0x70B1A6EA | 193 | - | `tp_t105g00_b_02` |
+| 0x07B6967C (0x7B6967C) | 194 | - | `tp_t105g00_b_03` |
+| 0x99D203DF | 195 | - | `tp_t105g00_b_04` |
+| 0xEED53349 | 196 | - | `tp_t105g00_b_05` |
+| 0x77DC62F3 | 197 | - | `tp_t105g00_b_06` |
+| 0x00DB5265 (0xDB5265) | 198 | - | `tp_t105g00_b_07` |
+| 0x90644FF4 | 199 | - | `tp_t105g00_b_08` |
+| 0xE7637F62 | 200 | - | `tp_t105g00_b_09` |
+| 0x87A4F687 | 201 | - | `tp_t105g00_b_10` |
+| 0xF0A3C611 | 202 | - | `tp_t105g00_b_11` |
+| 0x69AA97AB | 203 | - | `tp_t105g00_b_12` |
+| 0xAC6B2316 | 204 | - | `tp_t105d01_b_01` |
+| 0xD035CB95 | 205 | - | `tp_t106g00_b_01` |
+| 0x493C9A2F | 206 | - | `tp_t106g00_b_02` |
+| 0x3E3BAAB9 | 207 | - | `tp_t106g00_b_03` |
+| 0xA05F3F1A | 208 | - | `tp_t106g00_b_04` |
+| 0xD7580F8C | 209 | - | `tp_t106g00_b_05` |
+| 0x4E515E36 | 210 | - | `tp_t106g00_b_06` |
+| 0x39566EA0 | 211 | - | `tp_t106g00_b_07` |
+| 0xA9E97331 | 212 | - | `tp_t106g00_b_08` |
+| 0xDEEE43A7 | 213 | - | `tp_t106g00_b_09` |
+| 0xBE29CA42 | 214 | - | `tp_t106g00_b_10` |
+| 0xC92EFAD4 | 215 | - | `tp_t106g00_b_11` |
+| 0x5027AB6E | 216 | - | `tp_t106g00_b_12` |
+| 0xC74EDFD6 | 217 | - | `tp_t107g00_b_01` |
+| 0x5E478E6C | 218 | - | `tp_t107g00_b_02` |
+| 0x2940BEFA | 219 | - | `tp_t107g00_b_03` |
+| 0xB7242B59 | 220 | - | `tp_t107g00_b_04` |
+| 0xC0231BCF | 221 | - | `tp_t107g00_b_05` |
+| 0x592A4A75 | 222 | - | `tp_t107g00_b_06` |
+| 0x5F631D5F | 223 | - | `tp_t131g00_b_01` |
+| 0xC66A4CE5 | 224 | - | `tp_t131g00_b_02` |
+| 0xB16D7C73 | 225 | - | `tp_t131g00_b_03` |
+| 0x2F09E9D0 | 226 | - | `tp_t131g00_b_04` |
+| 0x580ED946 | 227 | - | `tp_t131g00_b_05` |
+| 0xC10788FC | 228 | - | `tp_t131g00_b_06` |
+| 0xB600B86A | 229 | - | `tp_t131g00_b_07` |
+| 0x26BFA5FB | 230 | - | `tp_t131g00_b_08` |
+| 0x51B8956D | 231 | - | `tp_t131g00_b_09` |
+| 0x317F1C88 | 232 | - | `tp_t131g00_b_10` |
+| 0x46782C1E | 233 | - | `tp_t131g00_b_11` |
+| 0xDF717DA4 | 234 | - | `tp_t131g00_b_12` |
+| 0xA8764D32 | 235 | - | `tp_t131g00_b_13` |
+| 0x1AB0C919 | 236 | - | `tp_t131d01_b_01` |
+| 0x66EE219A | 237 | - | `tp_t132g00_b_01` |
+| 0xFFE77020 | 238 | - | `tp_t132g00_b_02` |
+| 0x88E040B6 | 239 | - | `tp_t132g00_b_03` |
+| 0xF572A227 | 240 | - | `tp_t121d01_b_01` |
+| 0xB8BA032C | 241 | - | `tp_t121d03_b_01` |
+| 0x21B35296 | 242 | - | `tp_t121d03_b_02` |
+| 0xB0A17661 | 243 | - | `tp_t121g00_b_01` |
+| 0x29A827DB | 244 | - | `tp_t121g00_b_02` |
+| 0x5EAF174D | 245 | - | `tp_t121g00_b_03` |
+| 0xC0CB82EE | 246 | - | `tp_t121g00_b_04` |
+| 0xB7CCB278 | 247 | - | `tp_t121g00_b_05` |
+| 0x2EC5E3C2 | 248 | - | `tp_t121g00_b_06` |
+| 0x59C2D354 | 249 | - | `tp_t121g00_b_07` |
+| 0xC97DCEC5 | 250 | - | `tp_t121g00_b_08` |
+| 0xBE7AFE53 | 251 | - | `tp_t121g00_b_09` |
+| 0xDEBD77B6 | 252 | - | `tp_t121g00_b_10` |
+| 0xA9BA4720 | 253 | - | `tp_t121g00_b_11` |
+| 0x30B3169A | 254 | - | `tp_t121g00_b_12` |
+| 0x2DB6C05D | 255 | - | `tp_t201g00_b_01` |
+| 0xB4BF91E7 | 256 | - | `tp_t201g00_b_02` |
+| 0xC3B8A171 | 257 | - | `tp_t201g00_b_03` |
+| 0x5DDC34D2 | 258 | - | `tp_t201g00_b_04` |
+| 0x2ADB0444 | 259 | - | `tp_t201g00_b_05` |
+| 0xB3D255FE | 260 | - | `tp_t201g00_b_06` |
+| 0xC4D56568 | 261 | - | `tp_t201g00_b_07` |
+| 0x546A78F9 | 262 | - | `tp_t201g00_b_08` |
+| 0x236D486F | 263 | - | `tp_t201g00_b_09` |
+| 0x43AAC18A | 264 | - | `tp_t201g00_b_10` |
+| 0x6865141B | 265 | - | `tp_t201d01_b_01` |
+| 0x25ADB510 | 266 | - | `tp_t201d03_b_01` |
+| 0xBCA4E4AA | 267 | - | `tp_t201d03_b_02` |
+| 0x143BFC98 | 268 | - | `tp_t202g00_b_01` |
+| 0x8D32AD22 | 269 | - | `tp_t202g00_b_02` |
+| 0x49D7AD94 | 270 | - | `tp_t206g00_b_01` |
+| 0xD0DEFC2E | 271 | - | `tp_t206g00_b_02` |
+| 0xC6817B5E | 272 | - | `tp_t231g00_b_01` |
+| 0x5F882AE4 | 273 | - | `tp_t231g00_b_02` |
+| 0x288F1A72 | 274 | - | `tp_t231g00_b_03` |
+| 0xB6EB8FD1 | 275 | - | `tp_t231g00_b_04` |
+| 0xC1ECBF47 | 276 | - | `tp_t231g00_b_05` |
+| 0x58E5EEFD | 277 | - | `tp_t231g00_b_06` |
+| 0x2FE2DE6B | 278 | - | `tp_t231g00_b_07` |
+| 0xBF5DC3FA | 279 | - | `tp_t231g00_b_08` |
+| 0xC85AF36C | 280 | - | `tp_t231g00_b_09` |
+| 0xA89D7A89 | 281 | - | `tp_t231g00_b_10` |
+| 0x8352AF18 | 282 | - | `tp_t231d01_b_01` |
+| 0xFF0C479B | 283 | - | `tp_t232g00_b_01` |
+| 0x66051621 | 284 | - | `tp_t232g00_b_02` |
+| 0x62EDB30E | 285 | - | `tp_t121d21_b_01` |
+| 0x2F251205 | 286 | - | `tp_t121d23_b_01` |
+| 0xB4B45013 | 287 | - | `tp_t121d27_b_01` |
+| 0xC49AB8BA | 288 | - | `tp_t121d31_b_01` |
+| 0x895219B1 | 289 | - | `tp_t121d33_b_01` |
+| 0x105B480B | 290 | - | `tp_t121d33_b_02` |
+| 0xAD4F971D | 291 | - | `tp_t101g00_b_11` |
+| 0x017A3DFA (0x17A3DFA) | 292 | - | `tp_t001t03_b_01` |
+| 0x98736C40 | 293 | - | `tp_t001t03_b_02` |
+| 0xEF745CD6 | 294 | - | `tp_t001t03_b_03` |
+| 0x1C7F0D42 | 295 | - | `tp_t001t04_b_01` |
+| 0x85765CF8 | 296 | - | `tp_t001t04_b_02` |
+| 0xEC381F9D | 297 | - | `tp_t301g00_b_01` |
+| 0x75314E27 | 298 | - | `tp_t301g00_b_02` |
+| 0x02367EB1 (0x2367EB1) | 299 | - | `tp_t301g00_b_03` |
+| 0x9C52EB12 | 300 | - | `tp_t301g00_b_04` |
+| 0xD5B52358 | 301 | - | `tp_t302g00_b_01` |
+| 0x4CBC72E2 | 302 | - | `tp_t302g00_b_02` |
+| 0x3BBB4274 | 303 | - | `tp_t302g00_b_03` |
+| 0xA5DFD7D7 | 304 | - | `tp_t302g00_b_04` |
+| 0x38F7013F | 305 | - | `tp_t002t03_b_01` |
+| 0xA1FE5085 | 306 | - | `tp_t002t03_b_02` |
+| 0xD6F96013 | 307 | - | `tp_t002t03_b_03` |
+| 0x489DF5B0 | 308 | - | `tp_t002t03_b_04` |
+| 0x25F23187 | 309 | - | `tp_t002t04_b_01` |
+| 0xBCFB603D | 310 | - | `tp_t002t04_b_02` |
+| 0xCBFC50AB | 311 | - | `tp_t002t04_b_03` |
+| 0x5598C508 | 312 | - | `tp_t002t04_b_04` |
 | 0x19C1EC8A | 320 | - | `tboxp_pop_f_end` |
 | 0xBA359BAC | 321 | - | - |
 | 0x233CCA16 | 322 | - | - |
@@ -2884,7 +2884,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xC754C30E | 338 | 1 when Soba Delivery Driver should appear (Global for all areas that have him!). Other values are unknown. | `flg_rqs701_01` |
 | 0xC182B4BA | 339 | - | - |
 | 0xB9C98CFE | 340 | - | - |
-| 0x82FDB31D | 341 | - | - |
+| 0x82FDB31D | 341 | - | `durian_type` |
 | 0x566619C1 | 342 | - | - |
 | 0xE00F2133 | 343 | - | - |
 | 0xE17FE810 | 345 | - | `yokai_train_car_01_enemy_01` |
@@ -2909,9 +2909,9 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x3467F85B | 364 | - | `yokai_train_car_03_npc_03` |
 | 0xAA036DF8 | 365 | - | `yokai_train_car_03_npc_04` |
 | 0x232F8376 | 366 | - | - |
-| 0xD7B7B76E | 367 | - | - |
-| 0x33F82F41 | 368 | - | - |
-| 0x8E9A9CE3 | 369 | - | - |
+| 0xD7B7B76E | 367 | - | `yokai_train_item_npc` |
+| 0x33F82F41 | 368 | - | `yokai_train_item_npc_02` |
+| 0x8E9A9CE3 | 369 | - | `yokai_train_shop_item` |
 | 0x986B01DD | 370 | - | - |
 | 0xE4CE9C72 | 371 | - | - |
 | 0x93C9ACE4 | 372 | - | - |
@@ -2920,15 +2920,15 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xE3A3586B | 375 | - | - |
 | 0x46EDD0CF | 376 | - | - |
 | 0x944F30B6 | 377 | - | `cnt_gomamiso` |
-| 0xDEA3FEA5 | 378 | - | - |
-| 0xA9A4CE33 | 379 | - | - |
-| 0x30AD9F89 | 380 | - | - |
+| 0xDEA3FEA5 | 378 | - | `shpN046_40` |
+| 0xA9A4CE33 | 379 | - | `shpN046_41` |
+| 0x30AD9F89 | 380 | - | `shpN046_42` |
 | 0x1C05A99C | 381 | - | `shpN047_14` |
 | 0x6B02990A | 382 | - | `shpN047_15` |
 | 0xF20BC8B0 | 383 | - | `shpN047_16` |
 | 0x850CF826 | 384 | - | `shpN047_17` |
 | 0x8141AA54 | 385 | - | - |
-| 0xBF2034F7 | 386 | - | - |
+| 0xBF2034F7 | 386 | - | `cnt_bell_t104g00_01` |
 | 0x266FFC2B | 388 | - | - |
 | 0x6BCA3A4C | 389 | - | - |
 | 0x56DF3158 | 390 | Amount of times Gargaros has been beaten in Psychic Blasters. | - |
@@ -3127,18 +3127,18 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xCDEFCF2E | 585 | - | `yokai_train_car_00_npc_02` |
 | 0xBAE8FFB8 | 586 | - | `yokai_train_car_00_npc_03` |
 | 0x248C6A1B | 587 | - | `yokai_train_car_00_npc_04` |
-| 0x44FF1FD7 | 588 | - | - |
-| 0xDA9B8A74 | 589 | - | - |
+| 0x44FF1FD7 | 588 | - | `yokai_train_item_npc_03` |
+| 0xDA9B8A74 | 589 | - | `yokai_train_item_npc_04` |
 | 0xF4204FA3 | 590 | - | `cnt_diary` |
 | 0x4C79CA23 | 591 | - | - |
 | 0x3AE69C16 | 592 | Holds the dinner rotation. | `dinner_rotation` |
 | 0x18801635 | 593 | - | `flg_byte_y211010_item` |
-| 0x01055280 (0x1055280) | 594 | - | - |
-| 0xE92B41BB | 595 | Travelling Komasan Steps; `08` is at San Fantastico where he gives you the Oh My Swirls! Yo-kai Pad Wallpaper. | - |
-| 0x2D79ABF3 | 596 | - | - |
-| 0xB470FA49 | 597 | - | - |
-| 0x277505CC | 598 | - | - |
-| 0x5EEECB46 | 600 | - | - |
+| 0x01055280 (0x1055280) | 594 | - | `flg_byte_tsuchinoko_01` |
+| 0xE92B41BB | 595 | Travelling Komasan Steps; `08` is at San Fantastico where he gives you the Oh My Swirls! Yo-kai Pad Wallpaper. | `flg_tabikoma` |
+| 0x2D79ABF3 | 596 | - | `flg_byte_hanahozin_01` |
+| 0xB470FA49 | 597 | - | `flg_byte_hanahozin_02` |
+| 0x277505CC | 598 | - | `flg_t101g00_npc_019_02` |
+| 0x5EEECB46 | 600 | - | `day_byte_flg_x171000` |
 | 0xF6855B16 | 601 | - | - |
 | 0xC5DB8BB5 | 602 | - | - |
 | 0x1BA5DF5D | 603 | Scratch-Off Data | - |
@@ -3663,7 +3663,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x02AAA439 (0x2AAA439) | 498 | Hexpress - Dining Car #2b | `tb_t001t04_b_02` |
 | 0x9F8043E7 | 499 | Gold-Gleaming Hwy. - Eastbound #2a | `tb_t101d05c_a_02` |
 | 0x248C6980 | 500 | - | - |
-| 0x1632876D | 501 | - | - |
+| 0x1632876D | 501 | - | `gate_ball_get` |
 | 0xFF2BA2CC | 502 | - | `gate_tbox1` |
 | 0x6622F376 | 503 | - | `gate_tbox2` |
 | 0x1125C3E0 | 504 | - | `gate_tbox3` |
@@ -3768,19 +3768,19 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x3F4F743B | 45 | - | `confine_move` |
 | 0x54F4A235 | 46 | - | `weather_change_direct` |
 | 0xBF0FA9D4 | 47 | - | `tmp_rpg_btn_pad_intr` |
-| 0x5C71AE87 | 48 | - | - |
+| 0x5C71AE87 | 48 | - | `tmp_red_box_use` |
 | 0xF1E7285C | 49 | - | - |
 | 0xC8ED0BB8 | 50 | - | - |
 | 0x244B4B77 | 51 | - | - |
-| 0xB5F7A5F1 | 52 | - | - |
+| 0xB5F7A5F1 | 52 | - | `tmp_train_ride` |
 | 0x979CCF97 | 53 | - | - |
-| 0xD2419757 | 54 | - | - |
+| 0xD2419757 | 54 | - | `tmp_train_get_off` |
 | 0x779632A0 | 55 | - | - |
 | 0xCA1996E8 | 56 | - | - |
 | 0x4BED7A1A | 57 | - | - |
 | 0x2EB475EE | 58 | - | - |
 | 0xE1559E0C | 59 | - | - |
-| 0x662C9C64 | 60 | - | - |
+| 0x662C9C64 | 60 | - | `tmp_ppsmsg_no_appear` |
 | 0xF5F8733E | 61 | - | - |
 | 0x1464EB66 | 62 | - | - |
 | 0xB22605DC | 63 | - | `tmp_wanted_found` |
@@ -3795,15 +3795,15 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x9F29FF19 | 72 | - | `tmp_vis_ev_simple_skip` |
 | 0xC9B326BF | 73 | - | `tmp_gaya_stop` |
 | 0xC1D4315F | 74 | - | `tmp_yokaispot_battle_encount` |
-| 0x1EAA97D1 | 75 | - | - |
-| 0x49EBC157 | 76 | - | - |
-| 0x7765AB6A | 77 | - | - |
+| 0x1EAA97D1 | 75 | - | `tmp_gate_exit` |
+| 0x49EBC157 | 76 | - | `tmp_friend_in_battle` |
+| 0x7765AB6A | 77 | - | `force_event_skip` |
 | 0x6ABF3B2F | 78 | - | - |
 | 0xFCEEEA14 | 79 | - | - |
 | 0xE17FE3B6 | 80 | - | `tmp_gacha_result_yokai` |
 | 0xD26BE87F | 81 | - | `tmp_name_change_is_reset` |
 | 0x282A4E4B | 82 | - | - |
-| 0x86D42AEB | 83 | - | - |
+| 0x86D42AEB | 83 | - | `tmp_talk_after_menu` |
 | 0xD83F9214 | 84 | - | - |
 | 0x6F7E41F6 | 85 | - | - |
 | 0xF677104C | 86 | - | - |
@@ -3824,9 +3824,9 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x29B3DA42 | 101 | - | `tmp_music_02` |
 | 0x5EB4EAD4 | 102 | - | `tmp_music_03` |
 | 0xEC636EB8 | 103 | - | - |
-| 0xF58E123F | 104 | - | - |
+| 0xF58E123F | 104 | - | `tmp_return_orge_menu` |
 | 0x8324D669 | 105 | - | - |
-| 0x74E22472 | 106 | - | - |
+| 0x74E22472 | 106 | - | `tmp_return_movie_menu` |
 | 0x3D369A7E | 107 | - | - |
 | 0xEA771B02 | 108 | - | - |
 | 0xAA3C691F | 109 | - | - |
@@ -3842,7 +3842,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xED6C3A14 | 119 | - | `tmp_bit_gate_ev9` |
 | 0x2635ED6E | 120 | - | `tmp_bit_gate_ev10` |
 | 0x7EE824B8 | 121 | - | - |
-| 0xE0D7F5AA | 122 | - | - |
+| 0xE0D7F5AA | 122 | - | `tmp_quest_qs0049` |
 | 0x1E28CA87 | 123 | - | - |
 | 0xD798B2CF | 126 | - | `check_soft1` |
 | 0x4E91E375 | 127 | - | `check_soft2` |
@@ -3860,9 +3860,9 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x66334BE9 | 139 | - | - |
 | 0x6D67FF92 | 140 | - | - |
 | 0xF3036A31 | 141 | - | - |
-| 0x33CEE5A0 | 142 | Checks if the Happy-Go-Lucky Express is able to spawn. | - |
-| 0x5EEE653A | 145 | - | - |
-| 0xA82A2107 | 150 | - | - |
+| 0x33CEE5A0 | 142 | Checks if the Happy-Go-Lucky Express is able to spawn. | `tmp_happy_train_appear` |
+| 0x5EEE653A | 145 | - | `flg_yokaitrain_first` |
+| 0xA82A2107 | 150 | - | `tmp_is_enen` |
 | 0xADB5A999 | 161 | - | `tmp_qs0121_01` |
 | 0x34BCF823 | 162 | - | `tmp_qs0121_02` |
 | 0x43BBC8B5 | 163 | - | `tmp_qs0121_03` |
@@ -3915,7 +3915,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x578FE84E | 31 | - | - |
 | 0x4436A697 | 32 | - | - |
 | 0xECE60CF2 | 33 | - | - |
-| 0x99DCDE6D | 34 | - | - |
+| 0x99DCDE6D | 34 | - | `tmp_train_idx` |
 | 0xCC2D2166 | 35 | - | - |
 | 0x1EEFFF35 | 36 | - | - |
 | 0x363A9ADE | 37 | - | - |
@@ -3927,11 +3927,11 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x8379C8D6 | 43 | - | `tmp_enen_reward` |
 | 0x72CC0C86 | 45 | - | - |
 | 0xE2EECD77 | 46 | - | `tmp_guts_success_count` |
-| 0xE65769F4 | 49 | - | - |
-| 0x50D97E20 | 50 | - | - |
+| 0xE65769F4 | 49 | - | `yokai_train_flg` |
+| 0x50D97E20 | 50 | - | `yokai_train_car_flg` |
 | 0x08BAAEBB (0x8BAAEBB) | 51 | - | - |
 | 0x91B3FF01 | 52 | - | - |
-| 0x7D260B33 | 55 | - | - |
+| 0x7D260B33 | 55 | - | `tmp_byte_bath_01` |
 | 0xB9F63984 | 64 | Crank-a-kai Coin ItemID byte #1. | `tmp_gacha_coin_1` |
 | 0x20FF683E | 65 | Crank-a-kai Coin ItemID byte #2. | `tmp_gacha_coin_2` |
 | 0x57F858A8 | 66 | Crank-a-kai Coin ItemID byte #3. | `tmp_gacha_coin_3` |
