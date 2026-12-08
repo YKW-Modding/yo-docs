@@ -8,6 +8,11 @@ has_children: true
 
 # Level-5 Compressed Container
 
+**Filetype:** Compression<br/>
+**Location:** Embedded in file(s)<br/>
+**File Extension(s):** N/A<br/>
+**Signature:** N/A<br/>
+**Endianness:** Big-endian<br/>
 **Platform(s):** All<br/>
 **Endianness:** Little-endian<br/>
 **Used in:** Yo-kai Watch 1, Yo-kai Watch 2, Yo-kai Watch Blasters, Yo-kai Watch 3, Yo-kai Watch Busters 2<br/>
