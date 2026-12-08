@@ -4619,7 +4619,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x1BE73F30 | 20 | - | - |
 | 0xD9B969C2 | 21 | - | - |
  
-## FLAG_INFO_9 (27, 16) - ???
+## FLAG_INFO_9 (27, 16) - HalfDayInGameBitFlag
  
 | $keyFlagID | Slot | Notes  | Name |
 |---------|------|------- |------|
