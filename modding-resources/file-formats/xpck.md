@@ -9,6 +9,7 @@ has_children: true
 # XPCK
 
 **Filetype:** Archive<br/>
+**Location:** RomFS<br/>
 **File Extension(s):** `.pck`, `.xc`, `.xv`, `.xa`, `.xb`, `.xk`, `.xf`, `.xr`<br/>
 **Signature:** `XPCK`<br/>
 **Platform(s):** Nintendo 3DS<br/>

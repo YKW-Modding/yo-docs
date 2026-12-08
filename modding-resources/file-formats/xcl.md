@@ -9,6 +9,7 @@ has_children: true
 # XCL
 
 **Filetype:** Collision File<br/>
+**Location:** RomFS<br/>
 **File Extension(s):** `.xcl`<br/>
 **Platform(s):** Nintendo 3DS<br/>
 **Endianness:** Little-endian<br/>
