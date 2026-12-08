@@ -16,6 +16,7 @@ has_children: false
 **Endianness:** Big-endian<br/>
 **Used in:** Yo-kai Watch 1, Yo-kai Watch 2, Yo-kai Watch Blasters, Yo-kai Watch 3, Yo-kai Watch Busters 2, Yo-kai Watch 4, Gakuen<br/>
 **Alignment:** N/A
+**Reference tool**: [yw-expr](https://github.com/n123git/yw-expr)<br/>
 
 A CExpression is a proprietary, stack-based, big-endian, recursive Reverse Polish Notation (RPN) bytecode used to evaluate runtime conditions in Level-5's engines, first introduced in IEGO, being evaluated by `yw::util::CExpression::CalcSub`. Colloquially they are referred to as "Conds" (historically "PhaseAppear").
 
