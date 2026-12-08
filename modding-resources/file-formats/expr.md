@@ -15,7 +15,7 @@ has_children: false
 **Platform(s):** Nintendo 3DS, Nintendo Switch, iOS, Android<br/>
 **Endianness:** Big-endian<br/>
 **Used in:** Yo-kai Watch 1, Yo-kai Watch 2, Yo-kai Watch Blasters, Yo-kai Watch 3, Yo-kai Watch Busters 2, Yo-kai Watch 4, Gakuen<br/>
-**Alignment:** N/A
+**Alignment:** N/A<br/>
 **Reference tool**: [yw-expr](https://github.com/n123git/yw-expr)<br/>
 
 A CExpression is a proprietary, stack-based, big-endian, recursive Reverse Polish Notation (RPN) bytecode used to evaluate runtime conditions in Level-5's engines, first introduced in IEGO, being evaluated by `yw::util::CExpression::CalcSub`. Colloquially they are referred to as "Conds" (historically "PhaseAppear").
@@ -310,7 +310,7 @@ Binary operators first promote both operands to a common type using the followin
 | `&&` `\|\|`                       | Always S32 `0` or `1`, tested in the promoted type. Neither short-circuits, both operands have already been evaluated.                                             |
 
 > [!IMPORTANT]
-> `OP_BOOL_CAST` really is a cast to bool, despite being implemented as the C++ `operator!`, presumably because `!!x` is the common C++ idiom for converting to bool. There is no logical NOT opcode. To get the logical NOT of `x`, use `x == 0`.
+> Because there is no logical NOT opcode, use `x == 0` instead.
 
 ### Truthiness
 
