@@ -4644,7 +4644,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x265E2B18 | 7 | - | `day_flg_climb_pole_m` |
 | 0xB18CF290 | 8 | - | `day_flg_climb_pole_f` |
 | 0x6F7D22E6 | 9 | - | `day_flg_enen` |
-| 0x03F07200 (0x3F07200) | 10 | - | - |
+| 0x03F07200 (0x3F07200) | 10 | - | `day_flg_gold_egg` |
 | 0x384A91F2 | 11 | - | - |
 | 0xAF98487A | 12 | - | - |
 | 0x8B049510 | 17 | - | - |
@@ -4708,7 +4708,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x2E025F4B | 75 | - | - |
 | 0x576D77AB | 76 | - | - |
 | 0xC0BFAE23 | 77 | - | - |
-| 0x662084E9 | 78 | - | - |
+| 0x662084E9 | 78 | - | `day_flg_gold_egg_f` |
 | 0xE0603546 | 79 | - | - |
 | 0x796964FC | 80 | - | - |
 | 0x268BF2B9 | 82 | - | - |
@@ -4780,22 +4780,22 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x05A16803 (0x5A16803) | 22 | - | - |
 | 0x9273B18B | 23 | - | - |
 | 0xBADE81EF | 24 | - | - |
-| 0x727F530A | 25 | - | - |
-| 0x45A1A338 | 26 | - | - |
-| 0xA57ED40B | 27 | - | - |
-| 0x6C51A938 | 28 | - | - |
-| 0x956838D3 | 29 | - | - |
-| 0x6702E00E | 30 | - | - |
-| 0x20A29ADE | 31 | - | - |
-| 0x981EFDBB | 32 | - | - |
-| 0x57140CD6 | 33 | - | - |
-| 0xCE1D5D6C | 34 | - | - |
-| 0xEFA86BB3 | 35 | - | - |
-| 0xCB0CC62C | 36 | - | - |
-| 0xE516B231 | 37 | - | - |
-| 0x4F1F7ABA | 38 | - | - |
-| 0x6A742566 | 39 | - | - |
-| 0xF37D74DC | 40 | - | - |
+| 0x727F530A | 25 | - | `one_day_qsb0032_01` |
+| 0x45A1A338 | 26 | - | `one_day_qsb0037_01` |
+| 0xA57ED40B | 27 | - | `one_day_qsb0039_01` |
+| 0x6C51A938 | 28 | - | `one_day_qsa0009_01` |
+| 0x956838D3 | 29 | - | `one_day_qsb0015_01` |
+| 0x6702E00E | 30 | - | `one_day_qsb0018_01` |
+| 0x20A29ADE | 31 | - | `one_day_qsb0028_01` |
+| 0x981EFDBB | 32 | - | `one_day_qsb0029_01` |
+| 0x57140CD6 | 33 | - | `one_day_qsb0034_01` |
+| 0xCE1D5D6C | 34 | - | `one_day_qsb0034_02` |
+| 0xEFA86BB3 | 35 | - | `one_day_qsb0035_01` |
+| 0xCB0CC62C | 36 | - | `one_day_qsa0053_01` |
+| 0xE516B231 | 37 | - | `one_day_qsb0020_01` |
+| 0x4F1F7ABA | 38 | - | `one_day_qsb0022_01` |
+| 0x6A742566 | 39 | - | `one_day_qsb0024_01` |
+| 0xF37D74DC | 40 | - | `one_day_qsb0024_02` |
 | 0x1BBDA270 | 50 | - | - |
 
 ## FLAG_INFO_8 (29, 18) - ???
@@ -4813,15 +4813,15 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0xCC36A854 | 9 | - | - |
 | 0xACF121B1 | 10 | - | - |
 | 0xDBF61127 | 11 | - | - |
-| 0x1BE73F30 | 20 | - | - |
-| 0xD9B969C2 | 21 | - | - |
-| 0x6B99B5D2 | 22 | - | - |
-| 0xF290E468 | 23 | - | - |
-| 0x0442F2AF (0x442F2AF) | 24 | - | - |
-| 0x339C029D | 25 | - | - |
-| 0xCAC3346F | 26 | - | - |
+| 0x1BE73F30 | 20 | - | `one_day_qsa0015_01` |
+| 0xD9B969C2 | 21 | - | `one_day_qsa0050_01` |
+| 0x6B99B5D2 | 22 | - | `one_day_qsa0020_01` |
+| 0xF290E468 | 23 | - | `one_day_qsa0020_02` |
+| 0x0442F2AF (0x442F2AF) | 24 | - | `one_day_qsa0086_01` |
+| 0x339C029D | 25 | - | `one_day_qsa0083_01` |
+| 0xCAC3346F | 26 | - | `one_day_qsb0033_01` |
 
-## FLAG_INFO_9 (27, 16) - ???
+## FLAG_INFO_9 (27, 16) - HalfDayInGameBitFlag
 
 | $keyFlagID | Slot | Notes  | Name |
 |---------|------|------- |------|
@@ -4834,7 +4834,7 @@ IDs in padded hex for convenience (with non-padded versions in brackets, when th
 | 0x3293FE2A | 7 | - | - |
 | 0xA22CE3BB | 8 | - | - |
 | 0xD52BD32D | 9 | - | - |
-| 0x29BB34F1 | 11 | - | - |
+| 0x29BB34F1 | 11 | - | `halfday_hiyoko_check` |
 | 0xB55DC308 | 12 | - | `halfday_dentifrice_japan_m` |
 | 0x228F1A80 | 13 | - | `halfday_dentifrice_japan_f` |
 | 0x325B18DA | 14 | - | `halfday_handwash_japan_m` |
