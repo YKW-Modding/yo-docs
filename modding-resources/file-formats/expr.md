@@ -18,6 +18,11 @@ has_children: false
 **Alignment:** N/A<br/>
 **Reference tool**: [yw-expr](https://github.com/n123git/yw-expr)<br/>
 
+## Table of Contents
+
+* TOC
+{:toc}
+
 A CExpression is a proprietary, stack-based, big-endian, recursive Reverse Polish Notation (RPN) bytecode used to evaluate runtime conditions in Level-5's engines, first introduced in IEGO, being evaluated by `yw::util::CExpression::CalcSub`. Colloquially they are referred to as "Conds" (historically "PhaseAppear").
 
 They are not standalone files; a CExpression is stored as a Base64 string embedded inside whichever format needs a condition, which is, in practice, `.cfg.bin` (t2b & RDBN) config files. Examples of where CExpressions are used includes, but is not limited to:
