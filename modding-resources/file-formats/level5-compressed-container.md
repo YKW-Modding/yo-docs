@@ -12,12 +12,16 @@ has_children: true
 **Location:** Embedded in file(s)<br/>
 **File Extension(s):** N/A<br/>
 **Signature:** N/A<br/>
-**Endianness:** Big-endian<br/>
+**Used in:** Yo-kai Watch 1, Yo-kai Watch 2, Yo-kai Watch Blasters, Yo-kai Watch 3, Yo-kai Watch Busters 2<br/>
 **Platform(s):** All<br/>
 **Endianness:** Little-endian<br/>
-**Used in:** Yo-kai Watch 1, Yo-kai Watch 2, Yo-kai Watch Blasters, Yo-kai Watch 3, Yo-kai Watch Busters 2<br/>
 
-The Level-5 Compressed Container is a structure used within Level-5's proprietary formats to store compressed data (e.g., `ARC0`) as implemented by:
+## Table of Contents
+
+* TOC
+{:toc}
+
+The Level-5 Compressed Container (or L5CC) is a structure used within Level-5's proprietary formats to store compressed data (e.g., `ARC0`) as implemented by:
 ```cpp
 void lxpUncompress(void *outBuffer, uint32_t& outDecompressedSize, uint32_t outBufferSize, const void *compressedContainer) {}
 uint32_t lxpUncompress_Size(void *compressionHeader) {}
@@ -27,16 +31,16 @@ All compressed data is stored using this structure. It starts with a 32-bit head
 
 ## Compression Methods
 
-| ID | Method        |
-| -- | ------------- |
-| 0  | Uncompressed  |
-| 1  | LZ10          |
-| 2  | Huffman 4-bit |
-| 3  | Huffman 8-bit |
-| 4  | RLE           |
-| 5  | ZLib          |
-| 6  | Invalid       |
-| 7  | Invalid       |
+| $keyID | Method        |
+| ------ | ------------- |
+| 0      | Uncompressed  |
+| 1      | LZ10          |
+| 2      | Huffman 4-bit |
+| 3      | Huffman 8-bit |
+| 4      | RLE           |
+| 5      | ZLib          |
+| 6      | Invalid       |
+| 7      | Invalid       |
 
 > [!WARNING]
 > Compression method IDs 6 and 7 are considered invalid and should not appear in a valid L5CC. Ideally treat these as errors.
@@ -94,7 +98,7 @@ A child can either be a leaf or an internal node. Leaf children are stored as-is
 
 A node value contains information about its own children. Bits 7 and 6 indicate whether its bit-0 and bit-1 children, respectively, are leaves. The remaining 6 bits, referred to as `c`, encode an offset used to locate the pair containing the node's children.
 
-The pair containing a node's children is located at `containing_pair + 1 + c`, where `containing_pair` is the index of the pair containing the node's value. In other words, the target pair is `c` pairs after the containing pair.
+The pair containing a node's children is located at `containing_pair + 1 + c`, where `containing_pair` is the index of the pair containing the node's value.
 
 The root is a special case here, as it has no containing pair. Its value is stored in `treeRoot`, which holds only the two leaf flags, with `c` being 0. Its children are always stored in pair 0.
 
@@ -183,3 +187,8 @@ The compressed stream is a standard ZLib-wrapped DEFLATE stream, as defined by [
 
 > [!CAUTION]
 > Many Yo-kai Watch games do NOT implement ZLib. Only use ZLib in supporting games such as Yo-kai Watch 1 for Smartphone.
+
+## Credits
+- [onepiecefreak](https://github.com/onepiecefreak3) for independently figuring out the format accurately, developing the first stable tool (Kuriimu), and assisting with this Credits section.
+- [polaris](https://github.com/polaris-) for the initial research and the release of [xfsatool](https://github.com/mhvuze/3ds-xfsatool), which provided an early, albeit imperfect, implementation.
+- [n123](https://github.com/n123git) for reverse-engineering the official compression algorithms, and writing this documentation.

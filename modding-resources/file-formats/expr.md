@@ -12,11 +12,16 @@ has_children: false
 **Location:** Embedded in config file(s)<br/>
 **File Extension(s):** N/A<br/>
 **Signature:** N/A<br/>
+**Used in:** Yo-kai Watch 1, Yo-kai Watch 2, Yo-kai Watch Blasters, Yo-kai Watch 3, Yo-kai Watch Busters 2, Yo-kai Watch 4, Gakuen<br/>
 **Platform(s):** Nintendo 3DS, Nintendo Switch, iOS, Android<br/>
 **Endianness:** Big-endian<br/>
-**Used in:** Yo-kai Watch 1, Yo-kai Watch 2, Yo-kai Watch Blasters, Yo-kai Watch 3, Yo-kai Watch Busters 2, Yo-kai Watch 4, Gakuen<br/>
 **Alignment:** N/A<br/>
 **Reference tool**: [yw-expr](https://github.com/n123git/yw-expr)<br/>
+
+## Table of Contents
+
+* TOC
+{:toc}
 
 A CExpression is a proprietary, stack-based, big-endian, recursive Reverse Polish Notation (RPN) bytecode used to evaluate runtime conditions in Level-5's engines, first introduced in IEGO, being evaluated by `yw::util::CExpression::CalcSub`. Colloquially they are referred to as "Conds" (historically "PhaseAppear").
 
@@ -120,37 +125,37 @@ The 32767-byte length limit cannot be bypassed. Every embedded section must fit 
 
 ## Opcodes
 
-| ID  | Name              | Operator | Size                                | Count |
-| --- | ----------------- | -------- | ----------------------------------- | ----- |
-| 40  | `OP_PUSH_PARAM`   | -        | `3 + length` (4 if empty)           | 1     |
-| 50  | `OP_PUSH_LITERAL` | -        | 5                                   | 2     |
-| 51  | `OP_PUSH_FLOAT`   | -        | 5                                   | 2     |
-| 52  | `OP_PUSH_HASH`    | -        | 5                                   | 2     |
-| 53  | `OP_RUN_FUNCTION` | `( )`    | `7 + length` (8 if empty)           | 2     |
-| 70  | `OP_INC`          | `++`     | 1                                   | 1     |
-| 71  | `OP_DEC`          | `--`     | 1                                   | 1     |
-| 80  | `OP_BIT_NOT`      | `~`      | 1                                   | 1     |
-| 81  | `OP_BOOL_CAST`    | `(bool)` | 1                                   | 1     |
-| 90  | `OP_MUL`          | `*`      | 1                                   | 1     |
-| 91  | `OP_DIV`          | `/`      | 1                                   | 1     |
-| 92  | `OP_MOD`          | `%`      | 1                                   | 1     |
-| 93  | `OP_ADD`          | `+`      | 1                                   | 1     |
-| 94  | `OP_SUB`          | `-`      | 1                                   | 1     |
-| 100 | `OP_SHL`          | `<<`     | 1                                   | 1     |
-| 101 | `OP_SHR`          | `>>`     | 1                                   | 1     |
-| 110 | `OP_LT`           | `<`      | 1                                   | 1     |
-| 111 | `OP_LE`           | `<=`     | 1                                   | 1     |
-| 112 | `OP_GT`           | `>`      | 1                                   | 1     |
-| 113 | `OP_GE`           | `>=`     | 1                                   | 1     |
-| 120 | `OP_EQ`           | `==`     | 1                                   | 1     |
-| 121 | `OP_NE`           | `!=`     | 1                                   | 1     |
-| 130 | `OP_AND`          | `&`      | 1                                   | 1     |
-| 131 | `OP_OR`           | `\|`     | 1                                   | 1     |
-| 132 | `OP_XOR`          | `^`      | 1                                   | 1     |
-| 143 | `OP_LAND`         | `&&`     | 1                                   | 1     |
-| 144 | `OP_LOR`          | `\|\|`   | 1                                   | 1     |
-| 150 | `OP_JUMP_IF`      | `?->`    | `3 + length` (4 if empty)           | 1     |
-| 151 | `OP_JUMP`         | `->`     | `3 + length` (4 if empty)           | 1     |
+| $keyID | Name              | Operator | Size                                | Count |
+| ------ | ----------------- | -------- | ----------------------------------- | ----- |
+| 40     | `OP_PUSH_PARAM`   | -        | `3 + length` (4 if empty)           | 1     |
+| 50     | `OP_PUSH_LITERAL` | -        | 5                                   | 2     |
+| 51     | `OP_PUSH_FLOAT`   | -        | 5                                   | 2     |
+| 52     | `OP_PUSH_HASH`    | -        | 5                                   | 2     |
+| 53     | `OP_RUN_FUNCTION` | `( )`    | `7 + length` (8 if empty)           | 2     |
+| 70     | `OP_INC`          | `++`     | 1                                   | 1     |
+| 71     | `OP_DEC`          | `--`     | 1                                   | 1     |
+| 80     | `OP_BIT_NOT`      | `~`      | 1                                   | 1     |
+| 81     | `OP_BOOL_CAST`    | `(bool)` | 1                                   | 1     |
+| 90     | `OP_MUL`          | `*`      | 1                                   | 1     |
+| 91     | `OP_DIV`          | `/`      | 1                                   | 1     |
+| 92     | `OP_MOD`          | `%`      | 1                                   | 1     |
+| 93     | `OP_ADD`          | `+`      | 1                                   | 1     |
+| 94     | `OP_SUB`          | `-`      | 1                                   | 1     |
+| 100    | `OP_SHL`          | `<<`     | 1                                   | 1     |
+| 101    | `OP_SHR`          | `>>`     | 1                                   | 1     |
+| 110    | `OP_LT`           | `<`      | 1                                   | 1     |
+| 111    | `OP_LE`           | `<=`     | 1                                   | 1     |
+| 112    | `OP_GT`           | `>`      | 1                                   | 1     |
+| 113    | `OP_GE`           | `>=`     | 1                                   | 1     |
+| 120    | `OP_EQ`           | `==`     | 1                                   | 1     |
+| 121    | `OP_NE`           | `!=`     | 1                                   | 1     |
+| 130    | `OP_AND`          | `&`      | 1                                   | 1     |
+| 131    | `OP_OR`           | `|`      | 1                                   | 1     |
+| 132    | `OP_XOR`          | `^`      | 1                                   | 1     |
+| 143    | `OP_LAND`         | `&&`     | 1                                   | 1     |
+| 144    | `OP_LOR`          | `||`     | 1                                   | 1     |
+| 150    | `OP_JUMP_IF`      | -        | `3 + length` (4 if empty)           | 1     |
+| 151    | `OP_JUMP`         | -        | `3 + length` (4 if empty)           | 1     |
 
 > [!NOTE]
 > "Size" for the variable-length opcodes is measured from the opcode byte through the end of the embedded section, and `length` refers to that section's own length field.
@@ -183,7 +188,9 @@ Opcode IDs are not assigned strictly continuously. Instead, as per Level-5 conve
 
 Anything outside the range 40..151 is rejected. Within it, only 40, 50-53, 70-71, 80-81, and 150-151 are handled individually. Every other ID is processed as a binary operator, so an ID in range that is not in the table (such as 140) pops two values and then fails, see [Issues](#issues).
 
-The groups appear to follow the precedence tiers of C-like languages, with tighter-binding operations at lower IDs. Within the arithmetic group, multiplication, division, and modulo (90-92) bind tighter than addition and subtraction (93-94). IDs 60 through 69 and 140 through 142 are skipped for whatever reason, presumably reserved for operators that were scrapped.
+The groups appear to follow the precedence tiers of C-like languages, with tighter-binding operations at lower IDs. Within the arithmetic group, multiplication, division, and modulo (90-92) bind tighter than addition and subtraction (93-94).
+
+IDs 60 through 69 are skipped, presumably reserved for operators that were scrapped. IDs 140 through 142 are also unused, but by cross-referencing with XQ's ranges, I have come to the conclusion that they were likely intended to be unary plus, unary minus, and logical NOT respectively. None of them are implemented in the evaluator, so the evaluator treats them like any other unknown ID in the range and pops two values before failing.
 
 ## Operands and Stack Effects
 
@@ -251,6 +258,8 @@ The `else` branch is optional. A bare `OP_JUMP` that is not preceded by an `OP_J
 
 As with `OP_PUSH_PARAM`, a branch is only evaluated if its `length >= 1` and `count >= 1`; otherwise the opcode occupies 4 bytes.
 
+It is possible that `OP_JUMP` was only ever meant to be the `else` half of `OP_JUMP_IF`, with the standalone behaviour being a fallback, and not actually the intended use. This is speculation as no samples using jumps have been found within the Yo-kai Watch franchise. However, I do consider it rather likely as the behaviour does make more sense from this viewpoint, and silent recovery is a core aspect of Level-5 convention in their engines.
+
 ### Unary Operators
 
 `OP_INC`, `OP_DEC`, `OP_BIT_NOT`, and `OP_BOOL_CAST` pop one value, apply their respective operation, and push the result back. They do nothing if the stack is empty.
@@ -266,15 +275,15 @@ If the stack holds only a single value, that value is popped and discarded and *
 Every value (`CValue`) on the stack will carry a type tag. Despite the wide range of theoretical types, CExpression bytecode itself can only emit two: S32 from `OP_PUSH_LITERAL` or `OP_PUSH_HASH`, and F32 from `OP_PUSH_FLOAT`.
 CExpression functions, however, are free to return any therefore being the only source of these other types. There is no game-independent source of these other types.
 
-| ID | Type  |
-| -- | ----- |
-| 0  | `S8`  |
-| 1  | `U8`  |
-| 2  | `S16` |
-| 3  | `U16` |
-| 4  | `S32` |
-| 5  | `U32` |
-| 6  | `F32` |
+| $keyID | Type  |
+| ------ | ----- |
+| 0      | `S8`  |
+| 1      | `U8`  |
+| 2      | `S16` |
+| 3      | `U16` |
+| 4      | `S32` |
+| 5      | `U32` |
+| 6      | `F32` |
 
 S32 is the default type. A tag greater than 6 is treated as S32 by promotion and as a no-op by unary operators.
 
@@ -282,15 +291,15 @@ S32 is the default type. A tag greater than 6 is treated as S32 by promotion and
 
 Binary operators first promote both operands to a common type using the following matrix, then operate in that type. The row is the left operand and the column is the right operand.
 
-| L\R | S8  | U8  | S16 | U16 | S32 | U32 | F32 |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| S8  | S8  | S16 | S16 | S32 | S32 | S32 | F32 |
-| U8  | S16 | U8  | S16 | U16 | S32 | U32 | F32 |
-| S16 | S16 | S16 | S16 | S32 | S32 | S32 | F32 |
-| U16 | S32 | U16 | S32 | U16 | S32 | U32 | S32 |
-| S32 | S32 | S32 | S32 | S32 | S32 | S32 | F32 |
-| U32 | S32 | U32 | S32 | U32 | S32 | U32 | F32 |
-| F32 | F32 | F32 | F32 | F32 | F32 | F32 | F32 |
+| $keyL\R | S8  | U8  | S16 | U16 | S32 | U32 | F32 |
+| ------- | --- | --- | --- | --- | --- | --- | --- |
+| S8      | S8  | S16 | S16 | S32 | S32 | S32 | F32 |
+| U8      | S16 | U8  | S16 | U16 | S32 | U32 | F32 |
+| S16     | S16 | S16 | S16 | S32 | S32 | S32 | F32 |
+| U16     | S32 | U16 | S32 | U16 | S32 | U32 | S32 |
+| S32     | S32 | S32 | S32 | S32 | S32 | S32 | F32 |
+| U32     | S32 | U32 | S32 | U32 | S32 | U32 | F32 |
+| F32     | F32 | F32 | F32 | F32 | F32 | F32 | F32 |
 
 > [!IMPORTANT]
 > The matrix is not symmetric, due to a minor bug: `U16 op F32` promotes to S32, whereas `F32 op U16` promotes to F32. This is very likely a copy-paste mistake. 
@@ -305,9 +314,9 @@ Binary operators first promote both operands to a common type using the followin
 | `*` `+` `-`                       | The promoted type.                                                                                                                                                 |
 | `/`                               | The promoted type. A zero divisor yields `0` for every integer type. F32 division is plain IEEE 754.                                                               |
 | `%`                               | The promoted type, except F32 promotion truncates both operands to S32. A zero divisor yields `0`.                                                                 |
-| `&` `\|` `^` `<<` `>>`            | The promoted type, except F32 promotion truncates both operands to S32 and the result is S32. `>>` is an arithmetic shift if signed types but logical if unsigned. |
+| `&` `|` `^` `<<` `>>`             | The promoted type, except F32 promotion truncates both operands to S32 and the result is S32. `>>` is an arithmetic shift if signed types but logical if unsigned. |
 | `<` `<=` `>` `>=` `==` `!=`       | Always S32 `0` or `1`, compared in the promoted type.                                                                                                              |
-| `&&` `\|\|`                       | Always S32 `0` or `1`, tested in the promoted type. Neither short-circuits, both operands have already been evaluated.                                             |
+| `&&` `||`                         | Always S32 `0` or `1`, tested in the promoted type. Neither short-circuits, both operands have already been evaluated.                                             |
 
 > [!IMPORTANT]
 > Because there is no logical NOT opcode, use `x == 0` instead.
@@ -336,7 +345,9 @@ Functions are resolved by hash, not by name. The hash is the CRC-32B (ISO-HDLC) 
 The engine builds a table of its native functions, sorts it by hash in ascending order, and binary searches it for each call.
 
 > [!NOTE]
-> This was likely done this way due to the limitations of C++03, which Nintendo 3DS developers were restricted to at the time because of ARMCC.
+> This was likely done this way due to the limitations of C++03, which Nintendo 3DS developers were restricted to at the time because of ARMCC.[^armcc]
+
+[^armcc]: [ARMCC Compiler 5 Migration Guide](https://support.arm.com/documentation/100068/0613/migrating-from-arm-compiler-5-to-arm-compiler-6/default-differences)
 
 A function is invoked as follows:
 
@@ -468,3 +479,6 @@ The evaluator is very forgiving of malformed data, as per Level-5 convention. He
 - `OP_RUN_FUNCTION` assumes the argument header exists. If fewer than 6 bytes remain in the section, the header is skipped entirely and only 5 bytes are consumed, and with 6 or 7 bytes remaining, the header is read from beyond the end of the section.
 - Sections are at most 32767 bytes long and hold at most 127 elements, though the latter can be worked around (see [Limits](#limits)). The stack is 64 values deep.
 - Type promotion is not symmetric: `U16 op F32` gives S32, but `F32 op U16` gives F32, so operand order matters when a U16 is involved. To get a float result, put the F32 operand on the left (see [Type Promotion](#type-promotion)).
+
+## Credits
+- [n123](https://github.com/n123git) for writing the specification, reference tool and reverse engineering the CExpression format.

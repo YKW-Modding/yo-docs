@@ -1,18 +1,19 @@
 ---
-title: Level-5 Signatures
+title: Platform Signatures
 parent: File Format Specifications
 grandparent: Modding Resources
 layout: default
 has_children: false
 ---
+
 # Platform Signatures
 
 **Filetype:** Signature<br/>
 **Location:** Embedded in file(s)<br/>
 **File Extension(s):** N/A<br/>
+**Used in:** Yo-kai Watch 1, Yo-kai Watch 2, Yo-kai Watch Blasters, Yo-kai Watch 3, Yo-kai Watch Busters 2<br/>
 **Platform(s):** Nintendo 3DS, Android, Nintendo Switch, PSP, PS Vita, Windows, iOS<br/>
 **Endianness:** Little-endian<br/>
-**Used in:** Yo-kai Watch 1, Yo-kai Watch 2, Yo-kai Watch Blasters, Yo-kai Watch 3, Yo-kai Watch Busters 2<br/>
 **Alignment:** 4 Byte Alignment<br/>
 **String Encoding:** ASCII
 
@@ -33,7 +34,7 @@ IMGC00
 └┴┴──── Format: IMG
 ```
 
-### Supported Platforms
+## Supported Platforms
 
 | Char | Code | Name      | 
 | ---- | ---- | --------- |
@@ -47,3 +48,7 @@ IMGC00
 
 > [!NOTE]
 > Name is not arbitrary; these are strings obtained from the binary of Yo-kai Watch 1 for Smartphone. The same applies to Code.
+
+## Credits
+- [onepiecefreak](https://github.com/onepiecefreak3) for reverse-engineering the format.
+- [n123](https://github.com/n123git) for completing the platform list and discovering that the version field is hexadecimal rather than decimal.

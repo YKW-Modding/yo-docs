@@ -11,11 +11,17 @@ has_children: true
 **Filetype:** Collision File<br/>
 **Location:** RomFS<br/>
 **File Extension(s):** `.xcl`<br/>
+**Signature:** N/A<br/>
+**Used in:** Yo-kai Watch Blasters, Yo-kai Watch 3, Yo-kai Watch Busters 2<br/>
 **Platform(s):** Nintendo 3DS<br/>
 **Endianness:** Little-endian<br/>
-**Used in:** Yo-kai Watch Blasters, Yo-kai Watch 3, Yo-kai Watch Busters 2<br/>
 **Alignment:** 4 Byte Alignment<br/>
-**Reference tool**: [yw-xcl](https://github.com/n123git/yw-xcl)<br/>
+**Reference tool:** [yw-xcl](https://github.com/n123git/yw-xcl)<br/>
+
+## Table of Contents
+
+* TOC
+{:toc}
 
 `.xcl` (X CoLlision) is a proprietary collision format developed by Level-5.
 Later games use a different engine (and therefore no longer `.xcl`) and earlier games used `.prm` (mesh) collisions.
@@ -77,7 +83,7 @@ struct XCLV2Header {
 
 The table begins at `chunkTableOffset` (always `0x18`). Each ChunkEntry declares the type, offset and size of a chunk, so a reader/writer can simply ignore types it has not been programmed for. This is what provides the compatibility mentioned above.
 
-The array is sorted by `TypeID` in ascending order. In practice it is always exactly either `[1, 2, 3, 4]` or `[1, 2, 3, 4, 5]`, with contiguous `chunkOff`s of `0`, `12`, `32`, `40`, `92`.
+The array is sorted by `TypeID` in ascending order. In practice it is always exactly either `[1, 2, 3, 4]` or `[1, 2, 3, 4, 5]`, with contiguous `chunkOff`s of `0`, `12`, `32`, `40`, and `92`.
 It is unknown whether the ordering is a requirement, although this is rather likely. I have not checked, although this should be trivial to confirm.
 
 All offsets here are relative to `chunkDataOffset`.
@@ -276,8 +282,6 @@ Note that `firstRow[i] + rowCount[i] == firstRow[i + 1]` and `sum(rowCount) == r
 Each SurfaceZone groups `rowCount` consecutive rows of the remap array into one zone, and `Triangle.zoneIndex` selects the zone a triangle belongs to.
 For example, a zone with the pairs `SOUND=2`, `CHRTYP=68`, and `wal=1` is three rows wide.
 
-<a name="colldesc"></a>
-
 #### CollAttrDesc array
 
 ```cpp
@@ -312,12 +316,12 @@ Span positions are relative to the cell's own slice of the triangle-index list, 
 
 Every triangle belongs to a singular run group, which determines which span of the slot it falls in:
 
-| Group ID | Name      | Slot field      |
-|----------|-----------|-----------------|
-| 0        | floorRun1 | `floorRuns[0]`  |
-| 1        | floorRun2 | `floorRuns[1]`  |
-| 2        | wallRun1  | `wallRuns[0]`   |
-| 3        | wallRun2  | `wallRuns[1]`   |
+| GroupID  | $keyName      | SlotSpan        |
+| -------- | ------------- | --------------- |
+| 0        | floorRun1     | `floorRuns[0]`  |
+| 1        | floorRun2     | `floorRuns[1]`  |
+| 2        | wallRun1      | `wallRuns[0]`   |
+| 3        | wallRun2      | `wallRuns[1]`   |
 
 The group isn't stored in the actual triangle, but it is determined by the triangle's collision attribute (note that the same triangle is always in the same group, in every cell it appears in!)
 
@@ -400,8 +404,6 @@ The ranges together cover the first `triIndexCount` entries, so `triIndexCount =
 The region contains `triIndexCount + 2 * cellCount` entries; the entries after the first `triIndexCount` are unused and zero-filled.
 The region is then padded with `0x00` to a 4-byte file boundary (see [padding](#padding)).
 
-<a name="padding"></a>
-
 #### Padding
 
 Both V1 and V2 follow these rules, and I've decided to give them a section of their own since I want to make sure nobody accidentally forgets to account for padding.
@@ -429,7 +431,7 @@ struct SegmentData {
 `attrCount` starts at `Type5.countsOffset` bytes from the start of SegmentData, you don't have to compute where the padding ends.
 
 Each hash names a map segment, a named sub-area of the map. Segmented maps are stored as a merged XCL for the whole map. Segment `i` holds the next `attrCount[i]` entries of `collAttrIdx`, starting where segment `i - 1` stopped as you'd expect.
-Each entry is an index into the [CollAttrDesc](#colldesc) array.
+Each entry is an index into the [CollAttrDesc](#collattrdesc-array) array.
 
 For example, `t109d30` (YW3) has four segments with counts `[12, 3, 4, 3]`:
 
@@ -511,7 +513,7 @@ struct XCLV1Header {
     f32 aabbMinZ;
     f32 aabbMaxX;
     f32 aabbMaxZ;
-    f32 cellSizeX; // ~ (aabbMaxX - aabbMinX) / cellCols (its exactly correct ~90% of the time) 
+    f32 cellSizeX; // ~ (aabbMaxX - aabbMinX) / cellCols (it's exactly correct ~90% of the time) 
     f32 cellSizeZ; // ~ (aabbMaxZ - aabbMinZ) / cellRows; (same note as above ^ )
 };
 ```
@@ -519,3 +521,6 @@ struct XCLV1Header {
 ### V1 Raw Data Layout
 
 Identical to V2 (including the [region order](#region-order) and [padding](#padding)), except with two changes: offsets are relative to the hardcoded offset `0x60` since there is no `rawDataOffset`, and there is no SegmentData.
+
+## Credits
+- [n123](https://github.com/n123git) for writing the specification, reference tool and reverse engineering `.xcl`.
