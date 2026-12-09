@@ -5,6 +5,7 @@ grandparent: Modding Resources
 layout: default
 has_children: false
 ---
+
 # Platform Signatures
 
 **Filetype:** Signature<br/>
