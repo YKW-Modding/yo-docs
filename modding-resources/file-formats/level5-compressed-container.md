@@ -16,6 +16,11 @@ has_children: true
 **Platform(s):** All<br/>
 **Endianness:** Little-endian<br/>
 
+## Table of Contents
+
+* TOC
+{:toc}
+
 The Level-5 Compressed Container (or L5CC) is a structure used within Level-5's proprietary formats to store compressed data (e.g., `ARC0`) as implemented by:
 ```cpp
 void lxpUncompress(void *outBuffer, uint32_t& outDecompressedSize, uint32_t outBufferSize, const void *compressedContainer) {}
