@@ -33,7 +33,7 @@ IMGC00
 └┴┴──── Format: IMG
 ```
 
-### Supported Platforms
+## Supported Platforms
 
 | Char | Code | Name      | 
 | ---- | ---- | --------- |
