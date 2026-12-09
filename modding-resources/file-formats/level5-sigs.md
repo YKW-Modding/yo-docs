@@ -10,9 +10,9 @@ has_children: false
 **Filetype:** Signature<br/>
 **Location:** Embedded in file(s)<br/>
 **File Extension(s):** N/A<br/>
+**Used in:** Yo-kai Watch 1, Yo-kai Watch 2, Yo-kai Watch Blasters, Yo-kai Watch 3, Yo-kai Watch Busters 2<br/>
 **Platform(s):** Nintendo 3DS, Android, Nintendo Switch, PSP, PS Vita, Windows, iOS<br/>
 **Endianness:** Little-endian<br/>
-**Used in:** Yo-kai Watch 1, Yo-kai Watch 2, Yo-kai Watch Blasters, Yo-kai Watch 3, Yo-kai Watch Busters 2<br/>
 **Alignment:** 4 Byte Alignment<br/>
 **String Encoding:** ASCII
 
