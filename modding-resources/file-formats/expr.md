@@ -120,37 +120,37 @@ The 32767-byte length limit cannot be bypassed. Every embedded section must fit 
 
 ## Opcodes
 
-| ID  | Name              | Operator | Size                                | Count |
-| --- | ----------------- | -------- | ----------------------------------- | ----- |
-| 40  | `OP_PUSH_PARAM`   | -        | `3 + length` (4 if empty)           | 1     |
-| 50  | `OP_PUSH_LITERAL` | -        | 5                                   | 2     |
-| 51  | `OP_PUSH_FLOAT`   | -        | 5                                   | 2     |
-| 52  | `OP_PUSH_HASH`    | -        | 5                                   | 2     |
-| 53  | `OP_RUN_FUNCTION` | `( )`    | `7 + length` (8 if empty)           | 2     |
-| 70  | `OP_INC`          | `++`     | 1                                   | 1     |
-| 71  | `OP_DEC`          | `--`     | 1                                   | 1     |
-| 80  | `OP_BIT_NOT`      | `~`      | 1                                   | 1     |
-| 81  | `OP_BOOL_CAST`    | `(bool)` | 1                                   | 1     |
-| 90  | `OP_MUL`          | `*`      | 1                                   | 1     |
-| 91  | `OP_DIV`          | `/`      | 1                                   | 1     |
-| 92  | `OP_MOD`          | `%`      | 1                                   | 1     |
-| 93  | `OP_ADD`          | `+`      | 1                                   | 1     |
-| 94  | `OP_SUB`          | `-`      | 1                                   | 1     |
-| 100 | `OP_SHL`          | `<<`     | 1                                   | 1     |
-| 101 | `OP_SHR`          | `>>`     | 1                                   | 1     |
-| 110 | `OP_LT`           | `<`      | 1                                   | 1     |
-| 111 | `OP_LE`           | `<=`     | 1                                   | 1     |
-| 112 | `OP_GT`           | `>`      | 1                                   | 1     |
-| 113 | `OP_GE`           | `>=`     | 1                                   | 1     |
-| 120 | `OP_EQ`           | `==`     | 1                                   | 1     |
-| 121 | `OP_NE`           | `!=`     | 1                                   | 1     |
-| 130 | `OP_AND`          | `&`      | 1                                   | 1     |
-| 131 | `OP_OR`           | `\|`     | 1                                   | 1     |
-| 132 | `OP_XOR`          | `^`      | 1                                   | 1     |
-| 143 | `OP_LAND`         | `&&`     | 1                                   | 1     |
-| 144 | `OP_LOR`          | `\|\|`   | 1                                   | 1     |
-| 150 | `OP_JUMP_IF`      | `?->`    | `3 + length` (4 if empty)           | 1     |
-| 151 | `OP_JUMP`         | `->`     | `3 + length` (4 if empty)           | 1     |
+| $keyID | Name              | Operator | Size                                | Count |
+| ------ | ----------------- | -------- | ----------------------------------- | ----- |
+| 40     | `OP_PUSH_PARAM`   | -        | `3 + length` (4 if empty)           | 1     |
+| 50     | `OP_PUSH_LITERAL` | -        | 5                                   | 2     |
+| 51     | `OP_PUSH_FLOAT`   | -        | 5                                   | 2     |
+| 52     | `OP_PUSH_HASH`    | -        | 5                                   | 2     |
+| 53     | `OP_RUN_FUNCTION` | `( )`    | `7 + length` (8 if empty)           | 2     |
+| 70     | `OP_INC`          | `++`     | 1                                   | 1     |
+| 71     | `OP_DEC`          | `--`     | 1                                   | 1     |
+| 80     | `OP_BIT_NOT`      | `~`      | 1                                   | 1     |
+| 81     | `OP_BOOL_CAST`    | `(bool)` | 1                                   | 1     |
+| 90     | `OP_MUL`          | `*`      | 1                                   | 1     |
+| 91     | `OP_DIV`          | `/`      | 1                                   | 1     |
+| 92     | `OP_MOD`          | `%`      | 1                                   | 1     |
+| 93     | `OP_ADD`          | `+`      | 1                                   | 1     |
+| 94     | `OP_SUB`          | `-`      | 1                                   | 1     |
+| 100    | `OP_SHL`          | `<<`     | 1                                   | 1     |
+| 101    | `OP_SHR`          | `>>`     | 1                                   | 1     |
+| 110    | `OP_LT`           | `<`      | 1                                   | 1     |
+| 111    | `OP_LE`           | `<=`     | 1                                   | 1     |
+| 112    | `OP_GT`           | `>`      | 1                                   | 1     |
+| 113    | `OP_GE`           | `>=`     | 1                                   | 1     |
+| 120    | `OP_EQ`           | `==`     | 1                                   | 1     |
+| 121    | `OP_NE`           | `!=`     | 1                                   | 1     |
+| 130    | `OP_AND`          | `&`      | 1                                   | 1     |
+| 131    | `OP_OR`           | `\|`     | 1                                   | 1     |
+| 132    | `OP_XOR`          | `^`      | 1                                   | 1     |
+| 143    | `OP_LAND`         | `&&`     | 1                                   | 1     |
+| 144    | `OP_LOR`          | `\|\|`   | 1                                   | 1     |
+| 150    | `OP_JUMP_IF`      | -        | `3 + length` (4 if empty)           | 1     |
+| 151    | `OP_JUMP`         | -        | `3 + length` (4 if empty)           | 1     |
 
 > [!NOTE]
 > "Size" for the variable-length opcodes is measured from the opcode byte through the end of the embedded section, and `length` refers to that section's own length field.
@@ -266,15 +266,15 @@ If the stack holds only a single value, that value is popped and discarded and *
 Every value (`CValue`) on the stack will carry a type tag. Despite the wide range of theoretical types, CExpression bytecode itself can only emit two: S32 from `OP_PUSH_LITERAL` or `OP_PUSH_HASH`, and F32 from `OP_PUSH_FLOAT`.
 CExpression functions, however, are free to return any therefore being the only source of these other types. There is no game-independent source of these other types.
 
-| ID | Type  |
-| -- | ----- |
-| 0  | `S8`  |
-| 1  | `U8`  |
-| 2  | `S16` |
-| 3  | `U16` |
-| 4  | `S32` |
-| 5  | `U32` |
-| 6  | `F32` |
+| $keyID | Type  |
+| ------ | ----- |
+| 0      | `S8`  |
+| 1      | `U8`  |
+| 2      | `S16` |
+| 3      | `U16` |
+| 4      | `S32` |
+| 5      | `U32` |
+| 6      | `F32` |
 
 S32 is the default type. A tag greater than 6 is treated as S32 by promotion and as a no-op by unary operators.
 
@@ -282,15 +282,15 @@ S32 is the default type. A tag greater than 6 is treated as S32 by promotion and
 
 Binary operators first promote both operands to a common type using the following matrix, then operate in that type. The row is the left operand and the column is the right operand.
 
-| L\R | S8  | U8  | S16 | U16 | S32 | U32 | F32 |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| S8  | S8  | S16 | S16 | S32 | S32 | S32 | F32 |
-| U8  | S16 | U8  | S16 | U16 | S32 | U32 | F32 |
-| S16 | S16 | S16 | S16 | S32 | S32 | S32 | F32 |
-| U16 | S32 | U16 | S32 | U16 | S32 | U32 | S32 |
-| S32 | S32 | S32 | S32 | S32 | S32 | S32 | F32 |
-| U32 | S32 | U32 | S32 | U32 | S32 | U32 | F32 |
-| F32 | F32 | F32 | F32 | F32 | F32 | F32 | F32 |
+| $keyL\R | S8  | U8  | S16 | U16 | S32 | U32 | F32 |
+| ------- | --- | --- | --- | --- | --- | --- | --- |
+| S8      | S8  | S16 | S16 | S32 | S32 | S32 | F32 |
+| U8      | S16 | U8  | S16 | U16 | S32 | U32 | F32 |
+| S16     | S16 | S16 | S16 | S32 | S32 | S32 | F32 |
+| U16     | S32 | U16 | S32 | U16 | S32 | U32 | S32 |
+| S32     | S32 | S32 | S32 | S32 | S32 | S32 | F32 |
+| U32     | S32 | U32 | S32 | U32 | S32 | U32 | F32 |
+| F32     | F32 | F32 | F32 | F32 | F32 | F32 | F32 |
 
 > [!IMPORTANT]
 > The matrix is not symmetric, due to a minor bug: `U16 op F32` promotes to S32, whereas `F32 op U16` promotes to F32. This is very likely a copy-paste mistake. 
