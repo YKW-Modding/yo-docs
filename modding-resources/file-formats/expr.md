@@ -183,7 +183,9 @@ Opcode IDs are not assigned strictly continuously. Instead, as per Level-5 conve
 
 Anything outside the range 40..151 is rejected. Within it, only 40, 50-53, 70-71, 80-81, and 150-151 are handled individually. Every other ID is processed as a binary operator, so an ID in range that is not in the table (such as 140) pops two values and then fails, see [Issues](#issues).
 
-The groups appear to follow the precedence tiers of C-like languages, with tighter-binding operations at lower IDs. Within the arithmetic group, multiplication, division, and modulo (90-92) bind tighter than addition and subtraction (93-94). IDs 60 through 69 and 140 through 142 are skipped for whatever reason, presumably reserved for operators that were scrapped.
+The groups appear to follow the precedence tiers of C-like languages, with tighter-binding operations at lower IDs. Within the arithmetic group, multiplication, division, and modulo (90-92) bind tighter than addition and subtraction (93-94).
+
+IDs 60 through 69 are skipped, presumably reserved for operators that were scrapped. IDs 140 through 142 are also unused, but by cross-referencing with XQ's ranges, I have come to the conclusion that they were likely intended to be unary plus, unary minus, and logical NOT respectively. None of them are implemented in the evaluator, so the evaluator treats them like any other unknown ID in the range and pops two values before failing.
 
 ## Operands and Stack Effects
 
