@@ -19,6 +19,7 @@ has_children: true
 **Reference tool:** [yw-xcl](https://github.com/n123git/yw-xcl)<br/>
 
 ## Table of Contents
+{: .no_toc }
 
 * TOC
 {:toc}

@@ -17,6 +17,7 @@ has_children: true
 **Endianness:** Little-endian<br/>
 
 ## Table of Contents
+{: .no_toc }
 
 * TOC
 {:toc}
