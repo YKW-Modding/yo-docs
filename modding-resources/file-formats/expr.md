@@ -19,6 +19,7 @@ has_children: false
 **Reference tool**: [yw-expr](https://github.com/n123git/yw-expr)<br/>
 
 ## Table of Contents
+{: .no_toc }
 
 * TOC
 {:toc}
