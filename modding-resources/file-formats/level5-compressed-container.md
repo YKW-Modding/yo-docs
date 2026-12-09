@@ -16,7 +16,7 @@ has_children: true
 **Endianness:** Little-endian<br/>
 **Used in:** Yo-kai Watch 1, Yo-kai Watch 2, Yo-kai Watch Blasters, Yo-kai Watch 3, Yo-kai Watch Busters 2<br/>
 
-The Level-5 Compressed Container is a structure used within Level-5's proprietary formats to store compressed data (e.g., `ARC0`) as implemented by:
+The Level-5 Compressed Container (or L5CC) is a structure used within Level-5's proprietary formats to store compressed data (e.g., `ARC0`) as implemented by:
 ```cpp
 void lxpUncompress(void *outBuffer, uint32_t& outDecompressedSize, uint32_t outBufferSize, const void *compressedContainer) {}
 uint32_t lxpUncompress_Size(void *compressionHeader) {}
