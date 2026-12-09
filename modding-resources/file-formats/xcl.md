@@ -513,7 +513,7 @@ struct XCLV1Header {
     f32 aabbMinZ;
     f32 aabbMaxX;
     f32 aabbMaxZ;
-    f32 cellSizeX; // ~ (aabbMaxX - aabbMinX) / cellCols (its exactly correct ~90% of the time) 
+    f32 cellSizeX; // ~ (aabbMaxX - aabbMinX) / cellCols (it's exactly correct ~90% of the time) 
     f32 cellSizeZ; // ~ (aabbMaxZ - aabbMinZ) / cellRows; (same note as above ^ )
 };
 ```
