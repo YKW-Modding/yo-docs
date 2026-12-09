@@ -253,6 +253,8 @@ The `else` branch is optional. A bare `OP_JUMP` that is not preceded by an `OP_J
 
 As with `OP_PUSH_PARAM`, a branch is only evaluated if its `length >= 1` and `count >= 1`; otherwise the opcode occupies 4 bytes.
 
+It is possible that `OP_JUMP` was only ever meant to be the `else` half of `OP_JUMP_IF`, with the standalone behaviour being a fallback, and not actually the intended use. This is speculation as no samples using jumps have been found within the Yo-kai Watch franchise. However, I do consider it rather likely as the behaviour does make more sense from this viewpoint, and silent recovery is a core aspect of Level-5 convention in their engines.
+
 ### Unary Operators
 
 `OP_INC`, `OP_DEC`, `OP_BIT_NOT`, and `OP_BOOL_CAST` pop one value, apply their respective operation, and push the result back. They do nothing if the stack is empty.
