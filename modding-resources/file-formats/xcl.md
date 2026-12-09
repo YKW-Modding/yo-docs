@@ -516,3 +516,6 @@ struct XCLV1Header {
 ### V1 Raw Data Layout
 
 Identical to V2 (including the [region order](#region-order) and [padding](#padding)), except with two changes: offsets are relative to the hardcoded offset `0x60` since there is no `rawDataOffset`, and there is no SegmentData.
+
+## Credits
+- [n123](https://github.com/n123git) for writing the specification, reference tool and reverse engineering `.xcl`.
