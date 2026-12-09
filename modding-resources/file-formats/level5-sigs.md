@@ -48,3 +48,7 @@ IMGC00
 
 > [!NOTE]
 > Name is not arbitrary; these are strings obtained from the binary of Yo-kai Watch 1 for Smartphone. The same applies to Code.
+
+## Credits
+- [onepiecefreak](https://github.com/onepiecefreak3) for reverse-engineering the format.
+- [n123](https://github.com/n123git) for completing the platform list and discovering that the version field is hexadecimal rather than decimal.
