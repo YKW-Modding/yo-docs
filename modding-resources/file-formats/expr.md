@@ -145,10 +145,10 @@ The 32767-byte length limit cannot be bypassed. Every embedded section must fit 
 | 120    | `OP_EQ`           | `==`     | 1                                   | 1     |
 | 121    | `OP_NE`           | `!=`     | 1                                   | 1     |
 | 130    | `OP_AND`          | `&`      | 1                                   | 1     |
-| 131    | `OP_OR`           | `\|`     | 1                                   | 1     |
+| 131    | `OP_OR`           | `|`      | 1                                   | 1     |
 | 132    | `OP_XOR`          | `^`      | 1                                   | 1     |
 | 143    | `OP_LAND`         | `&&`     | 1                                   | 1     |
-| 144    | `OP_LOR`          | `\|\|`   | 1                                   | 1     |
+| 144    | `OP_LOR`          | `||`     | 1                                   | 1     |
 | 150    | `OP_JUMP_IF`      | -        | `3 + length` (4 if empty)           | 1     |
 | 151    | `OP_JUMP`         | -        | `3 + length` (4 if empty)           | 1     |
 
@@ -309,9 +309,9 @@ Binary operators first promote both operands to a common type using the followin
 | `*` `+` `-`                       | The promoted type.                                                                                                                                                 |
 | `/`                               | The promoted type. A zero divisor yields `0` for every integer type. F32 division is plain IEEE 754.                                                               |
 | `%`                               | The promoted type, except F32 promotion truncates both operands to S32. A zero divisor yields `0`.                                                                 |
-| `&` `\|` `^` `<<` `>>`            | The promoted type, except F32 promotion truncates both operands to S32 and the result is S32. `>>` is an arithmetic shift if signed types but logical if unsigned. |
+| `&` `|` `^` `<<` `>>`             | The promoted type, except F32 promotion truncates both operands to S32 and the result is S32. `>>` is an arithmetic shift if signed types but logical if unsigned. |
 | `<` `<=` `>` `>=` `==` `!=`       | Always S32 `0` or `1`, compared in the promoted type.                                                                                                              |
-| `&&` `\|\|`                       | Always S32 `0` or `1`, tested in the promoted type. Neither short-circuits, both operands have already been evaluated.                                             |
+| `&&` `||`                         | Always S32 `0` or `1`, tested in the promoted type. Neither short-circuits, both operands have already been evaluated.                                             |
 
 > [!IMPORTANT]
 > Because there is no logical NOT opcode, use `x == 0` instead.
