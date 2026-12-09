@@ -93,7 +93,7 @@ A child can either be a leaf or an internal node. Leaf children are stored as-is
 
 A node value contains information about its own children. Bits 7 and 6 indicate whether its bit-0 and bit-1 children, respectively, are leaves. The remaining 6 bits, referred to as `c`, encode an offset used to locate the pair containing the node's children.
 
-The pair containing a node's children is located at `containing_pair + 1 + c`, where `containing_pair` is the index of the pair containing the node's value. In other words, the target pair is `c` pairs after the containing pair.
+The pair containing a node's children is located at `containing_pair + 1 + c`, where `containing_pair` is the index of the pair containing the node's value.
 
 The root is a special case here, as it has no containing pair. Its value is stored in `treeRoot`, which holds only the two leaf flags, with `c` being 0. Its children are always stored in pair 0.
 
