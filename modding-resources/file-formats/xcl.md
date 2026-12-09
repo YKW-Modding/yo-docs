@@ -18,6 +18,11 @@ has_children: true
 **Alignment:** 4 Byte Alignment<br/>
 **Reference tool:** [yw-xcl](https://github.com/n123git/yw-xcl)<br/>
 
+## Table of Contents
+
+* TOC
+{:toc}
+
 `.xcl` (X CoLlision) is a proprietary collision format developed by Level-5.
 Later games use a different engine (and therefore no longer `.xcl`) and earlier games used `.prm` (mesh) collisions.
 
