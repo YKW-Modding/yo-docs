@@ -336,7 +336,9 @@ Functions are resolved by hash, not by name. The hash is the CRC-32B (ISO-HDLC) 
 The engine builds a table of its native functions, sorts it by hash in ascending order, and binary searches it for each call.
 
 > [!NOTE]
-> This was likely done this way due to the limitations of C++03, which Nintendo 3DS developers were restricted to at the time because of ARMCC.
+> This was likely done this way due to the limitations of C++03, which Nintendo 3DS developers were restricted to at the time because of ARMCC.[^armcc]
+
+[^armcc]: [ARMCC Compiler 5 Migration Guide](https://support.arm.com/documentation/100068/0613/migrating-from-arm-compiler-5-to-arm-compiler-6/default-differences)
 
 A function is invoked as follows:
 
