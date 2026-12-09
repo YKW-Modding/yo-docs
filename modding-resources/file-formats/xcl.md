@@ -11,9 +11,10 @@ has_children: true
 **Filetype:** Collision File<br/>
 **Location:** RomFS<br/>
 **File Extension(s):** `.xcl`<br/>
+**Signature:** N/A<br/>
+**Used in:** Yo-kai Watch Blasters, Yo-kai Watch 3, Yo-kai Watch Busters 2<br/>
 **Platform(s):** Nintendo 3DS<br/>
 **Endianness:** Little-endian<br/>
-**Used in:** Yo-kai Watch Blasters, Yo-kai Watch 3, Yo-kai Watch Busters 2<br/>
 **Alignment:** 4 Byte Alignment<br/>
 **Reference tool:** [yw-xcl](https://github.com/n123git/yw-xcl)<br/>
 
