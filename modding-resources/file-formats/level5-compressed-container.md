@@ -182,3 +182,8 @@ The compressed stream is a standard ZLib-wrapped DEFLATE stream, as defined by [
 
 > [!CAUTION]
 > Many Yo-kai Watch games do NOT implement ZLib. Only use ZLib in supporting games such as Yo-kai Watch 1 for Smartphone.
+
+## Credits
+- [onepiecefreak](https://github.com/onepiecefreak3) for independently figuring out the format accurately, developing the first stable tool (Kuriimu), and assisting with this Credits section.
+- [polaris](https://github.com/polaris-) for the initial research and the release of [xfsatool](https://github.com/mhvuze/3ds-xfsatool), which provided an early, albeit imperfect, implementation.
+- [n123](https://github.com/n123git) for reverse-engineering the official compression algorithms, and writing this documentation.
