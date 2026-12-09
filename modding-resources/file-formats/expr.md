@@ -474,3 +474,6 @@ The evaluator is very forgiving of malformed data, as per Level-5 convention. He
 - `OP_RUN_FUNCTION` assumes the argument header exists. If fewer than 6 bytes remain in the section, the header is skipped entirely and only 5 bytes are consumed, and with 6 or 7 bytes remaining, the header is read from beyond the end of the section.
 - Sections are at most 32767 bytes long and hold at most 127 elements, though the latter can be worked around (see [Limits](#limits)). The stack is 64 values deep.
 - Type promotion is not symmetric: `U16 op F32` gives S32, but `F32 op U16` gives F32, so operand order matters when a U16 is involved. To get a float result, put the F32 operand on the left (see [Type Promotion](#type-promotion)).
+
+## Credits
+- [n123](https://github.com/n123git) for writing the specification, reference tool and reverse engineering the CExpression format.
