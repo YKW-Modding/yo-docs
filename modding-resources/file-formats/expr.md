@@ -483,3 +483,7 @@ The evaluator is very forgiving of malformed data, as per Level-5 convention. He
 
 ## Credits
 - [n123](https://github.com/n123git) for writing the specification, reference tool and reverse engineering the CExpression format.
+
+---
+
+<!-- the --- above is to clearly separate the Credits and the footnotes -->
