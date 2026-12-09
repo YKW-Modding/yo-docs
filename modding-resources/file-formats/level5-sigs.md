@@ -1,5 +1,5 @@
 ---
-title: Level-5 Signatures
+title: Platform Signatures
 parent: File Format Specifications
 grandparent: Modding Resources
 layout: default
