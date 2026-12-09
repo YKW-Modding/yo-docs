@@ -106,6 +106,6 @@ The Name Table is a [L5CC Compressed](./level5-compressed-container.html) string
 Note that when writing, files should be sorted alphabetically by name when assigning offsets, just as the entries of the file entry table are sorted by `crc32`.
 
 ## Credits
-- [onepiecefreak](https://github.com/onepiecefreak3) for building on the understanding, developing the first stable tool (Kuriimu), and assisting with this Credits section.
+- [onepiecefreak](https://github.com/onepiecefreak3) for independently figuring out the format in greater detail, developing the first stable tool (Kuriimu), and assisting with this Credits section.
 - [polaris](https://github.com/polaris-) for the initial understanding of the format and the release of [xfsatool](https://github.com/mhvuze/3ds-xfsatool).
 - [n123](https://github.com/n123git) for the `fileIdxBits` discovery, and writing this documentation.
