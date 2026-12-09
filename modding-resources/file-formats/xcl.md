@@ -83,7 +83,7 @@ struct XCLV2Header {
 
 The table begins at `chunkTableOffset` (always `0x18`). Each ChunkEntry declares the type, offset and size of a chunk, so a reader/writer can simply ignore types it has not been programmed for. This is what provides the compatibility mentioned above.
 
-The array is sorted by `TypeID` in ascending order. In practice it is always exactly either `[1, 2, 3, 4]` or `[1, 2, 3, 4, 5]`, with contiguous `chunkOff`s of `0`, `12`, `32`, `40`, `92`.
+The array is sorted by `TypeID` in ascending order. In practice it is always exactly either `[1, 2, 3, 4]` or `[1, 2, 3, 4, 5]`, with contiguous `chunkOff`s of `0`, `12`, `32`, `40`, and `92`.
 It is unknown whether the ordering is a requirement, although this is rather likely. I have not checked, although this should be trivial to confirm.
 
 All offsets here are relative to `chunkDataOffset`.
