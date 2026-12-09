@@ -12,9 +12,9 @@ has_children: false
 **Location:** Embedded in config file(s)<br/>
 **File Extension(s):** N/A<br/>
 **Signature:** N/A<br/>
+**Used in:** Yo-kai Watch 1, Yo-kai Watch 2, Yo-kai Watch Blasters, Yo-kai Watch 3, Yo-kai Watch Busters 2, Yo-kai Watch 4, Gakuen<br/>
 **Platform(s):** Nintendo 3DS, Nintendo Switch, iOS, Android<br/>
 **Endianness:** Big-endian<br/>
-**Used in:** Yo-kai Watch 1, Yo-kai Watch 2, Yo-kai Watch Blasters, Yo-kai Watch 3, Yo-kai Watch Busters 2, Yo-kai Watch 4, Gakuen<br/>
 **Alignment:** N/A<br/>
 **Reference tool**: [yw-expr](https://github.com/n123git/yw-expr)<br/>
 
