@@ -26,16 +26,16 @@ All compressed data is stored using this structure. It starts with a 32-bit head
 
 ## Compression Methods
 
-| ID | Method        |
-| -- | ------------- |
-| 0  | Uncompressed  |
-| 1  | LZ10          |
-| 2  | Huffman 4-bit |
-| 3  | Huffman 8-bit |
-| 4  | RLE           |
-| 5  | ZLib          |
-| 6  | Invalid       |
-| 7  | Invalid       |
+| $keyID | Method        |
+| ------ | ------------- |
+| 0      | Uncompressed  |
+| 1      | LZ10          |
+| 2      | Huffman 4-bit |
+| 3      | Huffman 8-bit |
+| 4      | RLE           |
+| 5      | ZLib          |
+| 6      | Invalid       |
+| 7      | Invalid       |
 
 > [!WARNING]
 > Compression method IDs 6 and 7 are considered invalid and should not appear in a valid L5CC. Ideally treat these as errors.
