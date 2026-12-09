@@ -28,7 +28,7 @@ has_children: true
 Later games use a different engine (and therefore no longer `.xcl`) and earlier games used `.prm` (mesh) collisions.
 
 XCL files have no strings or file signature (magic).
-XCL files are compressed in their entirety, not on a per-struct basis, using L5CC.
+XCL files are compressed in their entirety, not on a per-struct basis, using the [L5CC](./level5-compressed-container.html) format.
 
 > [!CAUTION]
 > Floats in this file should *never* be NaN, Infinity or -Infinity, although they can be -0.
