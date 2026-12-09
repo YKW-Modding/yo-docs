@@ -12,9 +12,9 @@ has_children: true
 **Location:** Embedded in file(s)<br/>
 **File Extension(s):** N/A<br/>
 **Signature:** N/A<br/>
+**Used in:** Yo-kai Watch 1, Yo-kai Watch 2, Yo-kai Watch Blasters, Yo-kai Watch 3, Yo-kai Watch Busters 2<br/>
 **Platform(s):** All<br/>
 **Endianness:** Little-endian<br/>
-**Used in:** Yo-kai Watch 1, Yo-kai Watch 2, Yo-kai Watch Blasters, Yo-kai Watch 3, Yo-kai Watch Busters 2<br/>
 
 The Level-5 Compressed Container (or L5CC) is a structure used within Level-5's proprietary formats to store compressed data (e.g., `ARC0`) as implemented by:
 ```cpp
