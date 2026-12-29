@@ -4,7 +4,7 @@ layout: default
 parent: Param IDs
 grand_parent: Modding Resources
 lang: fr
-permalink: /modding-resources/param-ids/
+permalink: /modding-resources/param-ids/yw3-param-ids.html
 ---
 
 # YW3 Param IDs
