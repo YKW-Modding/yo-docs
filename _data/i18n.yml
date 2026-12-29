@@ -1,0 +1,8 @@
+en:
+  name: English
+  label: Language
+  fallback: Not translated yet
+fr:
+  name: Français
+  label: Langue
+  fallback: Pas encore traduite
