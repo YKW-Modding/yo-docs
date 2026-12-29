@@ -15,5 +15,28 @@
   </select>
 </div>
 <script>
-  document.getElementById('lang-select').addEventListener('change', ev => window.location.assign(ev.target.value + window.location.hash));
+{
+  const KEY = 'yo-docs.lang'; /* just to make things abundantly clear, the yo-docs namespace is because the localStorage affects all of the site not just the yo-docs subdomain */
+  const select = document.getElementById('lang-select');
+
+  select.addEventListener('change', () => {
+    const [option] = select.selectedOptions;
+    try {
+      localStorage.setItem(KEY, option.lang);
+    } catch (e) {
+      if (!(e instanceof DOMException)) throw e;
+      console.warn('Language choice could not be saved:', e);
+    }
+    window.location.assign(option.value + window.location.hash);
+  });
+  {% if site.active_lang == site.default_lang %}
+  try {
+    const saved = localStorage.getItem(KEY);
+    const option = [...select.options].find(o => o.lang === saved);
+    if (option && !option.selected) window.location.replace(option.value + window.location.search + window.location.hash);
+  } catch (e) {
+    if (!(e instanceof DOMException)) throw e;
+  }
+  {% endif %}
+}
 </script>
