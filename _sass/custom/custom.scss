@@ -1,0 +1,28 @@
+.lang-switcher {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: $sp-2;
+  padding: $sp-2 $gutter-spacing-sm;
+
+  @include mq(md) {
+    padding: 0 $sp-2;
+  }
+}
+
+.lang-select {
+  padding: $sp-1 $sp-2;
+  font: inherit;
+  font-size: 0.875rem;
+  color: $body-text-color;
+  background-color: $body-background-color;
+  border: $border $border-color;
+  border-radius: $border-radius;
+  cursor: pointer;
+}
+
+.lang-fallback {
+  font-size: 0.75rem;
+  color: $grey-dk-000;
+  white-space: nowrap;
+}

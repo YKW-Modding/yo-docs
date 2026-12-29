@@ -1,71 +1,19 @@
-{% assign lang_names = "en:English|fr:Français|ko:한국어" | split: "|" %}
-
-<!-- <pre style="font-size: 11px; opacity: 0.6; white-space: pre-wrap;">
-DEBUG
-site.active_lang: [{{ site.active_lang }}]
-site.default_lang: [{{ site.default_lang }}]
-site.languages: [{{ site.languages }}]
-site.baseurl: [{{ site.baseurl }}]
-page.lang: [{{ page.lang }}]
-page.url: [{{ page.url }}]
-page.rendered_lang: [{{ page.rendered_lang }}]
-</pre> 
-
+{% assign ui = site.data.i18n[site.active_lang] %}
 <div class="lang-switcher">
-  <select id="lang-select" aria-label="Choose language">
+  {% if page.rendered_lang and page.rendered_lang != site.active_lang %}
+    <span class="lang-fallback">{{ ui.fallback }}</span>
+  {% endif %}
+  <select id="lang-select" class="lang-select" aria-label="{{ ui.label }}">
     {% for lang in site.languages %}
-      {% assign lang_label = lang %}
-      {% for pair in lang_names %}
-        {% assign parts = pair | split: ":" %}
-        {% if parts[0] == lang %}
-          {% assign lang_label = parts[1] %}
-        {% endif %}
-      {% endfor %}
-      <option value="{{ lang }}" {% if lang == site.active_lang %}selected{% endif %}>
-        {{ lang_label }}
-      </option>
+      {% if lang == site.default_lang %}
+        {% assign prefix = site.baseurl %}
+      {% else %}
+        {% assign prefix = site.baseurl | append: "/" | append: lang %}
+      {% endif %}
+      <option value="{{ prefix }}{{ page.url }}" lang="{{ lang }}"{% if lang == site.active_lang %} selected{% endif %}>{{ site.data.i18n[lang].name }}</option>
     {% endfor %}
   </select>
 </div>
--->
-
-{% if page.rendered_lang != site.active_lang %}
-<div class="translation-notice" style="font-size: 0.85em; opacity: 0.75; margin-top: 4px;">
-  This page isn't in {{ site.active_lang}} yet. Here is the {{ page.rendered_lang }} version.
-</div>
-{% endif %}
-
 <script>
-{
-  const select = document.getElementById('lang-select');
-
-  if (select) {
-    const defaultLang = {{ site.default_lang | jsonify }};
-    const languages = {{ site.languages | jsonify }};
-    const baseurl = {{ site.baseurl | jsonify }};
-    let path = window.location.pathname;
-    if (baseurl && path.startsWith(baseurl)) path = path.slice(baseurl.length);
-    if (path === '' || path === '/') path = '/index.html';
-
-    const lastDot = path.lastIndexOf('.');
-    const ext = lastDot !== -1 ? path.slice(lastDot) : '';
-    let filename = lastDot !== -1 ? path.slice(0, lastDot) : path;
-
-    for (const candidate of languages) {
-      const suffix = `_${candidate}`;
-      if (filename.endsWith(suffix)) {
-        filename = filename.slice(0, -suffix.length);
-        break;
-      }
-    }
-
-    select.addEventListener('change', () => {
-      const target = select.value;
-      const newFilename = target === defaultLang ? filename : `${filename}_${target}`;
-      let newPath = `${newFilename}${ext}`;
-      if (newPath === '/index.html') newPath = '/';
-      window.location.href = baseurl + newPath;
-    });
-  }
-}
+  document.getElementById('lang-select').addEventListener('change', ev => window.location.assign(ev.target.value + window.location.hash));
 </script>

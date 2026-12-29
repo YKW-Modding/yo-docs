@@ -1,4 +1,6 @@
 name: CI
+env:
+  CFLAGS: "-include stdbool.h"
 on:
   push:
     branches: ["main"]
@@ -16,7 +18,7 @@ concurrency:
 jobs:
   # Build job
   build:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       - name: Checkout
         uses: actions/checkout@v3

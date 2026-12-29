@@ -55,14 +55,32 @@ Here are the parameters within a `DATA_ITEM` entry; the trigger's properties:<br
 
   * 1st param (`TriggerType`): The type of trigger you want to define, this determines the calling mechanism as explained earlier. You should ideally know which type beforehand. Some common types include:
     * `11` (`0xB`) - NPCTrigger
-    * `21` (`0x15`) - FuncPointTrigger
-    * `39` (`0x27`) - SearchPointTrigger
+    * `13` (`0xD`) - CExpressionTrigger
+    * `21` (`0x15`) - FuncPointEnterTrigger
+    * `22` (`0x16`) - FuncPointExitTrigger
+    * `23` (`0x17`) - FuncPointSpTrigger
+    * `24` (`0x18`) - FuncPointEnterMapJumpTrigger
+    * `25` (`0x19`) - FuncPointExitMapJumpTrigger
+    * `26` (`0x1A`) - FuncPointSpMapJumpTrigger
+    * `31` (`0x1F`) - TBoxDoActionTrigger
+    * `33` (`0x21`) - RecoverDoActionTrigger
+    * `39` (`0x27`) - SearchPointDoActionTrigger
     * `40` (`0x28`) - EnvTimeTrigger
+    * `43` (`0x2B`) - RealTimeTrigger
+    * `45` (`0x2D`) - CrosswalkStartTrigger
     * `46` (`0x2E`) - GoodBoyTrigger
     * `47` (`0x2F`) - BadBoyTrigger
     * `71` (`0x47`) - AutoTrigger
+    * `76` (`0x4C`) - RandomBattleTrigger
+    * `77` (`0x4D`) - MapJumpEnterTrigger
+    * `78` (`0x4E`) - MapJumpExitTrigger
+    * `79` (`0x4F`) - MapJumpSpMapTrigger
     * `85` (`0x55`) - WatchmapStartTrigger
     * `87` (`0x57`) - WatchmapLensTrigger
+    * `88` (`0x58`) - WatchLockDoActionTrigger
+    * `89` (`0x59`) - OrgeDoorDoActionTrigger
+    * `90` (`0x5A`) - OrgeTimeStepTrigger
+    * `91` (`0x5B`) - VendingDoActionTrigger
   * 2nd param (`TriggerID`): The Main ID for your Trigger. TriggerIDs are used to determine which Trigger of the expected TriggerType to execute. However, not all TriggerTypes have unique variants sorted by IDs. For instance, two TriggerType 11 Triggers may be called by completely different situations, thus they require TriggerIDs. However, for instance, `GoodBoyTriggers` (and its negative counterpart `BadBoyTriggers`) are all executed on an event triggered by the player's conduct on the crosswalks. Hence, all Triggers of these types have TriggerID 0, simply being narrowed down based on the Condition. No single template is needed for generating the TriggerID for all trigger types, although some are expected to have one. For instance:
     * EnvTimeTriggers use template `<HOUR>`, which determines when it is executed.
     * GoodBoyTriggers and BadBoyTriggers use ID `0`.
@@ -102,8 +120,8 @@ Now that your trigger is defined, you now need to attach code that will execute 
 ```php
 RunCmd_Map100()
 {
-  // insert code here, for example:
-  $local1 = return_title();
+  // insert code here, for example:
+  $local1 = return_title();
 }
 ```
 

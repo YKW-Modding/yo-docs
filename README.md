@@ -9,3 +9,4 @@ The Yo-kai Watch documentation site.
 - More Guides
 - Tool Usage Guides
 - More XQ guides
+- Contributing guides

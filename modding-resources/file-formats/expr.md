@@ -24,9 +24,11 @@ has_children: false
 * TOC
 {:toc}
 
-A CExpression is a proprietary, stack-based, big-endian, recursive Reverse Polish Notation (RPN) bytecode used to evaluate runtime conditions in Level-5's engines, first introduced in IEGO, being evaluated by `yw::util::CExpression::CalcSub`. Colloquially they are referred to as "Conds" (historically "PhaseAppear").
+A CExpression is a proprietary, stack-based, big-endian, recursive Reverse Polish Notation (RPN) bytecode used to evaluate runtime conditions in Level-5's engines, first introduced in IEGO, being evaluated by `yw::util::CExpression::CalcSub`.
+Colloquially they are referred to as "Conds" (historically "PhaseAppear").
 
-They are not standalone files; a CExpression is stored as a Base64 string embedded inside whichever format needs a condition, which is, in practice, `.cfg.bin` (t2b & RDBN) config files. Examples of where CExpressions are used includes, but is not limited to:
+They are not standalone files; a CExpression is stored as a Base64 string embedded inside whichever format needs a condition, which is, in practice, `.cfg.bin` (t2b & RDBN) config files.
+Examples of where CExpressions are used includes, but is not limited to:
 
 - Yo-kai AI
 - NPC and Treasure Chest availability
@@ -48,13 +50,18 @@ They are not standalone files; a CExpression is stored as a Base64 string embedd
 > [!NOTE]
 > All names within this specification, excluding the terms `CExpression`, `CValue`, any mentioned functions and CExpression functions themselves are unofficial, see [Functions](#functions).
 
-Evaluating a CExpression is actually quite simple; an evaluator is to decode the Base64 string into a blob, then run the blob's root section and let it recurse from there. A section is a length-prefixed, count-prefixed run of opcodes. Opcodes push to and pop from a single shared stack of 64 values. Some opcodes embed further sections (function args, conditional branches etc), which are evaluated recursively with the exact same stack.
+Evaluating a CExpression is actually quite simple; an evaluator is to decode the Base64 string into a blob, then run the blob's root section and let it recurse from there.
+
+A section is a length-prefixed, count-prefixed run of opcodes. Opcodes push to and pop from a single shared stack of 64 values.
+Some opcodes embed further sections (function args, conditional branches etc), which are evaluated recursively with the exact same stack.
 
 When evaluation finishes, the result of the expression is the value on top of the stack. Callers merely care if it's (after coercing to Boolean) `true` or `false`.
 
 ## Base64 Encoding
 
-The string form of CExpression, is standard Base64 (`A-Z`, `a-z`, `0-9`, `+`, `/`). The decoder is lenient in that bits are accumulated MSB-first, a byte is emitted every time at least 8 bits are available, and leftover bits are discarded. Any character outside the alphabet is skipped, including the `=` padding, so padding is theoretically optional. This form is used due to the limited type system of `t2b` (only allowing integer, float and string).
+The string form of CExpression, is standard Base64 (`A-Z`, `a-z`, `0-9`, `+`, `/`).
+The decoder is lenient in that bits are accumulated MSB-first, a byte is emitted every time at least 8 bits are available, and leftover bits are discarded.
+Any character outside the alphabet is skipped, including the `=` padding, so padding is theoretically optional. This form is used due to the limited type system of `t2b` (only allowing integer, float and string).
 
 Decoding can fail. On failure the decoder returns no blob, and depending on why it failed, it may leave a marker in the output buffer. The checks are made in this order:
 
@@ -62,11 +69,13 @@ Decoding can fail. On failure the decoder returns no blob, and depending on why 
 - First byte being NUL (`00`) means the input is not Base64. It is instead considered a buffer that already holds a decoded blob, since every decoded blob starts with `00`.
   - If the output buffer is the input buffer, the decoder accepts it as-is. Otherwise it fails and nothing is written.
 - If it is a single character it fails after writing the marker `FF FF`.
-- If it decodes to <= 5 bytes, it fails after writing the marker `FF 00`. This includes every two-character string.
+- If it decodes to <= 5 bytes, it fails after writing the marker `FF 00`.
+  - This includes every two-character string.
 
-A failed decode leaves nothing to evaluate, because of this, should a caller evaluate the output buffer regardless, the added markers keep it safe. Because their first byte is non-zero, evaluation is rejected, leading to the attempted evaluation yielding `false`.
+A failed decode leaves nothing to evaluate. Because of this, should a caller evaluate the output buffer regardless, the added markers keep it safe.
+Because their first byte is non-zero, evaluation is rejected, yielding `false`.
 
-The 5-byte limit exists because that is not even enough to hold the prefix and section header. The smallest blob that can actually do anything is 7 bytes, being composed of the 3-byte prefix, a 3-byte section header, and a single 1-byte opcode.
+The 5-byte limit exists because 5 bytes isn't even enough to hold the prefix and section header. The smallest blob that can actually do anything is 7 bytes, being composed of the 3-byte prefix, a 3-byte section header, and a single 1-byte opcode.
 
 ## Decoded Blob
 
@@ -81,7 +90,7 @@ struct CExpressionBlob {
 `zero` must be `00`, otherwise it will be rejected. This is how the `FF` markers from the decoder on invalid input cause evaluation to fail.
 
 `length` is actually never read from the data, it is also always 0 in practice; once the string is decoded, the runtime overwrites it with `decodedSize - 3` (the size of `root`). Because of this, the first 3 bytes of a CExpression blob, are, in practice, always 0.
-Notably, when the overwrite occurs, it is written in the host's *native* endianness (little-endian in practice), unlike everything else in the format, although this only occurs at runtime.
+Notably, when the overwrite occurs, it is written in the host's *native* endianness (little-endian in practice), unlike everything else in the format. However, this only occurs at runtime and is irrelevant to the output, therefore it is merely an implementation detail, and not a requirement for emulation.
 
 ## Sections
 
@@ -113,16 +122,26 @@ The result of this depends on where the problem is located.
 
 Problems in the header are caught before any element is evaluated. The evaluator returns `false` without touching the stack, hence none of the body runs.
 
-Problems in the body only show up once earlier elements have already run. An opcode outside of range `40..151` stops evaluation on the spot, because of this the remaining elements aren't evaluated. If there's a count that doesn't match the actual body, this ends the loop as soon as either runs out; if `count` is too small, the leftover bytes are ignored, and if it is too large, evaluation simply stops at the end of the body. In any case the section should still provide `false`, but everything done up to that point remains executed. Any pushes or pops aren't undone.
+Problems in the body only show up once earlier elements have already run. An opcode outside of range `40..151` stops evaluation on the spot, because of this the remaining elements aren't evaluated.
+If there's a count that doesn't match the actual body, this ends the loop as soon as either runs out; if `count` is too small, the leftover bytes are ignored, and if it is too large, evaluation simply stops at the end of the body.
+In any case the section should still provide `false`, but everything done up to that point remains executed. Any pushes or pops aren't undone - there are no rollbacks for CExpressions.
 
-What `false` leads to depends on the section. For the root section, it is what the evaluator returns. For an inline section, the parent simply discards the result and carries on as it was, skipping the section using the length from its header as though it were fine. A broken argument or branch therefore only ever affects its own contents, plus whatever it managed to do to the stack before it failed. See [Issues](#issues) for the consequences.
+What `false` leads to depends on the section:
+
+- For the root section, it is what the evaluator returns.
+- For an inline section, the parent simply discards the result and carries on as it was, skipping the section using the length from its header as though it were fine.
+  - A broken argument or branch therefore only ever affects its own contents, plus whatever it managed to do to the stack before it failed.
+    - See [Issues](#issues) for the consequences.
 
 ### Limits
 
-The 127-element limit of a section can be bypassed by wrapping elements in a section that always runs, which one may refer to as a shell section. `OP_PUSH_PARAM` or a standalone `OP_JUMP` are the obvious options here. `OP_PUSH_PARAM` is preferable, as `OP_JUMP` requires a compiler (or user) to be careful enough to prevent accidental if/else blocks from forming (see the `OP_JUMP` section).
+The 127-element limit of a section can be bypassed by wrapping elements in a section that always runs, which one may refer to as a shell section.
+
+`OP_PUSH_PARAM` or a standalone `OP_JUMP` are the obvious options here. `OP_PUSH_PARAM` is preferable, as `OP_JUMP` requires a compiler (or user) to be careful enough to prevent accidental if/else blocks from forming (see the `OP_JUMP` section).
+
 Because all sections share a single stack, wrapping doesn't change functionality in any way. Although, this does bear a cost of 4 bytes of length per wrapper (from the opcode + 3-byte header).
 
-The 32767-byte length limit cannot be bypassed. Every embedded section must fit within its parent, so the root section's length bounds the entire expression, however deeply it is nested. If a user needs functionality past this, they are to consider using a `RunTrigger()` call. By doing so, they may defer some of the logic to an XQ script, which is vastly more capable.
+The 32767-byte length limit cannot be bypassed. Every embedded section must fit within its parent, so the root section's length bounds the entire expression, however deeply it is nested. If a user needs functionality past this, they are to consider using a `RunTrigger()` call. By doing so, they may defer some of the logic to an XQ script, which is vastly more capable. Alternatively, they may defer logic to several consequtive CExpressions.
 
 ## Opcodes
 
@@ -158,8 +177,10 @@ The 32767-byte length limit cannot be bypassed. Every embedded section must fit 
 | 150    | `OP_JUMP_IF`      | -        | `3 + length` (4 if empty)           | 1     |
 | 151    | `OP_JUMP`         | -        | `3 + length` (4 if empty)           | 1     |
 
-> [!NOTE]
-> "Size" for the variable-length opcodes is measured from the opcode byte through the end of the embedded section, and `length` refers to that section's own length field.
+> [!IMPORTANT]
+> As shown above, there is no logical NOT opcode - use `x == 0` instead.
+
+Note that size for the variable-length opcodes is measured from the opcode byte through the end of the embedded section, where `length` refers to that section's own length field.
 
 To explain why many of these opcodes contribute > 1 to the count, here is a list of rules that can be used to replicate the above table:
 
@@ -191,7 +212,7 @@ Anything outside the range 40..151 is rejected. Within it, only 40, 50-53, 70-71
 
 The groups appear to follow the precedence tiers of C-like languages, with tighter-binding operations at lower IDs. Within the arithmetic group, multiplication, division, and modulo (90-92) bind tighter than addition and subtraction (93-94).
 
-IDs 60 through 69 are skipped, presumably reserved for operators that were scrapped. IDs 140 through 142 are also unused, but by cross-referencing with XQ's ranges, I have come to the conclusion that they were likely intended to be unary plus, unary minus, and logical NOT respectively. None of them are implemented in the evaluator, so the evaluator treats them like any other unknown ID in the range and pops two values before failing.
+IDs 60 through 69 are skipped, presumably reserved for operators that were scrapped. IDs 140 through 142 are also unused, but by cross-referencing with XQ's ranges, I have come to the conclusion that they were likely intended to be unary plus, unary minus, and logical NOT respectively. However, since none of them are implemented in the evaluator, the evaluator treats them like any other unknown ID in the range and pops two values before failing.
 
 ## Operands and Stack Effects
 
@@ -249,7 +270,10 @@ struct JumpIf {
 };
 ```
 
-These are forward jumps over embedded sections, expressed as a length. On its own, `OP_JUMP_IF` is an `if`; when the condition is false, it jumps over `thenBody`. Paired with `OP_JUMP`, it functions as an `if`/`else` (or `cond ? thenBody : elseBody` since the branches evaluate onto the shared stack and can yield a value). The condition is computed by the preceding elements, and `OP_JUMP_IF` pops it. An empty stack counts as `false`. Truthiness follows [IsTrue](#truthiness).
+These are forward jumps over embedded sections, expressed as a length. On its own, `OP_JUMP_IF` is an `if`; when the condition is false, it jumps over `thenBody`.
+Paired with `OP_JUMP`, it functions as an `if`/`else` (or `cond ? thenBody : elseBody` since the branches evaluate onto the shared stack and can yield a value).
+
+The condition is computed by the preceding elements, and `OP_JUMP_IF` pops it. An empty stack counts as `false`. Truthiness follows [IsTrue](#truthiness).
 
 If the condition is true, `thenBody` is evaluated and the evaluator advances past it. If the next opcode is `OP_JUMP`, the whole `else` branch is skipped, and the `OP_JUMP` counts as an element.
 
@@ -319,9 +343,6 @@ Binary operators first promote both operands to a common type using the followin
 | `<` `<=` `>` `>=` `==` `!=`       | Always S32 `0` or `1`, compared in the promoted type.                                                                                                              |
 | `&&` `||`                         | Always S32 `0` or `1`, tested in the promoted type. Neither short-circuits, both operands have already been evaluated.                                             |
 
-> [!IMPORTANT]
-> Because there is no logical NOT opcode, use `x == 0` instead.
-
 ### Truthiness
 
 A value is true if it is non-zero when considering only the bits relevant to its type so the low 8 bits for S8/U8, the low 16 bits for S16/U16, all 32 for S32/U32, and `!= 0.0` for F32. Tags above 6 are false. This is used by `OP_JUMP_IF` and by the caller reading the final result.
@@ -329,7 +350,7 @@ A value is true if it is non-zero when considering only the bits relevant to its
 An empty stack is also `false`.
 
 > [!IMPORTANT]
-> There is one edge-case to note here. Truthiness tests F32 values directly (`!= 0.0`). This includes `OP_JUMP_IF`. However, `OP_BOOL_CAST` truncates toward zero first. This means `0.5` is true when used as an `OP_JUMP_IF` condition or as the final result, yet `(bool)0.5` yields `0`. A solution is to simply avoid `(bool)` where this matters. In these cases one may use `!= 0` or `val ? 1 : 0`.
+> There is one edge-case to note here. Truthiness tests F32 values directly (`!= 0.0`). This includes `OP_JUMP_IF`. However, `OP_BOOL_CAST` truncates toward zero first. This means `0.5` is true when used as an `OP_JUMP_IF` condition or as the final result, yet `(bool)0.5` yields `0` - that is, it considers it `false`. A solution is to simply avoid `(bool)` where this matters. In these cases one may use `!= 0` or `val ? 1 : 0`.
 
 ## Evaluation
 
