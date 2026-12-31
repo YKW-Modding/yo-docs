@@ -46,7 +46,7 @@ Then download and set up the latest `MyTags.txt`, you can do so via the instruct
 * Finally, close and re-open CfgBin Editor if it's already open.
 
 Next, now that MyTags are functioning, make sure `CfgBin Editor` is open in order to proceed with the following steps:
-* Click on [this](/item_config_0.05d.cfg.bin) link and click the download button to download this example `cfg.bin` (to be specific it's YW1 EUR's `item_config`.)
+* Click on [this](item_config_0.05d.cfg.bin) link and click the download button to download this example `cfg.bin` (to be specific it's YW1 EUR's `item_config`.)
 * Optionally click on Settings > Languages and Settings > Themes to adjust the tool to your liking.
 * Then, open the file in `CfgBin Editor` using File > Open (or the shortcut Ctrl+O)
 You should then see something like this:

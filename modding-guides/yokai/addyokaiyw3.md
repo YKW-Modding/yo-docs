@@ -2,7 +2,7 @@
 title: Adding Yo-kai (YW3) (CfgBinEditor method)
 layout: default
 grand_parent: Modding Guides
-parent: Yo-kai and battles
+parent: Yo-kai and Battles
 ---
 
 

@@ -2,7 +2,7 @@
 title: YW3 Param IDs
 layout: default
 parent: Param IDs
-grand_parent: Modding Resources
+grand_parent: Ressources de modding
 lang: fr
 permalink: /modding-resources/param-ids/yw3-param-ids.html
 ---

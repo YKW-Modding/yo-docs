@@ -20,8 +20,11 @@ plugins:
   - jekyll-polyglot
 
 languages: ["en", "fr"]
-default_lang: "en"
+# along with ^ the above, please do adjust _data/i18n.yml as needed!
+# (or in Level-5 style: !!!!!! Change this !!!!!! Warning! - this is actually a real (section of a) leftover DebugPrint call, minus the "Change this" which was the func name: Menu_CreateMatrixBtnEx)
+
 exclude_from_localization: ["assets", "css", "fonts", "javascript"]
 parallel_localization: true
+default_lang: "en"
 
 #theme: "just-the-docs"
