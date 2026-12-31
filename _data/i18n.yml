@@ -2,7 +2,23 @@ en:
   name: English
   label: Language
   fallback: Not translated yet
+  search_prefix: Search
 fr:
   name: Français
   label: Langue
   fallback: Pas encore traduite
+  search_prefix: Rechercher
+  aux_link_labels:
+    The Yo-kai Watch Modding Discord: Le Discord de modding Yo-kai Watch
+    The Yo-kai Watch Speedrunning Discord: Le Discord de speedrun Yo-kai Watch
+  # TODO: remove entries once children are localised in all languages
+  nav_parents:
+    Modding Guides: Guides de modding
+    Modding Resources: Ressources de modding
+    RomFS Legend: Légende des RomFS
+    General Modding: Modding global
+    Map Modding: Modding des cartes
+    Models and Animations: Modèles et animations
+    Playing Mods: Jouer à des mods
+    UIs: Interfaces utilisateur
+    Script Editing: Édition de script

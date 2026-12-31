@@ -15,7 +15,7 @@ grand_parent: Modding Guides
 > [!NOTE]
 > NPCMake is limited in what it can do, for more complex NPCs, I'd highly recommend editing the generated NPC manually or entirely creating the NPC manually.
 
-Have XtractQuery installed **GLOBALLY**. You can find a guide [here](/modding-guides/xq-editing/g1.html) (at step 3). You can find a video version of the same guide [here](https://www.youtube.com/watch?v=30hn6VrURUs). I generally do not recommend video guides, but it was already here, as I was modifying this guide, so I'm not going to remove it :p
+Have XtractQuery installed **GLOBALLY**. You can find a guide [here](../xq-editing/g1.html) (at step 3). You can find a video version of the same guide [here](https://www.youtube.com/watch?v=30hn6VrURUs). I generally do not recommend video guides, but it was already here, as I was modifying this guide, so I'm not going to remove it :p
 
 ## Explanation
 This guide is going to show how to use Npcmake's **GUI** version. I'd assume anyone intending to use the CLI is 'technical' enough to be able to transfer the GUI instructions to the CLI, as it's pretty trivial.
@@ -70,7 +70,7 @@ For YW3, you can:
 * `MapID`
   * Determines which Map the NPC will be placed in.
 * `OnTalk`
-  * The XQ code to be executed when your interact with your NPC. You can learn how to program in XQ [here](/modding-guides/xq-editing.html).
+  * The XQ code to be executed when your interact with your NPC. You can learn how to program in XQ [here](../xq-editing.html).
 * `AppearCond`
   * A CExpression string that determines when your NPC will be visible. Can either be copied from other NPCs, or modified & compiled using yw-cond.
 * `IsYw1`

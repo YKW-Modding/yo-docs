@@ -1,0 +1,16 @@
+{% assign ui = site.data.i18n[site.active_lang] %}
+<nav aria-label="Auxiliary" class="aux-nav">
+  <ul class="aux-nav-list">
+    {% for link in site.aux_links %}
+      <li class="aux-nav-list-item">
+        <a href="{{ link.last }}" class="site-button"
+          {% if site.aux_links_new_tab %}
+          target="_blank" rel="noopener noreferrer"
+          {% endif %}
+        >
+          {{ ui.aux_link_labels[link.first] | default: link.first }}
+        </a>
+      </li>
+    {% endfor %}
+  </ul>
+</nav>

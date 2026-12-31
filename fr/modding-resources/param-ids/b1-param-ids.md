@@ -2,7 +2,7 @@
 title: YWB1 Param IDs
 layout: default
 parent: Param IDs
-grand_parent: Modding Resources
+grand_parent: Ressources de modding
 lang: fr
 permalink: /modding-resources/param-ids/b1-param-ids.html
 ---
