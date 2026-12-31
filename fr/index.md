@@ -22,5 +22,5 @@ Enfin, si vous êtes intéressé.e par les glitchs, jetez un œil à [cette](gli
 * [QuestID](modding-resources/quest-ids.html) pour Yo-kai Watch 2 et 3 !
 * [Glitchs et exploits](glitches-and-exploits.html) pour les curieux !
 * [Une large collection de guides de modding](modding-guides.html) pour ceux du genre techniques !
-* Besoin de savoir où sont certains fichiers, ou simplement d'explorer comment le répertoire interne du jeu est configuré ? Allez voir la [légende des RomFS](romfs-legend.html)!
+* Besoin de savoir où sont certains fichiers, ou simplement d'explorer comment le répertoire interne du jeu est configuré ? Allez voir la [légende des RomFS](romfs-legend.html) !
 * Et plus, bien plus encore !
