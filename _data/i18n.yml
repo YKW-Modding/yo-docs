@@ -7,7 +7,7 @@ fr:
   name: Français
   label: Langue
   fallback: Pas encore traduite
-  search_prefix: Rechercher
+  search_prefix: Rechercher dans
   aux_link_labels:
     The Yo-kai Watch Modding Discord: Le Discord de modding Yo-kai Watch
     The Yo-kai Watch Speedrunning Discord: Le Discord de speedrun Yo-kai Watch
