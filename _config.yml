@@ -26,5 +26,3 @@ languages: ["en", "fr"]
 exclude_from_localization: ["assets", "css", "fonts", "javascript"]
 parallel_localization: true
 default_lang: "en"
-
-#theme: "just-the-docs"
