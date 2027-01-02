@@ -31,8 +31,8 @@ The XPCK file format is a generic flat archive (no directories) used to bundle r
 | `.xr`       | Generic resource bundle. Can contain 2D or 3D assets, though mostly 2D.                                                   |
 | `.xb`       | -                                                                                                                         |
 
-XPCK has an earlier sibling format by the name of XFSP. Many games allow their use interchangeably such as Yo-kai Watch 1 for Smartphone. However, despite their (theoretical) utility, they are unused in the Yo-kai Watch series in favour of XPCK.
-Therefore, XFSP will not be documented here.
+XPCK has an earlier sibling format by the name of XFSP. The 3DS Yo-kai Watch games (and ports thereof) allow their use interchangeably, for example, Yo-kai Watch 2 and Yo-kai Watch 1 Smartphone. However, despite their (theoretical) capability, they are unused in the Yo-kai Watch series in favour of XPCK.
+Therefore, XFSP is not documented here - it may be at a later date.
 
 An XPCK archive has the following layout:
 
@@ -100,10 +100,10 @@ fileSize = (fileSizeHigh << 16) | fileSizeLow;
 ```
 
 ## Name Table
-The Name Table is a [L5CC Compressed](./level5-compressed-container.html) string table located at `nameTableOffset << 2`, of (compressed) size `nameTableSize << 2` - it is composed of sequential null-terminated ASCII filenames.
+The Name Table is a [L5CC Compressed](./level5-compressed-container.html) string table located at `nameTableOffset << 2`, of (compressed) size `nameTableSize << 2` - it is composed of sequential null-terminated ASCII filenames, sorted in ascending lexicographical order - the same order as in the file data section. 
 
-## Entry Ordering
-Note that when writing, files should be sorted alphabetically by name when assigning offsets, just as the entries of the file entry table are sorted by `crc32`.
+## File Data Section
+This is a contiguous blob of files. However, they are not written verbatim - they are instead followed by a NUL byte (`00`), then 4-byte aligned. Note that when writing, files should be sorted in ascending order by name (codepoint/byte value) when assigning offsets, just as the entries of the file entry table are sorted by `crc32`.
 
 ## Credits
 - [onepiecefreak](https://github.com/onepiecefreak3) for independently figuring out the format in greater detail, developing the first stable tool (Kuriimu), and assisting with this Credits section.
